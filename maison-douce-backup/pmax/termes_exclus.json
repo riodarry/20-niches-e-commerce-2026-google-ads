@@ -1,0 +1,395 @@
+{
+ "compte": "336-189-8592",
+ "annulation": "Windsor google_ads remove_negative_keywords (niveau campagne, par identifiant de critère)",
+ "regles": "voir /root/.claude/plans/iridescent-mixing-pebble.md — exclusion auto: marques concurrentes, produits absents, sans intention d'achat ; max 20 par passage ; expression ou exact",
+ "passages": [
+  {
+   "date": "2026-12-04",
+   "campagnes": [
+    "24193017269",
+    "24574244879"
+   ],
+   "termes": [
+    [
+     "paxel store",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "oralights",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "birdzen light",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "luppa luminaire",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "sarah lavoine",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "barometraorubro",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "aijo lighting",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "gae aulenti",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "suspensia",
+     "EXACT",
+     "marque"
+    ],
+    [
+     "kiki lighting",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "ventilateur faro",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "korven studio",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "rokr",
+     "EXACT",
+     "marque"
+    ],
+    [
+     "warren et laetitia",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "addison ross",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "axo light",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "plafonnier salle de bain",
+     "EXACT",
+     "produit absent"
+    ],
+    [
+     "destratificateur",
+     "PHRASE",
+     "produit absent"
+    ],
+    [
+     "déjà décoré",
+     "PHRASE",
+     "produit absent"
+    ],
+    [
+     "ufc que choisir",
+     "PHRASE",
+     "sans intention d'achat"
+    ]
+   ],
+   "reportes_au_prochain_passage": [
+    "eminza",
+    "lumimart",
+    "luca lighting",
+    "massive luminaire",
+    "minecraft",
+    "leroy"
+   ],
+   "signales_a_rio": [
+    "luminaire europe (8,04 $, 1 clic)",
+    "luminaire sur pied (8,01 $, 1 clic)",
+    "ventilateur de plafond (8,81 $, 7 clics, 0 vente)",
+    "termes en anglais ou néerlandais : christmas tree lights, standing lamp, gele hanglamp, vintage ceramic pendant lamp"
+   ],
+   "jamais_exclure": [
+    "vinystar (1 vente)",
+    "lustre nuage",
+    "suspension nuage",
+    "lampe en forme d oiseau",
+    "deco noël extérieur",
+    "lampe c creation (1 vente)"
+   ]
+  },
+  {
+   "date": "2026-12-04 (2e passage)",
+   "campagnes": [
+    "24193017269",
+    "24574244879"
+   ],
+   "termes": [
+    [
+     "occasion",
+     "PHRASE",
+     "sans achat possible"
+    ],
+    [
+     "grossiste",
+     "PHRASE",
+     "sans achat possible"
+    ],
+    [
+     "villeroy",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "contardi",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "leroy",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "eminza",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "lumimart",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "luca lighting",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "massive luminaire",
+     "PHRASE",
+     "marque"
+    ],
+    [
+     "minecraft",
+     "PHRASE",
+     "sans rapport"
+    ],
+    [
+     "magasin décoration aurillac",
+     "EXACT",
+     "magasin local"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "campagnes": [
+    "24193017269",
+    "24574244879"
+   ],
+   "termes": [
+    [
+     "beaumont concept",
+     "PHRASE",
+     "marque concurrente (13,36 C$ sur 7 j, 2 clics, 0 vente)"
+    ],
+    [
+     "ankorstore",
+     "PHRASE",
+     "grossiste B2B, sans achat possible (1,24 C$)"
+    ],
+    [
+     "chambre ado garçon gamer",
+     "EXACT",
+     "sans rapport avec l éclairage (0 C$)"
+    ]
+   ],
+   "signales_a_rio": [
+    "beaumont ventilateur plafond (7,74 C$, 1 clic) : marque concurrente mais contient ventilateur de plafond, gardé",
+    "maison aurore (1,44 C$) : contient le nom du lampadaire Aurore, gardé",
+    "rideau lumineux action, guirlande lumineuse action/brico : enseignes mais catégorie vendue, gardés",
+    "comment bien mettre les guirlandes sur son sapin : sans achat mais contient guirlandes, gardé",
+    "decoration pour chambre ado garcon, finn bauhaus : douteux, 0 C$, gardés",
+    "lampe de table sans fil en Belgique : 21,68 C$ pour 1 clic, catégorie vendue, gardée"
+   ],
+   "jamais_exclure": [
+    "vinystar (1 vente)",
+    "lampe champignon (1 vente)",
+    "oiseau lampe (1 vente)",
+    "suspension ceramique (1 vente)"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "campagnes": [
+    "24193017269",
+    "24574244879"
+   ],
+   "termes": [
+    [
+     "lumeers",
+     "PHRASE",
+     "marque concurrente (1,11 C$ sur 7 j, 1 clic, 0 vente, France)"
+    ],
+    [
+     "torremato",
+     "PHRASE",
+     "marque concurrente, terme lu : bon ton torremato (1,64 C$, 1 clic, 0 vente, France)"
+    ],
+    [
+     "nature et découverte",
+     "PHRASE",
+     "enseigne concurrente, terme lu : nature et découverte belgique (9,47 C$, 1 clic, 0 vente, Belgique)"
+    ],
+    [
+     "bradford exchange",
+     "PHRASE",
+     "enseigne concurrente (0 C$, 0 clic, Belgique)"
+    ],
+    [
+     "cocomaison",
+     "PHRASE",
+     "marque concurrente (0 C$, 0 clic, Belgique)"
+    ],
+    [
+     "coco maison",
+     "PHRASE",
+     "marque concurrente, terme lu : coco maison belgique (0 C$, 0 clic, Belgique)"
+    ],
+    [
+     "axeswar",
+     "PHRASE",
+     "marque concurrente, terme lu : axeswar design (0 C$, 0 clic, Belgique)"
+    ],
+    [
+     "chambre garçon 10 ans gaming",
+     "EXACT",
+     "sans rapport avec l éclairage (0 C$, 0 clic, Belgique)"
+    ]
+   ],
+   "termes_belgique_seulement": [
+    [
+     "lumiart",
+     "PHRASE",
+     "marque concurrente (3,00 C$, 1 clic, France) ; déjà exclu en France avant ce passage, ajouté en Belgique"
+    ],
+    [
+     "lustria",
+     "PHRASE",
+     "boutique concurrente (0,93 C$, 1 clic, France) ; déjà exclu en France avant ce passage, ajouté en Belgique"
+    ],
+    [
+     "kandella",
+     "PHRASE",
+     "boutique concurrente à Rennes, terme lu : kandella rennes (0,62 C$, 1 clic, France) ; déjà exclu en France avant ce passage, ajouté en Belgique"
+    ]
+   ],
+   "note_technique": "Premier envoi Windsor interrompu sans résultat (rien appliqué, vérifié dans l historique Windsor et par relecture des exclusions) ; un seul renvoi, accepté : 8 ajouts France, 11 ajouts Belgique.",
+   "signales_a_rio": [
+    "casafan eco genuino 122 (1,31 C$, 1 clic) : marque concurrente de ventilateur de plafond ; non exclu par ce passage, mais 'casafan' est déjà exclu en France (ajout absent de ce journal)",
+    "monsieur lampe (2,92 C$), maison craie (0,70 C$), lumeo (0,57 C$) : non exclus par ce passage, mais déjà exclus en France (ajouts absents de ce journal)",
+    "maison aurore et lampe redoute sont exclus en France alors qu ils contiennent un nom de produit ou de catégorie : ajouts absents de ce journal, à vérifier par Rio",
+    "lampe et lumiere (2,43 C$, 1 clic) : peut être la boutique Lampes et Lumières, mais contient lampe, gardé",
+    "meilleur marque ventilateur plafond (1,18 C$, 1 clic) : comparatif mais catégorie vendue, gardé",
+    "carrousel lemax (0 C$) : marque concurrente mais carrousel de Noël vendu, gardé",
+    "comment décorer le sapin de noël (0 C$) : sans achat mais contient sapin de Noël, gardé",
+    "action / brico / centrakor + guirlande ou rideau lumineux (0 C$) : enseignes mais catégorie vendue, gardés",
+    "lampa stojąca do biura (0,78 C$, polonais), carousel toy (0,66 C$, anglais), cây thông noel 1.5 m (0 C$, vietnamien) : langues étrangères, catégorie vendue, gardés",
+    "pied de lampe metal doré (1,06 C$), abat jour verre fumé (0,90 C$), abat jour nuage (2,56 C$, Belgique), ampoule led lumière chaude ou froide (0 C$) : pièces ou accessoires, doute, gardés",
+    "deco retro gaming, ado cadeau garçon 12 ans, chambre bebe garcon, cadeau jardin, ciel étoilé mariage, difference blanc chaud et froid (0 C$ chacun, Belgique) : douteux, gardés",
+    "termes chers en Belgique, catégorie vendue, gardés : lampe de table sans fil (13,82 C$, 1 clic), sapin artificiel (13,16 C$, 1 clic), sapin de noël artificiel 210 cm (9,14 C$, 1 clic), petites lampes de table sans fil (8,67 C$, 1 clic)",
+    "luminaire led salon en France : 9,70 C$ pour 1 clic, catégorie vendue, gardé",
+    "Belgique : 90,55 C$ et 583 termes visibles sur 7 jours ; l historique Windsor montre une mise en pause le 9 décembre (23 h 38 UTC), pas le 4 ; campagne bien en pause aujourd hui, non modifiée"
+   ],
+   "jamais_exclure": [
+    "lampes de lecture au lit (1 vente)",
+    "vinystar avis client (1 vente)"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "action": "retrait d'exclusions demandé par Rio",
+   "retires": [
+    [
+     "lampe redoute",
+     "PHRASE",
+     "24193017269 et 24574244879",
+     "critère 2374487613972"
+    ],
+    [
+     "monsieur lampe",
+     "PHRASE",
+     "24193017269",
+     "critère 2400736388127"
+    ]
+   ],
+   "non_trouve": [
+    "maison aurore : aucune exclusion contenant « aurore » dans la lecture du 16 déc."
+   ],
+   "note": "« redoute » et « la redoute » (PHRASE, marque) restent exclus sur les deux campagnes et bloquent encore « lampe redoute »."
+  },
+  {
+   "date": "2026-12-21 (appliqué le 2026-12-26 après le oui de Rio)",
+   "campagnes": [
+    "24193017269",
+    "24574244879"
+   ],
+   "termes": [
+    [
+     "structube",
+     "PHRASE",
+     "enseigne concurrente, terme lu : tirso structube (2,66 C$, 2 clics, 0 vente, France)"
+    ],
+    [
+     "falmec",
+     "PHRASE",
+     "marque de hottes, produit non vendu, terme lu : loop falmec (0,45 C$)"
+    ],
+    [
+     "gentry home",
+     "PHRASE",
+     "marque concurrente (0,44 C$)"
+    ],
+    [
+     "pylones",
+     "PHRASE",
+     "enseigne concurrente, terme lu : pylones catalogue en ligne (0,23 C$)"
+    ],
+    [
+     "magasin xxl avignon",
+     "EXACT",
+     "magasin local (0,27 C$)"
+    ]
+   ],
+   "note_technique": "Lecture France seulement (Belgique en pause depuis le 9 décembre, quota Adspirer bas). Envoi du 21 interrompu sans effet ; envoi unique le 26 : 5 ajouts France, 5 ajouts Belgique.",
+   "signales_a_rio": [
+    "maia casa (2,32 C$, 1 clic) : boutique concurrente possible, non vérifié",
+    "suspension cherry petite friture, lampadaire goffredo reggiani : marques concurrentes mais catégorie vendue, gardés",
+    "statue déco intérieur xxl, statue 1m50 intérieur (0,92 C$) : statues sans lumière, proches des lampes sculpture, gardés",
+    "lampada di design famosa, lampadari cucina (1,03 C$) : recherches en italien, gardées"
+   ],
+   "jamais_exclure": [
+    "lampe champignon bordeaux (1 vente)",
+    "lampe tino (1 vente)"
+   ]
+  }
+ ],
+ "consigne_rio": "N'exclure que ce qui n'a vraiment rien à voir avec le catalogue. Jamais une recherche correspondant à un produit ou une catégorie vendue (ventilateurs compris)."
+}

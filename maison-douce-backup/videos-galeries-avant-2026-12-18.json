@@ -1,0 +1,1218 @@
+{
+ "boutique": "Maison Douce",
+ "date": "2026-12-18",
+ "theme": "gid://shopify/OnlineStoreTheme/190047027518",
+ "doublons_youtube": {},
+ "source_durees": "durées codées dans blocks/mdc-product-video.liquid (table alt -> secondes), recoupées avec l'onglet Vidéos de la chaîne (écart max 1 s) et une page watch (9TFBLhRvcCY = 143 s)",
+ "produits": [
+  {
+   "produit": "Éranthia",
+   "product_id": "gid://shopify/Product/12591833219390",
+   "handle": "eranthia-plafonnier-floral",
+   "template": "product",
+   "total_medias": 29,
+   "nb_videos_youtube": 12,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924120916286",
+     "position": 18,
+     "alt": "Éranthia, les reflets du verre violet et du verre clair",
+     "originUrl": "https://youtu.be/IIKQqwNAdpk",
+     "embedUrl": "https://www.youtube.com/embed/IIKQqwNAdpk",
+     "youtube_id": "IIKQqwNAdpk",
+     "titre_youtube": "Éranthia, les reflets du verre violet et du verre clair",
+     "duree_s": 18,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Même sujet (les deux teintes) que la vidéo de 20 s gardée en zone détails."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924285083966",
+     "position": 19,
+     "alt": "Éranthia, une suspension en forme de fleur au-dessus de la console",
+     "originUrl": "https://youtu.be/x-ZFfZMX5z4",
+     "embedUrl": "https://www.youtube.com/embed/x-ZFfZMX5z4",
+     "youtube_id": "x-ZFfZMX5z4",
+     "titre_youtube": "Éranthia, une suspension en forme de fleur au-dessus de la console",
+     "duree_s": 50,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Seule vidéo de présentation générale, au bon format et à la bonne durée."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924389646654",
+     "position": 20,
+     "alt": "Éranthia, deux teintes de verre dans le même décor",
+     "originUrl": "https://youtu.be/xRPAKkixZK8",
+     "embedUrl": "https://www.youtube.com/embed/xRPAKkixZK8",
+     "youtube_id": "xRPAKkixZK8",
+     "titre_youtube": "Éranthia, deux teintes de verre dans le même décor",
+     "duree_s": 20,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Aide à choisir la teinte : les deux verres côte à côte."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924457279806",
+     "position": 21,
+     "alt": "Éranthia, le bord ondulé de la corolle en verre clair",
+     "originUrl": "https://youtu.be/XD4E8TfStV4",
+     "embedUrl": "https://www.youtube.com/embed/XD4E8TfStV4",
+     "youtube_id": "XD4E8TfStV4",
+     "titre_youtube": "Éranthia, le bord ondulé de la corolle en verre clair",
+     "duree_s": 13,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Gros plan matière, à sa place près des caractéristiques."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924510691646",
+     "position": 22,
+     "alt": "Inspiration Éranthia, verre violet et monture dorée",
+     "originUrl": "https://youtu.be/tbe9tQUrEM4",
+     "embedUrl": "https://www.youtube.com/embed/tbe9tQUrEM4",
+     "youtube_id": "tbe9tQUrEM4",
+     "titre_youtube": "Inspiration Éranthia, verre violet et monture dorée",
+     "duree_s": 24,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "ambiance",
+     "raison": "Vidéo d'inspiration, la plus longue des vidéos d'ambiance."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924549751102",
+     "position": 23,
+     "alt": "Éranthia, la fleur de verre allumée et éteinte",
+     "originUrl": "https://youtu.be/lbfbttgTJq8",
+     "embedUrl": "https://www.youtube.com/embed/lbfbttgTJq8",
+     "youtube_id": "lbfbttgTJq8",
+     "titre_youtube": "Éranthia, la fleur de verre allumée et éteinte",
+     "duree_s": 31,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "ambiance",
+     "raison": "Montre le rendu allumé/éteint, complète la partie « du jour au soir »."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924609257790",
+     "position": 24,
+     "alt": "Éranthia, quelle place prévoir pour la corolle ?",
+     "originUrl": "https://youtu.be/c0JipTwtWkw",
+     "embedUrl": "https://www.youtube.com/embed/c0JipTwtWkw",
+     "youtube_id": "c0JipTwtWkw",
+     "titre_youtube": "Éranthia, quelle place prévoir pour la corolle ?",
+     "duree_s": 11,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "installation",
+     "raison": "Conseil de place à prévoir avant la pose."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924693111102",
+     "position": 25,
+     "alt": "Éranthia, comment choisir entre Clair et Violet ?",
+     "originUrl": "https://youtu.be/Ekdn0Q1lKCw",
+     "embedUrl": "https://www.youtube.com/embed/Ekdn0Q1lKCw",
+     "youtube_id": "Ekdn0Q1lKCw",
+     "titre_youtube": "Éranthia, comment choisir entre Clair et Violet ?",
+     "duree_s": 11,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Redondante avec « deux teintes dans le même décor », et très courte."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924726862142",
+     "position": 26,
+     "alt": "Éranthia, une touche de violet dans un décor clair",
+     "originUrl": "https://youtu.be/2NJmblVSgXM",
+     "embedUrl": "https://www.youtube.com/embed/2NJmblVSgXM",
+     "youtube_id": "2NJmblVSgXM",
+     "titre_youtube": "Éranthia, une touche de violet dans un décor clair",
+     "duree_s": 11,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Ambiance de 11 s, moins riche que les deux vidéos d'ambiance gardées."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924764184894",
+     "position": 27,
+     "alt": "Éranthia, du verre éteint aux reflets de lumière",
+     "originUrl": "https://youtu.be/uNFeFWILZ4g",
+     "embedUrl": "https://www.youtube.com/embed/uNFeFWILZ4g",
+     "youtube_id": "uNFeFWILZ4g",
+     "titre_youtube": "Éranthia, du verre éteint aux reflets de lumière",
+     "duree_s": 11,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Même sujet que « allumée et éteinte » (31 s)."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924808618302",
+     "position": 28,
+     "alt": "Éranthia, les trois détails du verre violet",
+     "originUrl": "https://youtu.be/i-cMDH34x70",
+     "embedUrl": "https://www.youtube.com/embed/i-cMDH34x70",
+     "youtube_id": "i-cMDH34x70",
+     "titre_youtube": "Éranthia, les trois détails du verre violet",
+     "duree_s": 11,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Troisième vidéo de détail : deux suffisent dans la zone."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924840108350",
+     "position": 29,
+     "alt": "Éranthia, composer un coin lecture près d’un rideau",
+     "originUrl": "https://youtu.be/AkAvEfS75FA",
+     "embedUrl": "https://www.youtube.com/embed/AkAvEfS75FA",
+     "youtube_id": "AkAvEfS75FA",
+     "titre_youtube": "Éranthia, composer un coin lecture près d’un rideau",
+     "duree_s": 11,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Ambiance de 11 s, redondante avec les deux gardées."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46924120916286",
+    "gid://shopify/ExternalVideo/46924389646654",
+    "gid://shopify/ExternalVideo/46924457279806",
+    "gid://shopify/ExternalVideo/46924510691646",
+    "gid://shopify/ExternalVideo/46924549751102",
+    "gid://shopify/ExternalVideo/46924609257790",
+    "gid://shopify/ExternalVideo/46924693111102",
+    "gid://shopify/ExternalVideo/46924726862142",
+    "gid://shopify/ExternalVideo/46924764184894",
+    "gid://shopify/ExternalVideo/46924808618302",
+    "gid://shopify/ExternalVideo/46924840108350"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "xRPAKkixZK8",
+      "titre": "Éranthia, deux teintes de verre dans le même décor",
+      "duree": 20,
+      "vertical": true
+     },
+     {
+      "id": "XD4E8TfStV4",
+      "titre": "Éranthia, le bord ondulé de la corolle en verre clair",
+      "duree": 13,
+      "vertical": true
+     }
+    ],
+    "ambiance": [
+     {
+      "id": "tbe9tQUrEM4",
+      "titre": "Inspiration Éranthia, verre violet et monture dorée",
+      "duree": 24,
+      "vertical": true
+     },
+     {
+      "id": "lbfbttgTJq8",
+      "titre": "Éranthia, la fleur de verre allumée et éteinte",
+      "duree": 31,
+      "vertical": true
+     }
+    ],
+    "installation": [
+     {
+      "id": "c0JipTwtWkw",
+      "titre": "Éranthia, quelle place prévoir pour la corolle ?",
+      "duree": 11,
+      "vertical": true
+     }
+    ]
+   }
+  },
+  {
+   "produit": "Alizé",
+   "product_id": "gid://shopify/Product/12599813177662",
+   "handle": "ventilateur-de-plafond-bois-naturel-et-argent",
+   "template": "product",
+   "total_medias": 12,
+   "nb_videos_youtube": 2,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924138250558",
+     "position": 11,
+     "alt": "Alizé, trois pales en bois clair et un plafonnier blanc",
+     "originUrl": "https://youtu.be/lMXqg8Lhvak",
+     "embedUrl": "https://www.youtube.com/embed/lMXqg8Lhvak",
+     "youtube_id": "lMXqg8Lhvak",
+     "titre_youtube": "Alizé, trois pales en bois clair et un plafonnier blanc",
+     "duree_s": 54,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Présentation générale du produit."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924301271358",
+     "position": 12,
+     "alt": "Alizé, le ventilateur de plafond en mouvement dans le salon",
+     "originUrl": "https://youtu.be/NZEsZpBTpfk",
+     "embedUrl": "https://www.youtube.com/embed/NZEsZpBTpfk",
+     "youtube_id": "NZEsZpBTpfk",
+     "titre_youtube": "Alizé, le ventilateur de plafond en mouvement dans le salon",
+     "duree_s": 29,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "ambiance",
+     "raison": "Mise en situation dans un salon ; à passer en galerie n°2 si la présentation ne montre pas les pales qui tournent."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46924301271358"
+   ],
+   "metachamp_propose": {
+    "details": [],
+    "ambiance": [
+     {
+      "id": "NZEsZpBTpfk",
+      "titre": "Alizé, le ventilateur de plafond en mouvement dans le salon",
+      "duree": 29,
+      "vertical": true
+     }
+    ],
+    "installation": []
+   }
+  },
+  {
+   "produit": "Bulle",
+   "product_id": "gid://shopify/Product/12599815995710",
+   "handle": "applique-globe-bois-et-verre",
+   "template": "product",
+   "total_medias": 15,
+   "nb_videos_youtube": 1,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902118940990",
+     "position": 15,
+     "alt": "Bulle, une applique murale avec globe blanc et finition noyer",
+     "originUrl": "https://youtu.be/0Odai7lXiSg",
+     "embedUrl": "https://www.youtube.com/embed/0Odai7lXiSg",
+     "youtube_id": "0Odai7lXiSg",
+     "titre_youtube": "Bulle, une applique murale avec globe blanc et finition noyer",
+     "duree_s": 33,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Seule vidéo, présentation courte."
+    }
+   ],
+   "media_ids_a_detacher": [],
+   "metachamp_propose": {
+    "details": [],
+    "ambiance": [],
+    "installation": []
+   }
+  },
+  {
+   "produit": "Bleuet",
+   "product_id": "gid://shopify/Product/12631938662718",
+   "handle": "bleuet-suspension-a-motifs-floraux",
+   "template": "product",
+   "total_medias": 19,
+   "nb_videos_youtube": 3,
+   "videos_shopify_natives": [
+    {
+     "media_id": "gid://shopify/Video/46023313621310",
+     "position": 14,
+     "duree_s": 12,
+     "fichier": "bleuet-presentation-photos-12s-1080.mp4",
+     "alt": "Bleuet — suspension à fleurs bleues de 18 cm, vue du corps et détails intérieur et extérieur. 12 secondes de photographies, sans son."
+    }
+   ],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902118711614",
+     "position": 17,
+     "alt": "Bleuet, une suspension à fleurs bleues et cordon torsadé",
+     "originUrl": "https://youtu.be/XNgsbfMvDYE",
+     "embedUrl": "https://www.youtube.com/embed/XNgsbfMvDYE",
+     "youtube_id": "XNgsbfMvDYE",
+     "titre_youtube": "Bleuet, une suspension à fleurs bleues et cordon torsadé",
+     "duree_s": 41,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Présentation générale."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46920350957886",
+     "position": 18,
+     "alt": "Bleuet en détail, la frise florale et le bord brun",
+     "originUrl": "https://youtu.be/UZzZgiZnJxc",
+     "embedUrl": "https://www.youtube.com/embed/UZzZgiZnJxc",
+     "youtube_id": "UZzZgiZnJxc",
+     "titre_youtube": "Bleuet en détail, la frise florale et le bord brun",
+     "duree_s": 18,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Gros plan sur le motif et la finition."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923682578750",
+     "position": 19,
+     "alt": "Bleuet, du cordon brun au motif de fleurs bleues",
+     "originUrl": "https://youtu.be/1ZpXJ8wHkB8",
+     "embedUrl": "https://www.youtube.com/embed/1ZpXJ8wHkB8",
+     "youtube_id": "1ZpXJ8wHkB8",
+     "titre_youtube": "Bleuet, du cordon brun au motif de fleurs bleues",
+     "duree_s": 22,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Redit la présentation et la vidéo de détail."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46920350957886",
+    "gid://shopify/ExternalVideo/46923682578750"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "UZzZgiZnJxc",
+      "titre": "Bleuet en détail, la frise florale et le bord brun",
+      "duree": 18,
+      "vertical": true
+     }
+    ],
+    "ambiance": [],
+    "installation": []
+   }
+  },
+  {
+   "produit": "Tavélia",
+   "product_id": "gid://shopify/Product/12665128517950",
+   "handle": "tavelia-suspension-en-travertin-et-bois",
+   "template": "product",
+   "total_medias": 28,
+   "nb_videos_youtube": 9,
+   "videos_shopify_natives": [
+    {
+     "media_id": "gid://shopify/Video/46169776980286",
+     "position": 17,
+     "duree_s": 10,
+     "fichier": "tavelia-video-maison-douce-20261022.mp4",
+     "alt": "Tavélia — Suspension en travertin et bois, présentation du modèle."
+    }
+   ],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902107668798",
+     "position": 20,
+     "alt": "Tavélia en travertin et bois, quatre têtes alignées",
+     "originUrl": "https://youtu.be/orXfgn05taE",
+     "embedUrl": "https://www.youtube.com/embed/orXfgn05taE",
+     "youtube_id": "orXfgn05taE",
+     "titre_youtube": "Tavélia — Suspension en travertin et bois à 4 lumières | Maison Douce & Compagnie",
+     "duree_s": 41,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "2e vidéo de galerie : montre la version 4 lumières, une configuration différente."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902107701566",
+     "position": 21,
+     "alt": "Tavélia à quatre lumières, de la vue d’ensemble au détail du travertin",
+     "originUrl": "https://youtu.be/AHCim4WQIZ0",
+     "embedUrl": "https://www.youtube.com/embed/AHCim4WQIZ0",
+     "youtube_id": "AHCim4WQIZ0",
+     "titre_youtube": "Tavélia à quatre lumières, de la vue d’ensemble au détail du travertin",
+     "duree_s": 17,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Même sujet que la vidéo 4 têtes de 41 s."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923598168382",
+     "position": 22,
+     "alt": "Tavélia, une suspension en travertin beige et bois brun",
+     "originUrl": "https://youtu.be/eUKVsmoO8Zw",
+     "embedUrl": "https://www.youtube.com/embed/eUKVsmoO8Zw",
+     "youtube_id": "eUKVsmoO8Zw",
+     "titre_youtube": "Tavélia, une suspension en travertin beige et bois brun",
+     "duree_s": 40,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Présentation générale du modèle à une tête."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923768922430",
+     "position": 23,
+     "alt": "Tavélia vue de près, l’anneau de bois autour du travertin",
+     "originUrl": "https://youtu.be/IAxFQ8A80bU",
+     "embedUrl": "https://www.youtube.com/embed/IAxFQ8A80bU",
+     "youtube_id": "IAxFQ8A80bU",
+     "titre_youtube": "Tavélia vue de près, l’anneau de bois autour du travertin",
+     "duree_s": 35,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Gros plan sur les deux matières."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923965661502",
+     "position": 24,
+     "alt": "Suspension Tavélia, quatre lampes alignées sur une platine droite",
+     "originUrl": "https://youtu.be/CsM4bYTzKgs",
+     "embedUrl": "https://www.youtube.com/embed/CsM4bYTzKgs",
+     "youtube_id": "CsM4bYTzKgs",
+     "titre_youtube": "Suspension Tavélia, quatre lampes alignées sur une platine droite",
+     "duree_s": 23,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Troisième vidéo sur la version 4 lampes."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923985453374",
+     "position": 25,
+     "alt": "Tavélia en main, le détail de la fixation sur l’anneau de bois",
+     "originUrl": "https://youtu.be/DFUvW4FD9Mw",
+     "embedUrl": "https://www.youtube.com/embed/DFUvW4FD9Mw",
+     "youtube_id": "DFUvW4FD9Mw",
+     "titre_youtube": "Tavélia en main, le détail de la fixation sur l’anneau de bois",
+     "duree_s": 27,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "installation",
+     "raison": "Montre la fixation : utile au moment de la pose."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924031492414",
+     "position": 26,
+     "alt": "Tavélia près du fauteuil, une idée pour le coin lecture",
+     "originUrl": "https://youtu.be/9IcFMrMzOKo",
+     "embedUrl": "https://www.youtube.com/embed/9IcFMrMzOKo",
+     "youtube_id": "9IcFMrMzOKo",
+     "titre_youtube": "Tavélia près du fauteuil, une idée pour le coin lecture",
+     "duree_s": 36,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "ambiance",
+     "raison": "Mise en situation dans une pièce."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924050104638",
+     "position": 27,
+     "alt": "Tavélia, le contraste du bois sombre et de la pierre beige",
+     "originUrl": "https://youtu.be/dF7CFUrmsmY",
+     "embedUrl": "https://www.youtube.com/embed/dF7CFUrmsmY",
+     "youtube_id": "dF7CFUrmsmY",
+     "titre_youtube": "Tavélia, le contraste du bois sombre et de la pierre beige",
+     "duree_s": 22,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Même sujet que les deux vidéos de détail gardées."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924071928126",
+     "position": 28,
+     "alt": "Tavélia, la forme cylindrique de la suspension en travertin",
+     "originUrl": "https://youtu.be/zBW-mF9WxXA",
+     "embedUrl": "https://www.youtube.com/embed/zBW-mF9WxXA",
+     "youtube_id": "zBW-mF9WxXA",
+     "titre_youtube": "Tavélia, la forme cylindrique de la suspension en travertin",
+     "duree_s": 39,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "details",
+     "raison": "Détail de la forme, en format paysage."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46902107701566",
+    "gid://shopify/ExternalVideo/46923768922430",
+    "gid://shopify/ExternalVideo/46923965661502",
+    "gid://shopify/ExternalVideo/46923985453374",
+    "gid://shopify/ExternalVideo/46924031492414",
+    "gid://shopify/ExternalVideo/46924050104638",
+    "gid://shopify/ExternalVideo/46924071928126"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "IAxFQ8A80bU",
+      "titre": "Tavélia vue de près, l’anneau de bois autour du travertin",
+      "duree": 35,
+      "vertical": true
+     },
+     {
+      "id": "zBW-mF9WxXA",
+      "titre": "Tavélia, la forme cylindrique de la suspension en travertin",
+      "duree": 39,
+      "vertical": false
+     }
+    ],
+    "ambiance": [
+     {
+      "id": "9IcFMrMzOKo",
+      "titre": "Tavélia près du fauteuil, une idée pour le coin lecture",
+      "duree": 36,
+      "vertical": false
+     }
+    ],
+    "installation": [
+     {
+      "id": "DFUvW4FD9Mw",
+      "titre": "Tavélia en main, le détail de la fixation sur l’anneau de bois",
+      "duree": 27,
+      "vertical": true
+     }
+    ]
+   }
+  },
+  {
+   "produit": "Nocélia",
+   "product_id": "gid://shopify/Product/12665164202302",
+   "handle": "nocelia-plafonnier-en-bois-et-tissu",
+   "template": "product",
+   "total_medias": 18,
+   "nb_videos_youtube": 5,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902118744382",
+     "position": 14,
+     "alt": "Nocélia, le relief du tissu beige vu de près",
+     "originUrl": "https://youtu.be/B4fQA2mPpGE",
+     "embedUrl": "https://www.youtube.com/embed/B4fQA2mPpGE",
+     "youtube_id": "B4fQA2mPpGE",
+     "titre_youtube": "Nocélia, le relief du tissu beige vu de près",
+     "duree_s": 46,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Seule vidéo courte en format paysage ; sert de présentation."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46920357478718",
+     "position": 15,
+     "alt": "Nocélia allumé, les ondulations du tissu beige",
+     "originUrl": "https://youtu.be/tsQ2wCS97R8",
+     "embedUrl": "https://www.youtube.com/embed/tsQ2wCS97R8",
+     "youtube_id": "tsQ2wCS97R8",
+     "titre_youtube": "Nocélia allumé, les ondulations du tissu beige",
+     "duree_s": 29,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "ambiance",
+     "raison": "Montre le rendu allumé."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923716133182",
+     "position": 16,
+     "alt": "Nocélia, du bouton en bois à la rosace noire",
+     "originUrl": "https://youtu.be/sn4wHUZx9X8",
+     "embedUrl": "https://www.youtube.com/embed/sn4wHUZx9X8",
+     "youtube_id": "sn4wHUZx9X8",
+     "titre_youtube": "Nocélia, du bouton en bois à la rosace noire",
+     "duree_s": 28,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Gros plan sur les pièces et finitions."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923820237118",
+     "position": 17,
+     "alt": "Nocélia, du montage du diffuseur en tissu au plafonnier assemblé",
+     "originUrl": "https://youtu.be/jXefpdA34zE",
+     "embedUrl": "https://www.youtube.com/embed/jXefpdA34zE",
+     "youtube_id": "jXefpdA34zE",
+     "titre_youtube": "Nocélia, du montage du diffuseur en tissu au plafonnier assemblé",
+     "duree_s": 159,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "installation",
+     "raison": "Vidéo de montage complète."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923916935486",
+     "position": 18,
+     "alt": "Nocélia, l’assemblage du bois tourné et du tissu festonné",
+     "originUrl": "https://youtu.be/Yk9JMy4bNME",
+     "embedUrl": "https://www.youtube.com/embed/Yk9JMy4bNME",
+     "youtube_id": "Yk9JMy4bNME",
+     "titre_youtube": "Nocélia, l’assemblage du bois tourné et du tissu festonné",
+     "duree_s": 150,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "retirer",
+     "raison": "Deuxième vidéo de montage de 2 min 30 : une seule suffit (Rio choisit la plus claire)."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46920357478718",
+    "gid://shopify/ExternalVideo/46923716133182",
+    "gid://shopify/ExternalVideo/46923820237118",
+    "gid://shopify/ExternalVideo/46923916935486"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "sn4wHUZx9X8",
+      "titre": "Nocélia, du bouton en bois à la rosace noire",
+      "duree": 28,
+      "vertical": true
+     }
+    ],
+    "ambiance": [
+     {
+      "id": "tsQ2wCS97R8",
+      "titre": "Nocélia allumé, les ondulations du tissu beige",
+      "duree": 29,
+      "vertical": true
+     }
+    ],
+    "installation": [
+     {
+      "id": "jXefpdA34zE",
+      "titre": "Nocélia, du montage du diffuseur en tissu au plafonnier assemblé",
+      "duree": 159,
+      "vertical": false
+     }
+    ]
+   }
+  },
+  {
+   "produit": "Élodane",
+   "product_id": "gid://shopify/Product/12665173147966",
+   "handle": "elodane-plafonnier-ondule-effet-bois",
+   "template": "product",
+   "total_medias": 18,
+   "nb_videos_youtube": 3,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902118908222",
+     "position": 16,
+     "alt": "Élodane, du noir et noyer au blanc et bois clair",
+     "originUrl": "https://youtu.be/FtoSsLbXssU",
+     "embedUrl": "https://www.youtube.com/embed/FtoSsLbXssU",
+     "youtube_id": "FtoSsLbXssU",
+     "titre_youtube": "Élodane, du noir et noyer au blanc et bois clair",
+     "duree_s": 44,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Présentation générale des deux finitions."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923619565886",
+     "position": 17,
+     "alt": "Élodane au plafond, effet bois clair ou effet noyer ?",
+     "originUrl": "https://youtu.be/VYIoKZ7uR8E",
+     "embedUrl": "https://www.youtube.com/embed/VYIoKZ7uR8E",
+     "youtube_id": "VYIoKZ7uR8E",
+     "titre_youtube": "Élodane au plafond, effet bois clair ou effet noyer ?",
+     "duree_s": 24,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Aide au choix de la finition."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923836031294",
+     "position": 18,
+     "alt": "Élodane allumé, un plafonnier blanc à effet bois clair",
+     "originUrl": "https://youtu.be/E9fsCXJ-A9c",
+     "embedUrl": "https://www.youtube.com/embed/E9fsCXJ-A9c",
+     "youtube_id": "E9fsCXJ-A9c",
+     "titre_youtube": "Élodane allumé, un plafonnier blanc à effet bois clair",
+     "duree_s": 14,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "ambiance",
+     "raison": "Rendu allumé."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46923619565886",
+    "gid://shopify/ExternalVideo/46923836031294"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "VYIoKZ7uR8E",
+      "titre": "Élodane au plafond, effet bois clair ou effet noyer ?",
+      "duree": 24,
+      "vertical": true
+     }
+    ],
+    "ambiance": [
+     {
+      "id": "E9fsCXJ-A9c",
+      "titre": "Élodane allumé, un plafonnier blanc à effet bois clair",
+      "duree": 14,
+      "vertical": true
+     }
+    ],
+    "installation": []
+   }
+  },
+  {
+   "produit": "Bosquet",
+   "product_id": "gid://shopify/Product/12665254773054",
+   "handle": "bosquet-plafonnier-bois-tige-perlee",
+   "template": "product",
+   "total_medias": 29,
+   "nb_videos_youtube": 13,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902118973758",
+     "position": 17,
+     "alt": "Bosquet, un plafonnier en bois à trois perles",
+     "originUrl": "https://youtu.be/rrJ-v3iYAn8",
+     "embedUrl": "https://www.youtube.com/embed/rrJ-v3iYAn8",
+     "youtube_id": "rrJ-v3iYAn8",
+     "titre_youtube": "Bosquet, un plafonnier en bois à trois perles",
+     "duree_s": 44,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Présentation générale."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46920354300222",
+     "position": 18,
+     "alt": "Bosquet, quel diffuseur choisir entre le verre et l’effet albâtre ?",
+     "originUrl": "https://youtu.be/YItWmBCTwhc",
+     "embedUrl": "https://www.youtube.com/embed/YItWmBCTwhc",
+     "youtube_id": "YItWmBCTwhc",
+     "titre_youtube": "Bosquet, quel diffuseur choisir entre le verre et l’effet albâtre ?",
+     "duree_s": 70,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "details",
+     "raison": "La meilleure des 5 vidéos de comparaison : elle répond à la question du choix."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923699487038",
+     "position": 19,
+     "alt": "Bosquet, deux diffuseurs sur une même tige perlée",
+     "originUrl": "https://youtu.be/UQiLweJEL9Y",
+     "embedUrl": "https://www.youtube.com/embed/UQiLweJEL9Y",
+     "youtube_id": "UQiLweJEL9Y",
+     "titre_youtube": "Bosquet, deux diffuseurs sur une même tige perlée",
+     "duree_s": 37,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Comparaison verre/albâtre déjà couverte."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923786256702",
+     "position": 20,
+     "alt": "Plafonnier Bosquet, comparer l’effet albâtre blanc et le verre",
+     "originUrl": "https://youtu.be/QbH2p5XYt8o",
+     "embedUrl": "https://www.youtube.com/embed/QbH2p5XYt8o",
+     "youtube_id": "QbH2p5XYt8o",
+     "titre_youtube": "Plafonnier Bosquet, comparer l’effet albâtre blanc et le verre",
+     "duree_s": 37,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Comparaison verre/albâtre déjà couverte."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923876696382",
+     "position": 21,
+     "alt": "Bosquet, verre ou effet albâtre en 20 secondes",
+     "originUrl": "https://youtu.be/AyMpDdlilbQ",
+     "embedUrl": "https://www.youtube.com/embed/AyMpDdlilbQ",
+     "youtube_id": "AyMpDdlilbQ",
+     "titre_youtube": "Bosquet, verre ou effet albâtre en 20 secondes",
+     "duree_s": 20,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Comparaison verre/albâtre déjà couverte."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923979653438",
+     "position": 22,
+     "alt": "Bosquet, les deux finitions du diffuseur sous la rosace dorée",
+     "originUrl": "https://youtu.be/dfU_KTbjfxs",
+     "embedUrl": "https://www.youtube.com/embed/dfU_KTbjfxs",
+     "youtube_id": "dfU_KTbjfxs",
+     "titre_youtube": "Bosquet, les deux finitions du diffuseur sous la rosace dorée",
+     "duree_s": 77,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "retirer",
+     "raison": "Comparaison verre/albâtre déjà couverte (77 s)."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924021039422",
+     "position": 23,
+     "alt": "Bosquet, le rendu blanc nuagé du diffuseur",
+     "originUrl": "https://youtu.be/WDwQqFMK17s",
+     "embedUrl": "https://www.youtube.com/embed/WDwQqFMK17s",
+     "youtube_id": "WDwQqFMK17s",
+     "titre_youtube": "Bosquet, le rendu blanc nuagé du diffuseur",
+     "duree_s": 25,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Détail d'un seul diffuseur, déjà visible dans la comparaison."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924041290046",
+     "position": 24,
+     "alt": "Bosquet, le contraste entre les perles en bois et le diffuseur blanc",
+     "originUrl": "https://youtu.be/JgG2RcgFFwY",
+     "embedUrl": "https://www.youtube.com/embed/JgG2RcgFFwY",
+     "youtube_id": "JgG2RcgFFwY",
+     "titre_youtube": "Bosquet, le contraste entre les perles en bois et le diffuseur blanc",
+     "duree_s": 17,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Redondante avec le gros plan gardé."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924056559934",
+     "position": 25,
+     "alt": "Bosquet, les reflets ambrés du globe brillant",
+     "originUrl": "https://youtu.be/vA3svwoYKIA",
+     "embedUrl": "https://www.youtube.com/embed/vA3svwoYKIA",
+     "youtube_id": "vA3svwoYKIA",
+     "titre_youtube": "Bosquet, les reflets ambrés du globe brillant",
+     "duree_s": 19,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Même sujet que « allumé et éteint »."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924079333694",
+     "position": 26,
+     "alt": "Bosquet vu de près, la rosace dorée et les trois perles",
+     "originUrl": "https://youtu.be/wjhJZpkcRPk",
+     "embedUrl": "https://www.youtube.com/embed/wjhJZpkcRPk",
+     "youtube_id": "wjhJZpkcRPk",
+     "titre_youtube": "Bosquet vu de près, la rosace dorée et les trois perles",
+     "duree_s": 24,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Gros plan sur la rosace et les perles."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924091752766",
+     "position": 27,
+     "alt": "Bosquet allumé et éteint, le détail des veines ambrées",
+     "originUrl": "https://youtu.be/03stFCqV0_M",
+     "embedUrl": "https://www.youtube.com/embed/03stFCqV0_M",
+     "youtube_id": "03stFCqV0_M",
+     "titre_youtube": "Bosquet allumé et éteint, le détail des veines ambrées",
+     "duree_s": 45,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "ambiance",
+     "raison": "Montre le rendu allumé puis éteint."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924099453246",
+     "position": 28,
+     "alt": "Bosquet, du globe brillant à la tige perlée",
+     "originUrl": "https://youtu.be/wxTRNqVnHDQ",
+     "embedUrl": "https://www.youtube.com/embed/wxTRNqVnHDQ",
+     "youtube_id": "wxTRNqVnHDQ",
+     "titre_youtube": "Bosquet, du globe brillant à la tige perlée",
+     "duree_s": 40,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "retirer",
+     "raison": "Deuxième présentation générale, proche de celle de la galerie."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924108366142",
+     "position": 29,
+     "alt": "Les pièces du plafonnier Bosquet en cours de montage",
+     "originUrl": "https://youtu.be/9TFBLhRvcCY",
+     "embedUrl": "https://www.youtube.com/embed/9TFBLhRvcCY",
+     "youtube_id": "9TFBLhRvcCY",
+     "titre_youtube": "Les pièces du plafonnier Bosquet en cours de montage",
+     "duree_s": 143,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "installation",
+     "raison": "Vidéo de montage."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46920354300222",
+    "gid://shopify/ExternalVideo/46923699487038",
+    "gid://shopify/ExternalVideo/46923786256702",
+    "gid://shopify/ExternalVideo/46923876696382",
+    "gid://shopify/ExternalVideo/46923979653438",
+    "gid://shopify/ExternalVideo/46924021039422",
+    "gid://shopify/ExternalVideo/46924041290046",
+    "gid://shopify/ExternalVideo/46924056559934",
+    "gid://shopify/ExternalVideo/46924079333694",
+    "gid://shopify/ExternalVideo/46924091752766",
+    "gid://shopify/ExternalVideo/46924099453246",
+    "gid://shopify/ExternalVideo/46924108366142"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "YItWmBCTwhc",
+      "titre": "Bosquet, quel diffuseur choisir entre le verre et l’effet albâtre ?",
+      "duree": 70,
+      "vertical": false
+     },
+     {
+      "id": "wjhJZpkcRPk",
+      "titre": "Bosquet vu de près, la rosace dorée et les trois perles",
+      "duree": 24,
+      "vertical": true
+     }
+    ],
+    "ambiance": [
+     {
+      "id": "03stFCqV0_M",
+      "titre": "Bosquet allumé et éteint, le détail des veines ambrées",
+      "duree": 45,
+      "vertical": false
+     }
+    ],
+    "installation": [
+     {
+      "id": "9TFBLhRvcCY",
+      "titre": "Les pièces du plafonnier Bosquet en cours de montage",
+      "duree": 143,
+      "vertical": true
+     }
+    ]
+   }
+  },
+  {
+   "produit": "Aviateur",
+   "product_id": "gid://shopify/Product/12665363562814",
+   "handle": "aviateur-plafonnier-en-forme-d-avion",
+   "template": "product.mdc-aviateur",
+   "total_medias": 17,
+   "nb_videos_youtube": 3,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902118613310",
+     "position": 15,
+     "alt": "Aviateur, un plafonnier beige en forme d’avion",
+     "originUrl": "https://youtu.be/Ikm3-1NTQgQ",
+     "embedUrl": "https://www.youtube.com/embed/Ikm3-1NTQgQ",
+     "youtube_id": "Ikm3-1NTQgQ",
+     "titre_youtube": "Aviateur, un plafonnier beige en forme d’avion",
+     "duree_s": 36,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Présentation générale."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46920337359166",
+     "position": 16,
+     "alt": "Aviateur beige, les ailes du plafonnier s’illuminent",
+     "originUrl": "https://youtu.be/wcXFxvtG6p0",
+     "embedUrl": "https://www.youtube.com/embed/wcXFxvtG6p0",
+     "youtube_id": "wcXFxvtG6p0",
+     "titre_youtube": "Aviateur beige, les ailes du plafonnier s’illuminent",
+     "duree_s": 23,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "ambiance",
+     "raison": "Rendu allumé."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923644895550",
+     "position": 17,
+     "alt": "Aviateur, gros plan sur l’hélice en bois et les ailes ajourées",
+     "originUrl": "https://youtu.be/Gt3xdwyRoE4",
+     "embedUrl": "https://www.youtube.com/embed/Gt3xdwyRoE4",
+     "youtube_id": "Gt3xdwyRoE4",
+     "titre_youtube": "Aviateur, gros plan sur l’hélice en bois et les ailes ajourées",
+     "duree_s": 36,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "details",
+     "raison": "Gros plan matières."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46920337359166",
+    "gid://shopify/ExternalVideo/46923644895550"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "Gt3xdwyRoE4",
+      "titre": "Aviateur, gros plan sur l’hélice en bois et les ailes ajourées",
+      "duree": 36,
+      "vertical": true
+     }
+    ],
+    "ambiance": [
+     {
+      "id": "wcXFxvtG6p0",
+      "titre": "Aviateur beige, les ailes du plafonnier s’illuminent",
+      "duree": 23,
+      "vertical": true
+     }
+    ],
+    "installation": []
+   }
+  },
+  {
+   "produit": "Artéline",
+   "product_id": "gid://shopify/Product/12679635173694",
+   "handle": "arteline-suspension-bras-reglables",
+   "template": "product",
+   "total_medias": 43,
+   "nb_videos_youtube": 6,
+   "videos_shopify_natives": [],
+   "videos_youtube": [
+    {
+     "media_id": "gid://shopify/ExternalVideo/46902118777150",
+     "position": 38,
+     "alt": "Artéline en détail, le disque jaune ocre et la rotule chromée",
+     "originUrl": "https://youtu.be/DHeM-Eu-d2E",
+     "embedUrl": "https://www.youtube.com/embed/DHeM-Eu-d2E",
+     "youtube_id": "DHeM-Eu-d2E",
+     "titre_youtube": "Artéline en détail, le disque jaune ocre et la rotule chromée",
+     "duree_s": 32,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "details",
+     "raison": "Gros plan ; à vérifier : le jaune ocre est-il vendu sur la fiche ?"
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46920277295422",
+     "position": 39,
+     "alt": "Comment régler le bras de la suspension Artéline jaune ocre ?",
+     "originUrl": "https://youtu.be/WdjbKEoB3TA",
+     "embedUrl": "https://www.youtube.com/embed/WdjbKEoB3TA",
+     "youtube_id": "WdjbKEoB3TA",
+     "titre_youtube": "Comment régler le bras de la suspension Artéline jaune ocre ?",
+     "duree_s": 25,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "installation",
+     "raison": "Explique le réglage du bras."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46920320352574",
+     "position": 40,
+     "alt": "Inspiration Artéline, une suspension dans les tons crème et bordeaux",
+     "originUrl": "https://youtu.be/Wa-u01fZ2dU",
+     "embedUrl": "https://www.youtube.com/embed/Wa-u01fZ2dU",
+     "youtube_id": "Wa-u01fZ2dU",
+     "titre_youtube": "Inspiration Artéline, une suspension dans les tons crème et bordeaux",
+     "duree_s": 37,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "ambiance",
+     "raison": "Vidéo d'inspiration en format paysage."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923852775742",
+     "position": 41,
+     "alt": "Inspiration Artéline, une touche bordeaux sur un disque crème",
+     "originUrl": "https://youtu.be/AJY4RVHAMiA",
+     "embedUrl": "https://www.youtube.com/embed/AJY4RVHAMiA",
+     "youtube_id": "AJY4RVHAMiA",
+     "titre_youtube": "Inspiration Artéline, une touche bordeaux sur un disque crème",
+     "duree_s": 21,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "retirer",
+     "raison": "Même sujet que l'inspiration de 37 s."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46923971821886",
+     "position": 42,
+     "alt": "Artéline en rouge rubis, le bras réglable en mouvement",
+     "originUrl": "https://youtu.be/G7ZctPuQ480",
+     "embedUrl": "https://www.youtube.com/embed/G7ZctPuQ480",
+     "youtube_id": "G7ZctPuQ480",
+     "titre_youtube": "Artéline en rouge rubis, le bras réglable en mouvement",
+     "duree_s": 19,
+     "format": "vertical",
+     "onglet_youtube": "Shorts",
+     "decision": "galerie",
+     "raison": "2e vidéo de galerie : montre le bras qui bouge, dans le coloris de la photo principale."
+    },
+    {
+     "media_id": "gid://shopify/ExternalVideo/46924000198974",
+     "position": 43,
+     "alt": "Artéline, la suspension vert émeraude sur bras chromé",
+     "originUrl": "https://youtu.be/uSyuDyzXbjE",
+     "embedUrl": "https://www.youtube.com/embed/uSyuDyzXbjE",
+     "youtube_id": "uSyuDyzXbjE",
+     "titre_youtube": "Artéline, la suspension vert émeraude sur bras chromé",
+     "duree_s": 46,
+     "format": "paysage",
+     "onglet_youtube": "Vidéos",
+     "decision": "galerie",
+     "raison": "Présentation générale la plus longue."
+    }
+   ],
+   "media_ids_a_detacher": [
+    "gid://shopify/ExternalVideo/46902118777150",
+    "gid://shopify/ExternalVideo/46920277295422",
+    "gid://shopify/ExternalVideo/46920320352574",
+    "gid://shopify/ExternalVideo/46923852775742"
+   ],
+   "metachamp_propose": {
+    "details": [
+     {
+      "id": "DHeM-Eu-d2E",
+      "titre": "Artéline en détail, le disque jaune ocre et la rotule chromée",
+      "duree": 32,
+      "vertical": false
+     }
+    ],
+    "ambiance": [
+     {
+      "id": "Wa-u01fZ2dU",
+      "titre": "Inspiration Artéline, une suspension dans les tons crème et bordeaux",
+      "duree": 37,
+      "vertical": false
+     }
+    ],
+    "installation": [
+     {
+      "id": "WdjbKEoB3TA",
+      "titre": "Comment régler le bras de la suspension Artéline jaune ocre ?",
+      "duree": 25,
+      "vertical": true
+     }
+    ]
+   }
+  }
+ ]
+}

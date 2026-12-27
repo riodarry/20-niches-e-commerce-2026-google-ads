@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-02",
+  "account": "336-189-8592",
+  "source_campaign": {
+    "id": "24193017269",
+    "name": "Pmax feed only"
+  },
+  "target_campaign": {
+    "id": "24574244879",
+    "name": "PMax Belgique"
+  },
+  "tool": "Windsor execute_action update_asset_group_assets (add only)",
+  "skipped": "Groupe de composants 1 (FR 6743697652 / BE 6779248527), image sets already identical",
+  "groups": [
+    {
+      "name": "Appliques murales",
+      "fr_asset_group_id": "6780400126",
+      "be_asset_group_id": "6780509241",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445114361053",
+          "445114370833"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445114371127"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Appliques murales' (id 6780509241) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    },
+    {
+      "name": "Éclairage extérieur",
+      "fr_asset_group_id": "6780400453",
+      "be_asset_group_id": "6780509280",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445114418302",
+          "445185855084"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445114418125"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Éclairage extérieur' (id 6780509280) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    },
+    {
+      "name": "Noël",
+      "fr_asset_group_id": "6780402391",
+      "be_asset_group_id": "6780426398",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445013211014",
+          "445114514860"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445185950988"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Noël' (id 6780426398) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    },
+    {
+      "name": "Ventilateurs de plafond",
+      "fr_asset_group_id": "6780406948",
+      "be_asset_group_id": "6780403672",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445114580269",
+          "445186003782"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445114552252"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Ventilateurs de plafond' (id 6780403672) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    },
+    {
+      "name": "Lampadaires",
+      "fr_asset_group_id": "6780407314",
+      "be_asset_group_id": "6780426515",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445013318702",
+          "445114614355"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445186028904"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Lampadaires' (id 6780426515) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    },
+    {
+      "name": "Lampes de table et de chevet",
+      "fr_asset_group_id": "6780423098",
+      "be_asset_group_id": "6780426200",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445168353241",
+          "445240090500"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445240191459"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Lampes de table et de chevet' (id 6780426200) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    },
+    {
+      "name": "Plafonniers",
+      "fr_asset_group_id": "6780424988",
+      "be_asset_group_id": "6780509346",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445012873253",
+          "445012873331"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445012874948"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Plafonniers' (id 6780509346) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    },
+    {
+      "name": "Suspensions et lustres",
+      "fr_asset_group_id": "6780425102",
+      "be_asset_group_id": "6780426368",
+      "before_be": {
+        "landscape": 1,
+        "square": 1,
+        "portrait": 0
+      },
+      "added": {
+        "marketing_image_asset_ids": [],
+        "square_marketing_image_asset_ids": [
+          "445068046436",
+          "445168473223"
+        ],
+        "portrait_marketing_image_asset_ids": [
+          "445068007433"
+        ]
+      },
+      "after_be": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "fr_counts": {
+        "landscape": 1,
+        "square": 3,
+        "portrait": 1
+      },
+      "result": "Asset group 'Suspensions et lustres' (id 6780426368) updated: added 2 square images, 1 portrait image. It now has 3 square images, 1 portrait image. To reverse it, call update_asset_group_assets again with add and remove swapped."
+    }
+  ]
+}

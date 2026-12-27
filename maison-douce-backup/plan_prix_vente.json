@@ -1,0 +1,112 @@
+{
+ "gid://shopify/Product/12591833415998": [
+  {
+   "id": "gid://shopify/ProductVariant/54343403405630",
+   "price": "98.90",
+   "_t": "GlowTree | Éclairage extérieur / Petit · 31 cm de diamètre",
+   "_old": "98.59"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54343403471166",
+   "price": "234.90",
+   "_t": "GlowTree | Éclairage extérieur / Grand · 44 cm de diamètre",
+   "_old": "234.59"
+  }
+ ],
+ "gid://shopify/Product/12591833710910": [
+  {
+   "id": "gid://shopify/ProductVariant/54343404093758",
+   "price": "53.90",
+   "_t": "Rétalis | Lampe de table sans  / Or",
+   "_old": "54.40"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54343404126526",
+   "price": "53.90",
+   "_t": "Rétalis | Lampe de table sans  / Argent",
+   "_old": "54.40"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54343404159294",
+   "price": "53.90",
+   "_t": "Rétalis | Lampe de table sans  / Noir",
+   "_old": "54.40"
+  }
+ ],
+ "gid://shopify/Product/12591835578686": [
+  {
+   "id": "gid://shopify/ProductVariant/54343410549054",
+   "price": "57.90",
+   "_t": "Orélia | Lampe de table en ver / Blanc",
+   "_old": "57.80"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54539173953854",
+   "price": "77.90",
+   "_t": "Orélia | Lampe de table en ver / Crème",
+   "_old": "78.19"
+  }
+ ],
+ "gid://shopify/Product/12591837577534": [
+  {
+   "id": "gid://shopify/ProductVariant/54343421362494",
+   "price": "50.90",
+   "_t": "Élan | Applique murale LED min / 60CM",
+   "_old": "50.94"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54343421460798",
+   "price": "60.90",
+   "_t": "Élan | Applique murale LED min / 80CM",
+   "_old": "61.14"
+  }
+ ],
+ "gid://shopify/Product/12599830413630": [
+  {
+   "id": "gid://shopify/ProductVariant/54391918297406",
+   "price": "59.90",
+   "_t": "Astérie | Plafonnier globe — N / Noir",
+   "_old": "59.78"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54391918330174",
+   "price": "59.90",
+   "_t": "Astérie | Plafonnier globe — N / Blanc",
+   "_old": "59.78"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54391918362942",
+   "price": "66.90",
+   "_t": "Astérie | Plafonnier globe — N / Doré",
+   "_old": "66.58"
+  }
+ ],
+ "gid://shopify/Product/12599831068990": [
+  {
+   "id": "gid://shopify/ProductVariant/54391927406910",
+   "price": "102.90",
+   "_t": "Veine | Applique verticale — F / Noir · 40 cm de haut",
+   "_old": "102.67"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54391927472446",
+   "price": "124.90",
+   "_t": "Veine | Applique verticale — F / Noir · 50 cm de haut",
+   "_old": "125.12"
+  }
+ ],
+ "gid://shopify/Product/12628823834942": [
+  {
+   "id": "gid://shopify/ProductVariant/54524650062142",
+   "price": "86.90",
+   "_t": "Suspension dôme — Noir ou oran / Noir",
+   "_old": "86.98"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/54524650094910",
+   "price": "86.90",
+   "_t": "Suspension dôme — Noir ou oran / Orange",
+   "_old": "86.98"
+  }
+ ]
+}

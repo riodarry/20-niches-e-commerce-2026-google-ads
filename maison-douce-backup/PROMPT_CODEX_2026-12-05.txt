@@ -1,0 +1,40 @@
+Tu travailles sur la boutique Shopify « Maison Douce » (maisondoucecompagnie.com, admin ji6ws2-n0). Ne touche pas à Nidopia.
+
+RÈGLES
+- Avant chaque modification, vérifie en haut de l'admin que la boutique ouverte est bien « Maison Douce ».
+- Ne saisis aucun mot de passe et ne m'en demande aucun. Si une connexion est demandée, arrête-toi et préviens-moi.
+- N'invente rien : ni avis, ni délai, ni stock, ni code-barres. Aucune mention d'IA dans un texte visible par les clients.
+- Ne modifie ni les prix, ni les budgets publicitaires, ni le thème.
+- Fais une capture avant et après chaque modification.
+
+TÂCHE 1 — Politique d'expédition
+Shopify → Paramètres → Politiques → Politique d'expédition.
+Remplace uniquement ces deux paragraphes. Le reste de la politique ne change pas.
+ANCIEN :
+« Une préparation rapide. Expédiée sous 24 h ouvrées, livraison en 5 à 8 jours ouvrés, sauf délai spécifique indiqué sur la fiche produit.
+Nous comptons les jours du lundi au vendredi : les samedis et dimanches ne sont pas inclus. Ces délais sont estimatifs et peuvent varier en cas d’aléa de transport. »
+NOUVEAU :
+« Une préparation rapide. Expédiée sous 24 h, 7 jours sur 7 (hors jours fériés), livraison en 5 à 8 jours ouvrés au total, sauf délai spécifique indiqué sur la fiche produit.
+L’expédition a lieu aussi le week-end ; le transport, lui, se compte du lundi au vendredi, hors jours fériés. Ces délais sont estimatifs et peuvent varier en cas d’aléa de transport. »
+Garde le gras sur « rapide », « 24 h, 7 jours sur 7 », « 5 à 8 jours ouvrés » et « Ces délais sont estimatifs ». Enregistre, puis vérifie la page publique /policies/shipping-policy.
+
+TÂCHE 2 — Merchant Center (compte 5818514798), réglages d'expédition
+Paramètres → Expédition et retours, pour la France et pour la Belgique :
+- Préparation de la commande : 0 à 1 jour, jours de préparation du lundi au dimanche (samedi et dimanche cochés), heure limite inchangée.
+- Transport : 4 à 7 jours, jours de transport du lundi au vendredi.
+- Frais de livraison : gratuits. Ne change rien d'autre.
+Note la configuration avant modification. Si le service de livraison est géré par l'application Google & YouTube de Shopify et n'est pas modifiable dans Merchant Center, ne force rien : dis-moi où il est géré.
+
+TÂCHE 3 — Test du bouton « Commander avec PayPal » (sans payer)
+Sur un téléphone ou en affichage mobile, ouvre https://maisondoucecompagnie.com/products/lampe-de-table-champignon-noir-ou-blanc
+1. Touche le bouton jaune « Commander avec PayPal » sous « Ajouter au panier ».
+2. Vérifie que la page de paiement s'ouvre avec Girolle + la lampe cadeau à 0 € + le code MAISON15.
+3. Touche le bouton PayPal en haut de la page de paiement et vérifie que la fenêtre PayPal s'ouvre. Ferme-la sans payer.
+4. Vérifie aussi que le paiement par carte est proposé et ne renvoie pas d'erreur.
+Envoie-moi des captures de chaque étape. Ensuite, vide le panier.
+
+TÂCHE 4 — Avis clients et prix concurrents
+Suis la consigne du fichier CONSIGNE_CODEX_AVIS_ET_PRIX_2026-12-05.md (dans le dossier maison-douce-backup), dans l'ordre. Rappel important : un client qui a déjà laissé un avis (sur un produit ou sur la boutique) ne reçoit plus aucune demande. Un seul message par client, sans relance pour les anciennes commandes.
+
+COMPTE RENDU ATTENDU
+Pour chaque tâche : fait / pas fait / bloqué, avec la raison, et les captures. Pour la tâche 4 : la liste des clients exclus, le nombre de demandes envoyées et le tableau des prix concurrents.

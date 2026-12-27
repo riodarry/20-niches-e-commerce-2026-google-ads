@@ -1,0 +1,2318 @@
+{
+  "markets": {
+    "Autriche (de)": {
+      "locationCode_languageCode": "AT_de",
+      "mots_cles_retenus": 46,
+      "mots_cles_comptes_apres_dedoublonnage": 41,
+      "volume_total_mensuel": 75880,
+      "dont_sapin_terme_generique": 0,
+      "volume_par_categorie": {
+        "Lampadaires": 13390,
+        "Plafonniers": 12560,
+        "Suspensions": 7700,
+        "Appliques murales": 7190,
+        "Ventilateurs de plafond": 6800,
+        "Luminaires (générique)": 5780,
+        "Lampes à poser": 4480,
+        "Lampes de chevet": 3600,
+        "Sapins de Noël artificiels": 3490,
+        "Éclairage extérieur / appliques extérieures": 3490,
+        "Lustres": 3200,
+        "Veilleuses / chambre enfant": 1880,
+        "Lampes de bureau": 1600,
+        "Villages de Noël": 720
+      },
+      "top_15": [
+        {
+          "mot_cle": "deckenleuchte",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "stehlampe",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "deckenventilator",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "lampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "nachttischlampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "stehlampe wohnzimmer",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "tischlampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "deckenlampe",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "deckenventilator mit licht",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "hängelampe",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "pendelleuchte",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "wandleuchte",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "hängeleuchte",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "kronleuchter",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "künstlicher weihnachtsbaum",
+          "volume": 1600
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "deckenleuchten",
+          "doublon_de": "deckenleuchte",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "lampen",
+          "doublon_de": "lampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "nachttischlampen",
+          "doublon_de": "nachttischlampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "tischlampen",
+          "doublon_de": "tischlampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "hängelampen",
+          "doublon_de": "hängelampe",
+          "volume": 2400
+        }
+      ]
+    },
+    "Belgique (fr)": {
+      "locationCode_languageCode": "BE_fr",
+      "mots_cles_retenus": 38,
+      "mots_cles_comptes_apres_dedoublonnage": 29,
+      "volume_total_mensuel": 56160,
+      "dont_sapin_terme_generique": 0,
+      "volume_par_categorie": {
+        "Luminaires (générique)": 10310,
+        "Lampadaires": 10180,
+        "Ventilateurs de plafond": 5300,
+        "Appliques murales": 4200,
+        "Plafonniers": 4200,
+        "Lustres": 4000,
+        "Suspensions": 3600,
+        "Lampes de chevet": 2900,
+        "Sapins de Noël artificiels": 2600,
+        "Lampes à poser": 2600,
+        "Éclairage extérieur / appliques extérieures": 2350,
+        "Lampes de bureau": 1600,
+        "Veilleuses / chambre enfant": 880,
+        "Lampes champignon": 720,
+        "Villages de Noël": 720
+      },
+      "top_15": [
+        {
+          "mot_cle": "lampe",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "lampe sur pied",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "lampadaire",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "luminaire",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "luminaire suspension",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "applique murale",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "lampe de chevet",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "plafonnier",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "ventilateur de plafond",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "lustre",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "ventilateur plafond",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "lampe bureau",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "lustre salon",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "sapin de noel artificiel",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "applique murale intérieur",
+          "volume": 1300
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "lampes",
+          "doublon_de": "lampe",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "lampadaires",
+          "doublon_de": "lampadaire",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "luminaires",
+          "doublon_de": "luminaire",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "suspension luminaire",
+          "doublon_de": "luminaire suspension",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "appliques murales",
+          "doublon_de": "applique murale",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "lampes de chevet",
+          "doublon_de": "lampe de chevet",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "lampe de bureau",
+          "doublon_de": "lampe bureau",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "sapin de noël artificiel",
+          "doublon_de": "sapin de noel artificiel",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "applique murale extérieure",
+          "doublon_de": "applique murale extérieur",
+          "volume": 880
+        }
+      ]
+    },
+    "Belgique (nl)": {
+      "locationCode_languageCode": "BE_nl",
+      "mots_cles_retenus": 51,
+      "mots_cles_comptes_apres_dedoublonnage": 44,
+      "volume_total_mensuel": 97430,
+      "dont_sapin_terme_generique": 0,
+      "volume_par_categorie": {
+        "Luminaires (générique)": 22060,
+        "Lampadaires": 14800,
+        "Suspensions": 9970,
+        "Ventilateurs de plafond": 7880,
+        "Éclairage extérieur / appliques extérieures": 7720,
+        "Plafonniers": 6300,
+        "Lampes à poser": 6120,
+        "Appliques murales": 5210,
+        "Lustres": 3900,
+        "Veilleuses / chambre enfant": 3780,
+        "Lampes sans fil / rechargeables": 3180,
+        "Lampes de bureau": 2900,
+        "Villages de Noël": 1310,
+        "Lampes de chevet": 1300,
+        "Sapins de Noël artificiels": 1000
+      },
+      "top_15": [
+        {
+          "mot_cle": "staande lamp",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "hanglamp",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "lamp",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "verlichting",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "plafondventilator",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "tafellamp",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "buitenverlichting",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "lampen",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "plafondlamp",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "vloerlamp",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "bureaulamp",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "luster",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "nachtlampje",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "wandlamp",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "verlichting woonkamer",
+          "volume": 2400
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "staande lampen",
+          "doublon_de": "staande lamp",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "hanglampen",
+          "doublon_de": "hanglamp",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "vloerlampen",
+          "doublon_de": "vloerlamp",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "lusters",
+          "doublon_de": "luster",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "kroonluchters",
+          "doublon_de": "kroonluchter",
+          "volume": 1000
+        },
+        {
+          "mot_cle": "wandlampen binnen",
+          "doublon_de": "wandlamp binnen",
+          "volume": 1000
+        },
+        {
+          "mot_cle": "wandlampen buiten",
+          "doublon_de": "wandlamp buiten",
+          "volume": 880
+        }
+      ]
+    },
+    "Tchéquie (cs)": {
+      "locationCode_languageCode": "CZ_cs",
+      "mots_cles_retenus": 27,
+      "mots_cles_comptes_apres_dedoublonnage": 22,
+      "volume_total_mensuel": 66760,
+      "dont_sapin_terme_generique": 4400,
+      "volume_par_categorie": {
+        "Luminaires (générique)": 18100,
+        "Lampadaires": 14580,
+        "Lampes à poser": 8100,
+        "Lustres": 7720,
+        "Ventilateurs de plafond": 5200,
+        "Plafonniers": 4500,
+        "Sapins de Noël (terme générique)": 4400,
+        "Appliques murales": 1440,
+        "Sapins de Noël artificiels": 1000,
+        "Éclairage extérieur / appliques extérieures": 1000,
+        "Veilleuses / chambre enfant": 720
+      },
+      "top_15": [
+        {
+          "mot_cle": "stojací lampa",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "lampa",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "stolní lampa",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "lustr",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "vánoční stromeček",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "stropní ventilátor",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "stropní svítidla",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "lampa do obýváku",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "osvětlení",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "svítidla",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "lustry",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "stojací lampa do obýváku",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "stropní světlo",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "stropní ventilátor se světlem",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "lampy",
+          "volume": 1000
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "stojací lampy",
+          "doublon_de": "stojací lampa",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "stolní lampy",
+          "doublon_de": "stolní lampa",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "stropní ventilátory",
+          "doublon_de": "stropní ventilátor",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "stropní svítidlo",
+          "doublon_de": "stropní svítidla",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "nástěnné lampy",
+          "doublon_de": "nástěnná lampa",
+          "volume": 720
+        }
+      ]
+    },
+    "Allemagne (de)": {
+      "locationCode_languageCode": "DE_de",
+      "mots_cles_retenus": 95,
+      "mots_cles_comptes_apres_dedoublonnage": 89,
+      "volume_total_mensuel": 1160990,
+      "dont_sapin_terme_generique": 0,
+      "volume_par_categorie": {
+        "Lampadaires": 207400,
+        "Plafonniers": 175080,
+        "Luminaires (générique)": 132020,
+        "Appliques murales": 102400,
+        "Suspensions": 101700,
+        "Lampes à poser": 77780,
+        "Sapins de Noël artificiels": 70260,
+        "Ventilateurs de plafond": 67770,
+        "Lampes de chevet": 54620,
+        "Éclairage extérieur / appliques extérieures": 37100,
+        "Lustres": 35200,
+        "Lampes de bureau": 29580,
+        "Veilleuses / chambre enfant": 25200,
+        "Lampes sans fil / rechargeables": 22500,
+        "Lampes champignon": 9000,
+        "Villages de Noël": 8100,
+        "Rideaux lumineux": 5280
+      },
+      "top_15": [
+        {
+          "mot_cle": "stehlampe",
+          "volume": 90500
+        },
+        {
+          "mot_cle": "deckenlampe",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "deckenleuchte",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "lampe",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "stehlampe wohnzimmer",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "tischlampe",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "nachttischlampe",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "deckenventilator",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "künstlicher weihnachtsbaum",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lampen",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "pendelleuchte",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "hängelampe",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "kronleuchter",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "schreibtischlampe",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "deckenlampe wohnzimmer",
+          "volume": 22200
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "deckenleuchten",
+          "doublon_de": "deckenleuchte",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "tischlampen",
+          "doublon_de": "tischlampe",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "nachttischlampen",
+          "doublon_de": "nachttischlampe",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "hängelampen",
+          "doublon_de": "hängelampe",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "tannenbaum künstlich",
+          "doublon_de": "künstlicher tannenbaum",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "tischlampe akku",
+          "doublon_de": "akku tischlampe",
+          "volume": 4400
+        }
+      ]
+    },
+    "Danemark (da)": {
+      "locationCode_languageCode": "DK_da",
+      "mots_cles_retenus": 56,
+      "mots_cles_comptes_apres_dedoublonnage": 50,
+      "volume_total_mensuel": 219030,
+      "dont_sapin_terme_generique": 18100,
+      "volume_par_categorie": {
+        "Luminaires (générique)": 35520,
+        "Plafonniers": 30500,
+        "Lampadaires": 27200,
+        "Appliques murales": 26680,
+        "Sapins de Noël (terme générique)": 18100,
+        "Suspensions": 17080,
+        "Lampes à poser": 14800,
+        "Sapins de Noël artificiels": 12300,
+        "Veilleuses / chambre enfant": 9580,
+        "Lampes de chevet": 6000,
+        "Lampes sans fil / rechargeables": 5370,
+        "Éclairage extérieur / appliques extérieures": 4500,
+        "Lustres": 3600,
+        "Lampes de bureau": 3600,
+        "Ventilateurs de plafond": 2900,
+        "Lampes champignon": 1300
+      },
+      "top_15": [
+        {
+          "mot_cle": "gulvlampe",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "juletræ",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "loftlampe",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "væglampe",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "bordlampe",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lamper",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lampe",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "spisebordslampe",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "kunstigt juletræ",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "standerlampe",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "natlampe",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "pendel lampe",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "lysekrone",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "sengelampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "skrivebordslampe",
+          "volume": 3600
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "gulvlamper",
+          "doublon_de": "gulvlampe",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "loftlamper",
+          "doublon_de": "loftlampe",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "væglamper",
+          "doublon_de": "væglampe",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "bordlamper",
+          "doublon_de": "bordlampe",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "skrivebordslamper",
+          "doublon_de": "skrivebordslampe",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "væglamper udendørs",
+          "doublon_de": "væglampe udendørs",
+          "volume": 2900
+        }
+      ]
+    },
+    "Espagne (es)": {
+      "locationCode_languageCode": "ES_es",
+      "mots_cles_retenus": 81,
+      "mots_cles_comptes_apres_dedoublonnage": 62,
+      "volume_total_mensuel": 593200,
+      "dont_sapin_terme_generique": 74000,
+      "volume_par_categorie": {
+        "Ventilateurs de plafond": 200900,
+        "Sapins de Noël (terme générique)": 74000,
+        "Luminaires (générique)": 70590,
+        "Lampadaires": 65280,
+        "Plafonniers": 55600,
+        "Appliques murales": 35970,
+        "Lampes de chevet": 23500,
+        "Lampes à poser": 18690,
+        "Lampes de bureau": 12600,
+        "Éclairage extérieur / appliques extérieures": 9600,
+        "Lampes sans fil / rechargeables": 9000,
+        "Suspensions": 8180,
+        "Veilleuses / chambre enfant": 3190,
+        "Villages de Noël": 1900,
+        "Lampes champignon": 1600,
+        "Lustres": 1300,
+        "Sapins de Noël artificiels": 1300
+      },
+      "top_15": [
+        {
+          "mot_cle": "ventilador de techo",
+          "volume": 110000
+        },
+        {
+          "mot_cle": "árbol de navidad",
+          "volume": 74000
+        },
+        {
+          "mot_cle": "lampara",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lampara de pie",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lampara de techo",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "ventilador de techo con luz",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "ventilador techo",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lampara de mesa",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lámpara de mesita de noche",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "aplique de pared",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "lámpara de pie salón",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "aplique pared",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "lámpara salón",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "flexo",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "iluminación",
+          "volume": 6600
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "ventiladores de techo",
+          "doublon_de": "ventilador de techo",
+          "volume": 110000
+        },
+        {
+          "mot_cle": "lamparas",
+          "doublon_de": "lampara",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lamparas de pie",
+          "doublon_de": "lampara de pie",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lámpara",
+          "doublon_de": "lampara",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lámpara de pie",
+          "doublon_de": "lampara de pie",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lámparas",
+          "doublon_de": "lampara",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lámparas de pie",
+          "doublon_de": "lampara de pie",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lamparas de techo",
+          "doublon_de": "lampara de techo",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lámpara de techo",
+          "doublon_de": "lampara de techo",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lámparas de techo",
+          "doublon_de": "lampara de techo",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lámpara de mesa",
+          "doublon_de": "lampara de mesa",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lámpara mesita de noche",
+          "doublon_de": "lámpara de mesita de noche",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lámparas de mesa",
+          "doublon_de": "lampara de mesa",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lámparas mesita de noche",
+          "doublon_de": "lámpara de mesita de noche",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "apliques de pared",
+          "doublon_de": "aplique de pared",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "apliques pared",
+          "doublon_de": "aplique pared",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "apliques",
+          "doublon_de": "aplique",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "apliques exterior",
+          "doublon_de": "aplique exterior",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "plafón led",
+          "doublon_de": "plafones led",
+          "volume": 2900
+        }
+      ]
+    },
+    "Finlande (fi)": {
+      "locationCode_languageCode": "FI_fi",
+      "mots_cles_retenus": 48,
+      "mots_cles_comptes_apres_dedoublonnage": 46,
+      "volume_total_mensuel": 146410,
+      "dont_sapin_terme_generique": 12100,
+      "volume_par_categorie": {
+        "Plafonniers": 32290,
+        "Lampadaires": 21270,
+        "Lampes à poser": 15900,
+        "Luminaires (générique)": 12590,
+        "Sapins de Noël (terme générique)": 12100,
+        "Appliques murales": 11980,
+        "Rideaux lumineux": 8100,
+        "Éclairage extérieur / appliques extérieures": 6520,
+        "Veilleuses / chambre enfant": 6210,
+        "Suspensions": 4480,
+        "Sapins de Noël artificiels": 4480,
+        "Lustres": 3600,
+        "Lampes sans fil / rechargeables": 3490,
+        "Ventilateurs de plafond": 2400,
+        "Lampes de bureau": 1000
+      },
+      "top_15": [
+        {
+          "mot_cle": "kattovalaisin",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "joulukuusi",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "jalkalamppu",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "lattiavalaisin",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "pöytävalaisin",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "valoverho",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "seinävalaisin",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "pöytälamppu",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "kattokruunu",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "kattolamppu",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "plafondi",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "riippuvalaisin",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "tekokuusi",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "valaisin",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "yövalo",
+          "volume": 3600
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "kattokruunut",
+          "doublon_de": "kattokruunu",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "lattialamput",
+          "doublon_de": "lattialamppu",
+          "volume": 880
+        }
+      ]
+    },
+    "France (fr)": {
+      "locationCode_languageCode": "FR_fr",
+      "mots_cles_retenus": 99,
+      "mots_cles_comptes_apres_dedoublonnage": 87,
+      "volume_total_mensuel": 1399880,
+      "dont_sapin_terme_generique": 0,
+      "volume_par_categorie": {
+        "Ventilateurs de plafond": 324100,
+        "Lampadaires": 174000,
+        "Luminaires (générique)": 173200,
+        "Appliques murales": 133890,
+        "Lampes à poser": 97100,
+        "Lustres": 81390,
+        "Suspensions": 78680,
+        "Plafonniers": 76300,
+        "Lampes de chevet": 67480,
+        "Éclairage extérieur / appliques extérieures": 51220,
+        "Sapins de Noël artificiels": 50020,
+        "Lampes de bureau": 30600,
+        "Lampes sans fil / rechargeables": 20500,
+        "Lampes champignon": 14800,
+        "Veilleuses / chambre enfant": 14800,
+        "Villages de Noël": 9900,
+        "Rideaux lumineux": 1900
+      },
+      "top_15": [
+        {
+          "mot_cle": "ventilateur plafond",
+          "volume": 246000
+        },
+        {
+          "mot_cle": "applique murale",
+          "volume": 74000
+        },
+        {
+          "mot_cle": "lampe",
+          "volume": 74000
+        },
+        {
+          "mot_cle": "lampadaire salon",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "lampe salon",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "luminaire",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "ventilateur de plafond",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "lampadaire",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lampe de chevet",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "luminaire suspension",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lustre",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "plafonnier",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lampe sur pied",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "lustre salon",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "lampe bureau",
+          "volume": 27100
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "appliques murales",
+          "doublon_de": "applique murale",
+          "volume": 74000
+        },
+        {
+          "mot_cle": "lampes",
+          "doublon_de": "lampe",
+          "volume": 74000
+        },
+        {
+          "mot_cle": "luminaires",
+          "doublon_de": "luminaire",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "lampadaires",
+          "doublon_de": "lampadaire",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lampes de chevet",
+          "doublon_de": "lampe de chevet",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "suspension luminaire",
+          "doublon_de": "luminaire suspension",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "plafonniers",
+          "doublon_de": "plafonnier",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lampe de bureau",
+          "doublon_de": "lampe bureau",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "sapin de noël artificiel",
+          "doublon_de": "sapin de noel artificiel",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "applique murale extérieure",
+          "doublon_de": "applique murale extérieur",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "village de noël",
+          "doublon_de": "village de noel",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "lampadaire arceau",
+          "doublon_de": "lampadaire arc",
+          "volume": 4400
+        }
+      ]
+    },
+    "Grèce (el)": {
+      "locationCode_languageCode": "GR_el",
+      "mots_cles_retenus": 23,
+      "mots_cles_comptes_apres_dedoublonnage": 20,
+      "volume_total_mensuel": 89960,
+      "dont_sapin_terme_generique": 32100,
+      "volume_par_categorie": {
+        "Sapins de Noël (terme générique)": 32100,
+        "Luminaires (générique)": 25390,
+        "Éclairage extérieur / appliques extérieures": 9700,
+        "Lampadaires": 5400,
+        "Lampes de bureau": 4900,
+        "Lampes à poser": 4600,
+        "Appliques murales": 2900,
+        "Lampes de chevet": 1900,
+        "Villages de Noël": 1600,
+        "Sapins de Noël artificiels": 880,
+        "Suspensions": 590
+      },
+      "top_15": [
+        {
+          "mot_cle": "χριστουγεννιάτικο δέντρο",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "φωτιστικά",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "χριστουγεννιατικα δεντρα",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "φωτιστικά εξωτερικού χώρου",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "φωτιστικά δαπέδου",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "φωτιστικά σαλονιού",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "πορτατιφ",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "φωτιστικά μπάνιου",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "φωτιστικα γραφειου",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "φωτιστικά τοίχου",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "πορτατιφ κομοδινου",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "χριστουγεννιατικο χωριο",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "φωτιστικό γραφείου",
+          "volume": 1300
+        },
+        {
+          "mot_cle": "πορτατίφ",
+          "volume": 1000
+        },
+        {
+          "mot_cle": "φωτιστικά υπνοδωματίου",
+          "volume": 1000
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "φωτιστικό δαπέδου",
+          "doublon_de": "φωτιστικά δαπέδου",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "φωτιστικό τοίχου",
+          "doublon_de": "φωτιστικά τοίχου",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "κρεμαστό φωτιστικό",
+          "doublon_de": "κρεμαστά φωτιστικά",
+          "volume": 590
+        }
+      ]
+    },
+    "Hongrie (hu)": {
+      "locationCode_languageCode": "HU_hu",
+      "mots_cles_retenus": 43,
+      "mots_cles_comptes_apres_dedoublonnage": 39,
+      "volume_total_mensuel": 141260,
+      "dont_sapin_terme_generique": 12100,
+      "volume_par_categorie": {
+        "Luminaires (générique)": 34620,
+        "Plafonniers": 17500,
+        "Sapins de Noël artificiels": 12820,
+        "Sapins de Noël (terme générique)": 12100,
+        "Lampadaires": 12090,
+        "Éclairage extérieur / appliques extérieures": 10220,
+        "Appliques murales": 8680,
+        "Lustres": 7870,
+        "Lampes à poser": 6600,
+        "Ventilateurs de plafond": 5070,
+        "Lampes de chevet": 4400,
+        "Rideaux lumineux": 3490,
+        "Suspensions": 3200,
+        "Villages de Noël": 1000,
+        "Veilleuses / chambre enfant": 880,
+        "Lampes sans fil / rechargeables": 720
+      },
+      "top_15": [
+        {
+          "mot_cle": "lámpa",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "karácsonyfa",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "mennyezeti lámpa",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "műfenyő",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "állólámpa",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "asztali lámpa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "kültéri lámpa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "csillár",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "fali lámpa",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "led mennyezeti lámpa",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "éjjeli lámpa",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "fürdőszoba lámpa",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "lámpák",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "mennyezeti ventilátor",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "fényfüggöny",
+          "volume": 2900
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "mennyezeti lámpák",
+          "doublon_de": "mennyezeti lámpa",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "asztali lámpák",
+          "doublon_de": "asztali lámpa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "kültéri lámpák",
+          "doublon_de": "kültéri lámpa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "fali lámpák",
+          "doublon_de": "fali lámpa",
+          "volume": 5400
+        }
+      ]
+    },
+    "Irlande (en)": {
+      "locationCode_languageCode": "IE_en",
+      "mots_cles_retenus": 52,
+      "mots_cles_comptes_apres_dedoublonnage": 35,
+      "volume_total_mensuel": 71870,
+      "dont_sapin_terme_generique": 14800,
+      "volume_par_categorie": {
+        "Sapins de Noël (terme générique)": 14800,
+        "Appliques murales": 8710,
+        "Luminaires (générique)": 8700,
+        "Plafonniers": 8470,
+        "Lampadaires": 6710,
+        "Éclairage extérieur / appliques extérieures": 6700,
+        "Lampes de chevet": 3490,
+        "Lampes à poser": 2900,
+        "Lustres": 2400,
+        "Ventilateurs de plafond": 2320,
+        "Suspensions": 1890,
+        "Lampes sans fil / rechargeables": 1600,
+        "Lampes de bureau": 1300,
+        "Sapins de Noël artificiels": 1000,
+        "Veilleuses / chambre enfant": 880
+      },
+      "top_15": [
+        {
+          "mot_cle": "christmas tree",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "floor lamp",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "ceiling light",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "lamp",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "bedside lamp",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "outdoor lighting",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "table lamp",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "wall light",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "chandelier",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "lighting",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "bathroom lighting",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "exterior wall lights",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "outdoor wall light",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "rechargeable wall lights",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "ceiling fan",
+          "volume": 1600
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "christmas trees",
+          "doublon_de": "christmas tree",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "floor lamps",
+          "doublon_de": "floor lamp",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "ceiling lights",
+          "doublon_de": "ceiling light",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "lamps",
+          "doublon_de": "lamp",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "bedside lamps",
+          "doublon_de": "bedside lamp",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "outdoor lights",
+          "doublon_de": "outdoor lighting",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "table lamps",
+          "doublon_de": "table lamp",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "wall lights",
+          "doublon_de": "wall light",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "chandeliers",
+          "doublon_de": "chandelier",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "bathroom lights",
+          "doublon_de": "bathroom lighting",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "outdoor wall lights",
+          "doublon_de": "outdoor wall light",
+          "volume": 1900
+        },
+        {
+          "mot_cle": "ceiling fans",
+          "doublon_de": "ceiling fan",
+          "volume": 1600
+        },
+        {
+          "mot_cle": "desk lamps",
+          "doublon_de": "desk lamp",
+          "volume": 1300
+        },
+        {
+          "mot_cle": "artificial christmas trees",
+          "doublon_de": "artificial christmas tree",
+          "volume": 1000
+        },
+        {
+          "mot_cle": "ceiling fans with lights",
+          "doublon_de": "ceiling fan with light",
+          "volume": 720
+        },
+        {
+          "mot_cle": "led ceiling lights",
+          "doublon_de": "led ceiling light",
+          "volume": 720
+        },
+        {
+          "mot_cle": "wall lamps",
+          "doublon_de": "wall lamp",
+          "volume": 590
+        }
+      ]
+    },
+    "Italie (it)": {
+      "locationCode_languageCode": "IT_it",
+      "mots_cles_retenus": 86,
+      "mots_cles_comptes_apres_dedoublonnage": 73,
+      "volume_total_mensuel": 585820,
+      "dont_sapin_terme_generique": 90500,
+      "volume_par_categorie": {
+        "Sapins de Noël (terme générique)": 90500,
+        "Luminaires (générique)": 88920,
+        "Lustres": 67400,
+        "Appliques murales": 61680,
+        "Lampadaires": 54080,
+        "Plafonniers": 43290,
+        "Ventilateurs de plafond": 43000,
+        "Lampes à poser": 29390,
+        "Éclairage extérieur / appliques extérieures": 28000,
+        "Suspensions": 23980,
+        "Lampes de chevet": 21500,
+        "Lampes sans fil / rechargeables": 10600,
+        "Lampes de bureau": 8980,
+        "Villages de Noël": 7480,
+        "Sapins de Noël artificiels": 2900,
+        "Veilleuses / chambre enfant": 2400,
+        "Lampes champignon": 1720
+      },
+      "top_15": [
+        {
+          "mot_cle": "albero di natale",
+          "volume": 90500
+        },
+        {
+          "mot_cle": "lampada",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "ventilatore da soffitto",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "applique da parete",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "lampada da tavolo",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "lampada da terra",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "lampadario camera da letto",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "lampada comodino",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "plafoniera",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "illuminazione",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lampada a sospensione",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lampadari moderni",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lampadario soggiorno",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lampade soggiorno",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "applique",
+          "volume": 12100
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "lampadari",
+          "doublon_de": "lampada",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lampadario",
+          "doublon_de": "lampada",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "ventilatore soffitto",
+          "doublon_de": "ventilatore da soffitto",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "ventilatori da soffitto",
+          "doublon_de": "ventilatore da soffitto",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "lampade da tavolo",
+          "doublon_de": "lampada da tavolo",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "lampada da comodino",
+          "doublon_de": "lampada comodino",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lampade da comodino",
+          "doublon_de": "lampada comodino",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "plafoniere",
+          "doublon_de": "plafoniera",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lampadario moderno",
+          "doublon_de": "lampadari moderni",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lampade a sospensione",
+          "doublon_de": "lampada a sospensione",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "lampade da esterno",
+          "doublon_de": "lampada da esterno",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "lampade da scrivania",
+          "doublon_de": "lampada da scrivania",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "piantane",
+          "doublon_de": "piantana",
+          "volume": 5400
+        }
+      ]
+    },
+    "Pays-Bas (nl)": {
+      "locationCode_languageCode": "NL_nl",
+      "mots_cles_retenus": 88,
+      "mots_cles_comptes_apres_dedoublonnage": 79,
+      "volume_total_mensuel": 620180,
+      "dont_sapin_terme_generique": 40500,
+      "volume_par_categorie": {
+        "Luminaires (générique)": 81400,
+        "Suspensions": 80780,
+        "Lampadaires": 75180,
+        "Plafonniers": 69780,
+        "Appliques murales": 57310,
+        "Ventilateurs de plafond": 57020,
+        "Sapins de Noël (terme générique)": 40500,
+        "Lampes à poser": 39400,
+        "Éclairage extérieur / appliques extérieures": 32700,
+        "Veilleuses / chambre enfant": 20500,
+        "Sapins de Noël artificiels": 13500,
+        "Lampes sans fil / rechargeables": 11700,
+        "Lustres": 11000,
+        "Lampes de chevet": 10600,
+        "Lampes de bureau": 8820,
+        "Villages de Noël": 5800,
+        "Lampes champignon": 3600,
+        "Rideaux lumineux": 590
+      },
+      "top_15": [
+        {
+          "mot_cle": "plafondlamp",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "kerstboom",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "hanglamp",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "plafondventilator",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "tafellamp",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "lamp",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "staande lamp",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "vloerlamp",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "wandlamp",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "hanglamp eettafel",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "lampen",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "plafondventilator met lamp",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "buitenlamp",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "nachtlampje",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "buitenverlichting",
+          "volume": 9900
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "hanglampen",
+          "doublon_de": "hanglamp",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "staande lampen",
+          "doublon_de": "staande lamp",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "vloerlampen",
+          "doublon_de": "vloerlamp",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "lampen woonkamer",
+          "doublon_de": "lamp woonkamer",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "kroonluchters",
+          "doublon_de": "kroonluchter",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "wandlampen binnen",
+          "doublon_de": "wandlamp binnen",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "tafellamp oplaadbaar",
+          "doublon_de": "oplaadbare tafellamp",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "wandlampen buiten",
+          "doublon_de": "wandlamp buiten",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "bedlampje",
+          "doublon_de": "bedlamp",
+          "volume": 1600
+        }
+      ]
+    },
+    "Pologne (pl)": {
+      "locationCode_languageCode": "PL_pl",
+      "mots_cles_retenus": 92,
+      "mots_cles_comptes_apres_dedoublonnage": 88,
+      "volume_total_mensuel": 729180,
+      "dont_sapin_terme_generique": 60500,
+      "volume_par_categorie": {
+        "Plafonniers": 115080,
+        "Luminaires (générique)": 109900,
+        "Lampadaires": 84550,
+        "Appliques murales": 75700,
+        "Sapins de Noël (terme générique)": 60500,
+        "Lustres": 59000,
+        "Sapins de Noël artificiels": 45900,
+        "Lampes de chevet": 42050,
+        "Suspensions": 27490,
+        "Éclairage extérieur / appliques extérieures": 26000,
+        "Veilleuses / chambre enfant": 16600,
+        "Lampes de bureau": 14600,
+        "Lampes à poser": 13800,
+        "Ventilateurs de plafond": 13610,
+        "Rideaux lumineux": 13500,
+        "Lampes sans fil / rechargeables": 8000,
+        "Lampes champignon": 2900
+      },
+      "top_15": [
+        {
+          "mot_cle": "choinka",
+          "volume": 60500
+        },
+        {
+          "mot_cle": "lampa sufitowa",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "lampa stojąca",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "lampka nocna",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "żyrandol do salonu",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "choinka sztuczna",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "lampa",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "lampa do salonu",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "lampy sufitowe",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "żyrandol",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "kinkiet",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "kinkiet ścienny",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lampa do sypialni",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lampy",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lampa podłogowa",
+          "volume": 14800
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "żyrandole",
+          "doublon_de": "żyrandol",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "kinkiety ścienne",
+          "doublon_de": "kinkiet ścienny",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lampka stołowa",
+          "doublon_de": "lampa stołowa",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "lampy zewnętrzne",
+          "doublon_de": "lampa zewnętrzna",
+          "volume": 9900
+        }
+      ]
+    },
+    "Portugal (pt)": {
+      "locationCode_languageCode": "PT_pt",
+      "mots_cles_retenus": 40,
+      "mots_cles_comptes_apres_dedoublonnage": 30,
+      "volume_total_mensuel": 115350,
+      "dont_sapin_terme_generique": 27100,
+      "volume_par_categorie": {
+        "Sapins de Noël (terme générique)": 27100,
+        "Luminaires (générique)": 25790,
+        "Plafonniers": 18820,
+        "Lampadaires": 9900,
+        "Lampes à poser": 6600,
+        "Ventilateurs de plafond": 5040,
+        "Appliques murales": 3900,
+        "Lampes de chevet": 3700,
+        "Lustres": 3600,
+        "Éclairage extérieur / appliques extérieures": 2880,
+        "Suspensions": 2400,
+        "Veilleuses / chambre enfant": 1900,
+        "Lampes de bureau": 1720,
+        "Villages de Noël": 1000,
+        "Lampes sans fil / rechargeables": 1000
+      },
+      "top_15": [
+        {
+          "mot_cle": "arvore de natal",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "candeeiro",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "candeeiro de pé",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "candeeiro teto",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "candeeiro de mesa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "candeeiro de teto",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "iluminação",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "luminária",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "lustre",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "ventoinha de teto",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "candeeiro de parede",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "candeeiro mesa de cabeceira",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "candeeiro quarto",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "candeeiro suspenso",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "candeeiro sala",
+          "volume": 1900
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "árvore de natal",
+          "doublon_de": "arvore de natal",
+          "volume": 27100
+        },
+        {
+          "mot_cle": "candeeiros",
+          "doublon_de": "candeeiro",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "candeeiros de pé",
+          "doublon_de": "candeeiro de pé",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "candeeiros de mesa",
+          "doublon_de": "candeeiro de mesa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "candeeiros de teto",
+          "doublon_de": "candeeiro de teto",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "luminárias",
+          "doublon_de": "luminária",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "ventoinhas de teto",
+          "doublon_de": "ventoinha de teto",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "candeeiros de parede",
+          "doublon_de": "candeeiro de parede",
+          "volume": 2900
+        },
+        {
+          "mot_cle": "candeeiros suspensos",
+          "doublon_de": "candeeiro suspenso",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "candeeiros exterior",
+          "doublon_de": "candeeiro exterior",
+          "volume": 1000
+        }
+      ]
+    },
+    "Roumanie (ro)": {
+      "locationCode_languageCode": "RO_ro",
+      "mots_cles_retenus": 60,
+      "mots_cles_comptes_apres_dedoublonnage": 51,
+      "volume_total_mensuel": 154450,
+      "dont_sapin_terme_generique": 9900,
+      "volume_par_categorie": {
+        "Lustres": 38880,
+        "Sapins de Noël artificiels": 30700,
+        "Luminaires (générique)": 18700,
+        "Appliques murales": 14730,
+        "Sapins de Noël (terme générique)": 9900,
+        "Plafonniers": 9470,
+        "Lampes de chevet": 7220,
+        "Lampadaires": 5990,
+        "Lampes de bureau": 5090,
+        "Éclairage extérieur / appliques extérieures": 4500,
+        "Suspensions": 2990,
+        "Veilleuses / chambre enfant": 2910,
+        "Ventilateurs de plafond": 2780,
+        "Lampes à poser": 590
+      },
+      "top_15": [
+        {
+          "mot_cle": "brad artificial",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "brad de craciun",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "lustra living",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "lustra",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "brazi artificiali",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "lampa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "candelabru",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "corpuri de iluminat",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "lampadar led",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "lustra dormitor",
+          "volume": 5400
+        },
+        {
+          "mot_cle": "aplica led",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "aplica perete",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "candelabru living",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "plafoniera led",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "plafoniera",
+          "volume": 3600
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "lustre living",
+          "doublon_de": "lustra living",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "lustre",
+          "doublon_de": "lustra",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "lustră",
+          "doublon_de": "lustra",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "lampadar",
+          "doublon_de": "lampa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "lampă",
+          "doublon_de": "lampa",
+          "volume": 6600
+        },
+        {
+          "mot_cle": "aplice perete",
+          "doublon_de": "aplica perete",
+          "volume": 4400
+        },
+        {
+          "mot_cle": "plafoniere",
+          "doublon_de": "plafoniera",
+          "volume": 3600
+        },
+        {
+          "mot_cle": "lampadar living",
+          "doublon_de": "lampa living",
+          "volume": 2400
+        },
+        {
+          "mot_cle": "ventilator de tavan",
+          "doublon_de": "ventilatoare de tavan",
+          "volume": 880
+        }
+      ]
+    },
+    "Suède (sv)": {
+      "locationCode_languageCode": "SE_sv",
+      "mots_cles_retenus": 62,
+      "mots_cles_comptes_apres_dedoublonnage": 61,
+      "volume_total_mensuel": 450090,
+      "dont_sapin_terme_generique": 22200,
+      "volume_par_categorie": {
+        "Plafonniers": 107110,
+        "Lampes à poser": 68100,
+        "Luminaires (générique)": 54720,
+        "Appliques murales": 47300,
+        "Lampadaires": 46390,
+        "Sapins de Noël (terme générique)": 22200,
+        "Éclairage extérieur / appliques extérieures": 21980,
+        "Veilleuses / chambre enfant": 18900,
+        "Ventilateurs de plafond": 12800,
+        "Lampes sans fil / rechargeables": 10700,
+        "Lustres": 8500,
+        "Lampes de chevet": 8100,
+        "Suspensions": 6990,
+        "Lampes de bureau": 6600,
+        "Sapins de Noël artificiels": 4400,
+        "Lampes champignon": 2400,
+        "Villages de Noël": 1900,
+        "Rideaux lumineux": 1000
+      },
+      "top_15": [
+        {
+          "mot_cle": "taklampa",
+          "volume": 49500
+        },
+        {
+          "mot_cle": "bordslampa",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "golvlampa",
+          "volume": 40500
+        },
+        {
+          "mot_cle": "vägglampa",
+          "volume": 33100
+        },
+        {
+          "mot_cle": "fönsterlampa",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "julgran",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "lampa",
+          "volume": 22200
+        },
+        {
+          "mot_cle": "taklampa vardagsrum",
+          "volume": 18100
+        },
+        {
+          "mot_cle": "lampor",
+          "volume": 14800
+        },
+        {
+          "mot_cle": "taklampa sovrum",
+          "volume": 12100
+        },
+        {
+          "mot_cle": "nattlampa",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "plafond",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "takfläkt",
+          "volume": 9900
+        },
+        {
+          "mot_cle": "sänglampa",
+          "volume": 8100
+        },
+        {
+          "mot_cle": "taklampa kök",
+          "volume": 8100
+        }
+      ],
+      "doublons_exclus_du_total": [
+        {
+          "mot_cle": "vägglampor",
+          "doublon_de": "vägglampa",
+          "volume": 33100
+        }
+      ]
+    },
+    "Luxembourg (fr)": {
+      "locationCode_languageCode": "LU_fr",
+      "mots_cles_retenus": 0,
+      "volume_total_mensuel": 0,
+      "top_15": [],
+      "note": "Données renvoyées mais tous les volumes < 500 (max 260 pour 'lampe'). Marché trop petit pour le seuil."
+    }
+  },
+  "grand_total_UE_volume_mensuel": 6773900,
+  "grand_total_hors_sapin_generique": 6355600,
+  "methodologie": {
+    "source": "OpenSEO get_keyword_metrics (DataForSEO / Google Ads), volumes mensuels moyens, extraction 2026-12-02",
+    "seuil": "volume >= 500",
+    "dedoublonnage": "Google Ads regroupe singulier/pluriel, accents et ordre des mots et renvoie le même volume pour chaque variante. Dans chaque marché, une variante (singulier/pluriel, accent, ordre des mots) ayant exactement le même volume qu'un mot-clé déjà compté n'est comptée qu'une fois. Les variantes restent dans le CSV mais sont listées dans 'doublons_exclus_du_total'.",
+    "exclusions": "Ampoules, rubans LED, guirlandes, solaire, spots exclus. Termes ambigus exclus: 'suspension(s)' (FR), 'sospensione' (IT), 'lampade led' (IT), 'lampenschirm'/'leuchten' (DE), 'abajur' (PT), 'kronljus' (SE), 'pendler' (DK), 'lamppu/lamput', 'jouluvalot', 'työvalaisin' (FI), 'λάμπα', 'φωτιστικα led' (GR), 'led lámpa', 'elemes lámpa' (HU), 'lights' (IE), 'éclairage' (BE).",
+    "categorie_sapin_generique": "Les termes génériques 'sapin de Noël' (árbol de navidad, albero di natale, kerstboom, choinka, julgran, juletræ, joulukuusi, karácsonyfa, christmas tree...) incluent les sapins naturels; ils sont gardés mais isolés dans la catégorie 'Sapins de Noël (terme générique)' et le total hors cette catégorie est donné.",
+    "saisonnalite": "Volumes = moyenne annuelle; sapins/villages/rideaux lumineux sont très saisonniers (pic nov-déc) et ventilateurs (pic été)."
+  }
+}

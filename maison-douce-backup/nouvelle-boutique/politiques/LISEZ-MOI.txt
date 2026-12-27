@@ -1,0 +1,9 @@
+Politiques Nidopia - à coller dans Shopify
+Admin Nidopia > Paramètres > Politiques.
+Pour chaque politique : cliquer sur le bouton "<>" (afficher le HTML) de l'éditeur, coller le contenu du fichier, enregistrer.
+1_politique_de_retour.html          -> Politique de retour et de remboursement
+2_politique_de_livraison.html       -> Politique d'expédition
+3_conditions_generales_de_vente.html -> Conditions générales de vente
+Décisions de Rio du 4 décembre 2026 : retour 30 jours, frais de retour au client, livraison gratuite en France en 5 à 10 jours ouvrés.
+Reste à ajouter avant l'ouverture : mentions légales (nom et adresse de l'entreprise, reprise de Maison Douce) et nom du médiateur de la consommation dans les CGV.
+4_mentions_legales.html              -> Mentions légales (reprises de Maison Douce, même entreprise)

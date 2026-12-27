@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Upload files · Windsor.ai</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style nonce="9OyJel2yofYdNcW17fpYxA">
+  /* Shared by every Windsor.ai widget; resources.py inlines it where the
+     widget's style says "shared: widget.css".
+
+     The Windsor.ai app theme (onboard theme.ts). In a chat the host's text and
+     border colors win, so the widget matches the conversation around it. Some
+     shades are darker than the theme for contrast: the primary fill (white on
+     #5778ff is 3.8:1), blue text on the light blue fill, and secondary text. */
+  :root {
+    --ink: var(--color-text-primary, #1b1d21);
+    --sub: var(--color-text-secondary, #6b6f76);
+    --line: var(--color-border-default, #e8eaec);
+    --line-dash: #c4c8ce;
+    --field: var(--color-background-secondary, #f4f5f6);
+    --surface: #ffffff;
+    --canvas: #f4f5f6;
+    --header-line: #dedede;
+    --brand: #5778ff;
+    --primary: #4368ff;
+    --primary-hover: #3c54b2;
+    --secondary: #e6ebff;
+    --secondary-hover: #d9e0ff;
+    --secondary-ink: #3c54b2;
+    --disabled-ink: #86898e;
+    --wordmark: #0e2640;
+    --error: var(--color-text-danger, #d32f2f);
+    --error-soft: #fdeded;
+    --error-ink: #5f2120;
+    --success: var(--color-text-success, #2e7d32);
+    --radius-s: 7px;
+    --radius-m: 12px;
+    --shadow: 0 7px 10px 0 rgba(222, 222, 222, 0.5);
+    --font: var(--font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+    color-scheme: light;
+  }
+  :root.dark {
+    --ink: var(--color-text-primary, #e8eaed);
+    --sub: var(--color-text-secondary, #a3a8b0);
+    --line: var(--color-border-default, #2f343c);
+    --line-dash: #4a515c;
+    --field: var(--color-background-secondary, #1f2329);
+    --surface: #181b20;
+    --canvas: #111315;
+    --header-line: #2a2f37;
+    --brand: #8aa0ff;
+    --primary-hover: #5778ff;
+    --secondary: rgba(87, 120, 255, 0.16);
+    --secondary-hover: rgba(87, 120, 255, 0.26);
+    --secondary-ink: #b4c1ff;
+    --disabled-ink: #6f747d;
+    --wordmark: #f1f3f6;
+    --error: var(--color-text-danger, #f44336);
+    --error-soft: rgba(244, 67, 54, 0.12);
+    --error-ink: #f4c7c7;
+    --success: var(--color-text-success, #66bb6a);
+    --shadow: none;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    background: transparent;
+    color: var(--ink);
+    font: 15px/1.5 var(--font);
+    -webkit-font-smoothing: antialiased;
+  }
+  body.standalone { background: var(--canvas); }
+  [hidden] { display: none !important; }
+  h1, p, dl, dd { margin: 0; }
+  button, textarea { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+
+  /* Header and footnote, only on a page opened from a link. */
+  .topbar {
+    display: flex; align-items: center; height: 64px; padding: 0 24px;
+    background: var(--surface); border-bottom: 1px solid var(--header-line);
+  }
+  .logo { display: block; width: 136px; height: auto; color: var(--wordmark); }
+  .page-note { margin: 0 16px 32px; color: var(--sub); font-size: 13px; text-align: center; }
+
+  /* In a chat the host draws the frame, so the widget stays flat there. */
+  .card { padding: 16px; }
+  .standalone .card {
+    max-width: 560px; margin: 40px auto 16px; padding: 32px;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius-m); box-shadow: var(--shadow);
+  }
+  h1 { font-size: 20px; line-height: 1.3; font-weight: 600; }
+  .embedded h1 { font-size: 17px; }
+  .subtitle { margin-top: 6px; color: var(--sub); }
+  .details {
+    display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 16px;
+    margin-top: 16px; font-size: 14px;
+  }
+  .details dt { color: var(--sub); }
+  .details dd { word-break: break-word; overflow-wrap: anywhere; }
+
+  .button {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 42px; padding: 8px 22px; border: 0; border-radius: var(--radius-m);
+    font-size: 15px; line-height: 1.5; letter-spacing: 0.02em; cursor: pointer;
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+  .button.primary { background: var(--primary); color: #fff; font-weight: 500; }
+  .button.secondary { background: var(--secondary); color: var(--secondary-ink); }
+  .button.primary:active:not(:disabled) { background: var(--primary-hover); }
+  .button.secondary:active:not(:disabled) { background: var(--secondary-hover); }
+  .button:disabled { background: var(--field); color: var(--disabled-ink); cursor: default; }
+  .button.busy:disabled { background: var(--primary); color: #fff; }
+  .button.full { width: 100%; }
+
+  .alert {
+    display: flex; gap: 12px; margin-top: 16px; padding: 6px 16px;
+    border-radius: var(--radius-m); background: var(--error-soft); color: var(--error-ink);
+    font-size: 14px; line-height: 1.43;
+  }
+  .alert-icon { flex: none; width: 22px; height: 22px; margin: 7px 0; color: var(--error); }
+  .alert-body { min-width: 0; padding: 8px 0; word-break: break-word; overflow-wrap: anywhere; }
+  .alert-title { display: block; margin-bottom: 2px; font-weight: 500; }
+
+  .actions { margin-top: 20px; }
+  .progress {
+    height: 4px; margin-top: 12px; overflow: hidden; border-radius: 2px;
+    background: var(--secondary);
+  }
+  .progress span {
+    display: block; width: 0; height: 100%; background: var(--primary);
+    transition: width 200ms ease;
+  }
+  .progress.indeterminate span { width: 40% !important; animation: indeterminate 1.2s ease-in-out infinite; }
+  @keyframes indeterminate { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+  .spinner {
+    width: 18px; height: 18px; border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: #fff; border-radius: 50%; animation: spin 800ms linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  @media (max-width: 600px) {
+    .topbar { height: 56px; padding: 0 16px; }
+    .logo { width: 120px; }
+    .standalone .card { margin: 16px; padding: 24px 20px; }
+  }
+  /* Touch screens keep :hover after a tap, so only real pointers get it. */
+  @media (hover: hover) {
+    .button.primary:hover:not(:disabled) { background: var(--primary-hover); }
+    .button.secondary:hover:not(:disabled) { background: var(--secondary-hover); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .button, .progress span { transition: none; }
+    .spinner { animation-duration: 2s; }
+    .progress.indeterminate span { width: 100% !important; opacity: 0.6; animation: none; }
+  }
+
+  .dropzone {
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    margin-top: 20px; padding: 28px 20px;
+    border: 1.5px dashed var(--line-dash); border-radius: var(--radius-m);
+    text-align: center; cursor: pointer;
+    transition: border-color 150ms ease, background-color 150ms ease, opacity 150ms ease;
+  }
+  .dropzone.over { border-color: var(--brand); }
+  .dropzone.over { background: var(--secondary); }
+  .dropzone.disabled { opacity: 0.5; pointer-events: none; }
+  .drop-icon { width: 40px; height: 40px; color: var(--brand); }
+  .drop-hint { color: var(--sub); font-size: 14px; }
+  .touch .drop-hint { display: none; }
+  .limits { max-width: 440px; margin-top: 4px; color: var(--sub); font-size: 13px; text-wrap: balance; }
+
+  .files { list-style: none; margin: 16px 0 0; padding: 0; }
+  .files:empty { display: none; }
+  .files li {
+    display: flex; align-items: center; gap: 12px; padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .files li:last-child { border-bottom: 0; }
+  .thumb {
+    flex: none; display: grid; place-items: center; width: 44px; height: 44px;
+    overflow: hidden; border-radius: var(--radius-s); background: var(--field); color: var(--sub);
+  }
+  .thumb canvas { display: block; width: 100%; height: 100%; }
+  .thumb svg { width: 22px; height: 22px; }
+  .file-text { flex: 1; min-width: 0; }
+  .file-name { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; }
+  .file-meta { display: block; color: var(--sub); font-size: 13px; word-break: break-word; overflow-wrap: anywhere; }
+  .remove {
+    flex: none; display: grid; place-items: center; width: 36px; height: 36px; margin-right: -8px;
+    padding: 0; border: 0; border-radius: var(--radius-s); background: transparent;
+    color: var(--sub); cursor: pointer;
+  }
+  .remove:disabled { visibility: hidden; }
+  .remove svg { width: 20px; height: 20px; }
+  .done-mark { flex: none; display: grid; color: var(--success); }
+  .done-mark svg { width: 22px; height: 22px; }
+
+  .handoff { margin-top: 20px; padding: 16px; border-radius: var(--radius-m); background: var(--secondary); }
+  .handoff-title { font-weight: 500; }
+  .handoff-hint { margin-top: 2px; font-size: 14px; }
+  .handoff textarea {
+    display: block; width: 100%; margin: 12px 0; padding: 10px 12px; resize: none; overflow: hidden;
+    border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface);
+    color: var(--ink); font-size: 14px; line-height: 1.5;
+  }
+
+  @media (hover: hover) {
+    .dropzone:hover { border-color: var(--brand); }
+    .remove:hover:not(:disabled) { background: var(--field); color: var(--ink); }
+  }
+  /* iOS zooms into fields with text under 16px. */
+  .touch .handoff textarea { font-size: 16px; }
+  @media (prefers-reduced-motion: reduce) {
+    .dropzone { transition: none; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar" id="topbar" hidden><svg class="logo" xmlns="http://www.w3.org/2000/svg" width="87" height="28" viewBox="0 0 87.201 28" role="img" aria-label="windsor.ai"><title>windsor.ai</title><path d="M3.33 20.894 0.36 11.165 2.223 11.174 4.257 17.843 6.309 11.174H7.929L9.981 17.843L12.015 11.174H13.869L10.899 20.894H9.387L7.119 13.856L4.842 20.894Z" fill="currentColor"/><path d="M15.669 9.581V7.754H17.55V9.581ZM15.669 20.894V11.174H17.55V20.894Z" fill="currentColor"/><path d="M27.072 20.894V16.115Q27.072 15.548 26.977 14.949Q26.883 14.351 26.617 13.838Q26.352 13.325 25.87 13.01Q25.389 12.695 24.615 12.695Q24.111 12.695 23.661 12.861Q23.211 13.028 22.873 13.397Q22.536 13.766 22.342 14.369Q22.149 14.972 22.149 15.836V20.894H20.241V11.174H21.924V12.344Q22.329 11.831 22.896 11.48Q23.823 10.913 25.137 10.913Q26.145 10.913 26.829 11.237Q27.513 11.561 27.941 12.087Q28.368 12.614 28.593 13.235Q28.818 13.856 28.899 14.45Q28.98 15.044 28.98 15.494V20.894Z" fill="currentColor"/><path d="M35.064 21.164Q33.705 21.164 32.719 20.489Q31.734 19.814 31.198 18.648Q30.663 17.483 30.663 16.025Q30.663 14.558 31.203 13.401Q31.743 12.245 32.737 11.575Q33.732 10.904 35.1 10.904Q36.477 10.904 37.422 11.57Q37.593 11.696 37.746 11.84V7.934H39.636V20.894H37.962V20.003Q37.71 20.264 37.404 20.48Q36.459 21.164 35.064 21.164ZM35.325 19.463Q36.252 19.463 36.837 19.022Q37.422 18.581 37.692 17.807Q37.962 17.033 37.962 16.025Q37.962 15.017 37.688 14.243Q37.413 13.469 36.841 13.037Q36.27 12.605 35.388 12.605Q34.452 12.605 33.849 13.064Q33.246 13.523 32.953 14.297Q32.661 15.071 32.661 16.025Q32.661 16.988 32.953 17.767Q33.246 18.545 33.835 19.004Q34.425 19.463 35.325 19.463Z" fill="currentColor"/><path d="M45.873 21.155Q44.1 21.155 42.984 20.372Q41.868 19.589 41.616 18.167L43.542 17.87Q43.722 18.626 44.374 19.062Q45.027 19.499 45.999 19.499Q46.881 19.499 47.38 19.139Q47.88 18.779 47.88 18.149Q47.88 17.78 47.704 17.55Q47.529 17.321 46.971 17.114Q46.413 16.907 45.27 16.601Q44.019 16.277 43.285 15.903Q42.552 15.53 42.241 15.03Q41.931 14.531 41.931 13.82Q41.931 12.938 42.399 12.281Q42.867 11.624 43.717 11.264Q44.568 10.904 45.711 10.904Q46.827 10.904 47.7 11.255Q48.573 11.606 49.113 12.249Q49.653 12.893 49.761 13.757L47.835 14.108Q47.736 13.406 47.178 13.001Q46.62 12.596 45.729 12.56Q44.874 12.524 44.343 12.843Q43.812 13.163 43.812 13.721Q43.812 14.045 44.014 14.27Q44.217 14.495 44.802 14.702Q45.387 14.909 46.53 15.197Q47.754 15.512 48.474 15.894Q49.194 16.277 49.504 16.803Q49.815 17.33 49.815 18.077Q49.815 19.517 48.766 20.336Q47.718 21.155 45.873 21.155Z" fill="currentColor"/><path d="M56.025 21.164Q54.567 21.164 53.496 20.507Q52.425 19.85 51.844 18.694Q51.264 17.537 51.264 16.025Q51.264 14.504 51.858 13.347Q52.452 12.191 53.523 11.547Q54.594 10.904 56.025 10.904Q57.483 10.904 58.554 11.561Q59.625 12.218 60.21 13.37Q60.795 14.522 60.795 16.025Q60.795 17.546 60.206 18.703Q59.616 19.859 58.545 20.511Q57.474 21.164 56.025 21.164ZM56.025 19.391Q57.42 19.391 58.108 18.45Q58.797 17.51 58.797 16.025Q58.797 14.504 58.099 13.59Q57.402 12.677 56.025 12.677Q55.08 12.677 54.468 13.104Q53.856 13.532 53.559 14.284Q53.262 15.035 53.262 16.025Q53.262 17.555 53.964 18.473Q54.666 19.391 56.025 19.391Z" fill="currentColor"/><path d="M62.775 20.894V11.174H64.449V12.731Q64.557 12.542 64.683 12.362Q64.971 11.975 65.349 11.723Q65.718 11.453 66.172 11.304Q66.627 11.156 67.104 11.124Q67.581 11.093 68.022 11.174V12.938Q67.545 12.812 66.964 12.866Q66.384 12.92 65.898 13.235Q65.439 13.532 65.173 13.955Q64.908 14.378 64.791 14.895Q64.674 15.413 64.674 15.989V20.894Z" fill="currentColor"/><path d="M68.616 20.894V18.905H70.605V20.894Z" fill="currentColor"/><path d="M76.194 21.164Q75.114 21.164 74.385 20.764Q73.656 20.363 73.282 19.701Q72.909 19.04 72.909 18.248Q72.909 17.51 73.17 16.952Q73.431 16.394 73.944 16.002Q74.457 15.611 75.204 15.368Q75.852 15.179 76.671 15.035Q77.49 14.891 78.399 14.765Q78.948 14.684 79.506 14.612Q79.461 13.676 79.029 13.19Q78.525 12.641 77.31 12.641Q76.545 12.641 75.906 12.996Q75.267 13.352 75.015 14.171L73.26 13.631Q73.62 12.38 74.632 11.642Q75.645 10.904 77.328 10.904Q78.633 10.904 79.6 11.349Q80.568 11.795 81.018 12.758Q81.252 13.235 81.306 13.766Q81.36 14.297 81.36 14.909V20.894H79.695V19.481Q79.182 20.21 78.489 20.615Q77.553 21.164 76.194 21.164ZM76.527 19.625Q77.328 19.625 77.904 19.341Q78.48 19.058 78.831 18.617Q79.182 18.176 79.29 17.699Q79.443 17.267 79.47 16.727Q79.479 16.421 79.488 16.178Q78.948 16.259 78.48 16.331Q77.751 16.439 77.161 16.543Q76.572 16.646 76.113 16.79Q75.726 16.925 75.424 17.114Q75.123 17.303 74.947 17.573Q74.772 17.843 74.772 18.23Q74.772 18.608 74.961 18.927Q75.15 19.247 75.537 19.436Q75.924 19.625 76.527 19.625Z" fill="currentColor"/><path d="M83.88 9.581V7.754H85.761V9.581ZM83.88 20.894V11.174H85.761V20.894Z" fill="currentColor"/></svg></header>
+
+<main id="app">
+  <section class="card">
+    <h1 id="title">Upload files</h1>
+    <p id="subtitle" class="subtitle">Waiting for the upload details from the assistant…</p>
+    <dl id="details" class="details" hidden></dl>
+
+    <div id="dropzone" class="dropzone" hidden>
+      <svg class="drop-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96M19 18H6c-2.21 0-4-1.79-4-4 0-2.05 1.53-3.76 3.56-3.97l1.07-.11.5-.95C8.08 7.14 9.94 6 12 6c2.62 0 4.88 1.86 5.39 4.43l.3 1.5 1.53.11c1.56.1 2.78 1.41 2.78 2.96 0 1.65-1.35 3-3 3M8 13h2.55v3h2.9v-3H16l-4-4z"/></svg>
+      <button type="button" id="browse" class="button secondary" aria-describedby="limits">Choose files</button>
+      <p class="drop-hint">or drag them here</p>
+      <p id="limits" class="limits"></p>
+    </div>
+    <input type="file" id="picker" multiple hidden>
+
+    <div id="handoff" class="handoff" hidden>
+      <p class="handoff-title">Paste this into your chat</p>
+      <p class="handoff-hint">The assistant needs it to continue.</p>
+      <textarea id="handoff-text" rows="3" readonly aria-label="Upload result to paste into your chat"></textarea>
+      <button type="button" id="copy" class="button primary full">Copy result</button>
+    </div>
+
+    <ul id="files" class="files"></ul>
+
+    <div id="alert" class="alert" role="alert" hidden>
+      <svg class="alert-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 15h2v2h-2zm0-8h2v6h-2zm.99-5C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2M12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8"/></svg>
+      <div class="alert-body"><strong id="alert-title" class="alert-title" hidden></strong><span id="alert-text"></span></div>
+    </div>
+
+    <div id="actions" class="actions" hidden>
+      <button type="button" id="upload" class="button primary full" disabled>Upload</button>
+      <div id="progress" class="progress" hidden><span id="progress-bar"></span></div>
+    </div>
+    <p id="status" class="sr-only" role="status"></p>
+  </section>
+  <p id="page-note" class="page-note" hidden>This link works for one upload.</p>
+</main>
+
+<script type="application/json" id="standalone-session">{"upload_url": "https://mcp.windsor.ai/upload/kySfUlgPLP_aQDZ1fnjq5mtUuTDbfBjQOyBQU0J7NEM", "connector": "google_ads", "account": "336-189-8592", "action": "upload_image_asset", "accept": "image/jpeg,image/png,image/gif", "max_files": 20, "max_bytes": 31457280, "max_total_bytes": 104857600}</script>
+<script nonce="9OyJel2yofYdNcW17fpYxA">
+/* Shared by every Windsor.ai widget; resources.py inlines it where the
+   widget's script says "shared: widget.js". It talks to the chat host over
+   the MCP Apps bridge (JSON-RPC 2.0 over postMessage), follows the host's
+   theme, keeps the host's iframe sized to the content and reports widget
+   events to this server. */
+var WindsorWidget = (function () {
+  "use strict";
+
+  var PROTOCOL_VERSION = "2026-01-26";
+  var EVENTS_META_KEY = "windsor/events";
+  var EVENT_NAMES = ["shown", "clicked", "done", "error"];
+  var EVENT_CODE = /^[a-z0-9_]{1,40}$/;
+  // Events tracked before the result says where to send them wait here.
+  var MAX_QUEUED_EVENTS = 20;
+  var pending = {};
+  var nextId = 1;
+  var handlers = {};
+  var page = false;   // opened from a link in a browser, so there is no host
+  var host = {};      // the host's answer to ui/initialize
+  var events = null;  // where this widget reports its events, if anywhere
+  var queued = [];
+  var reported = {};
+
+  // A touch-first device has nothing to drag or hover with; a laptop with a
+  // touch screen counts as a pointer device.
+  var touch = !!(window.matchMedia &&
+    (window.matchMedia("(hover: none)").matches || window.matchMedia("(pointer: coarse)").matches));
+  document.documentElement.classList.toggle("touch", touch);
+
+  function hasHost() {
+    return !page && window.parent !== window;
+  }
+
+  function post(message) {
+    if (hasHost()) window.parent.postMessage(message, "*");
+  }
+
+  // Every failure is an Error with a code: "no_host", "timeout",
+  // "tool_error", or the host's own JSON-RPC error code.
+  function bridgeError(code, message, details) {
+    var error = new Error(message);
+    error.code = code;
+    if (details) {
+      Object.keys(details).forEach(function (key) { error[key] = details[key]; });
+    }
+    return error;
+  }
+
+  // Ask the host. With options.timeout (milliseconds) the promise rejects
+  // with code "timeout"; an answer that comes later goes to
+  // options.onLate(error, result), so a request the host still carried out
+  // is not reported as failed for good.
+  function request(method, params, options) {
+    var settings = options || {};
+    if (!hasHost()) {
+      return Promise.reject(bridgeError("no_host", "There is no chat to ask."));
+    }
+    var id = nextId++;
+    return new Promise(function (resolve, reject) {
+      var timedOut = false;
+      var timer = settings.timeout ? setTimeout(function () {
+        timedOut = true;
+        reject(bridgeError("timeout", "The chat did not answer within " +
+          Math.round(settings.timeout / 1000) + " seconds."));
+      }, settings.timeout) : null;
+      pending[id] = function (error, result) {
+        clearTimeout(timer);
+        if (timedOut) {
+          if (settings.onLate) settings.onLate(error, result);
+        } else if (error) {
+          reject(error);
+        } else {
+          resolve(result);
+        }
+      };
+      post({ jsonrpc: "2.0", id: id, method: method, params: params || {} });
+    });
+  }
+
+  function notify(method, params) {
+    post({ jsonrpc: "2.0", method: method, params: params || {} });
+  }
+
+  function reply(id, result) {
+    post({ jsonrpc: "2.0", id: id, result: result });
+  }
+
+  function on(name, callback) {
+    (handlers[name] = handlers[name] || []).push(callback);
+  }
+
+  // A handler that throws must not stop the bridge or the other handlers.
+  function emit(name, value) {
+    (handlers[name] || []).forEach(function (callback) {
+      try {
+        callback(value);
+      } catch (error) {
+        if (window.console) window.console.error(error);
+      }
+    });
+  }
+
+  window.addEventListener("message", function (event) {
+    // Only the host may drive the widget; ignore anything else that posts here.
+    if (event.source !== window.parent) return;
+    var message = event.data;
+    if (!message || message.jsonrpc !== "2.0") return;
+    if (message.method === undefined) {
+      // A response to one of our requests.
+      var waiter = pending[message.id];
+      if (!waiter) return;
+      delete pending[message.id];
+      if (message.error) {
+        waiter(bridgeError(message.error.code,
+          message.error.message || "The chat refused the request.",
+          { data: message.error.data }));
+      } else {
+        waiter(null, message.result);
+      }
+      return;
+    }
+    handleHostMessage(message);
+  });
+
+  function handleHostMessage(message) {
+    var params = message.params || {};
+    switch (message.method) {
+      case "ui/notifications/tool-result":
+        useEvents(metaOf(params, EVENTS_META_KEY));
+        emit("toolResult", params);
+        break;
+      case "ui/notifications/tool-input":
+        emit("toolInput", params);
+        break;
+      case "ui/notifications/tool-input-partial":
+        break;
+      case "ui/notifications/tool-cancelled":
+        emit("toolCancelled", params);
+        break;
+      case "ui/notifications/host-context-changed":
+        // A change carries only the fields that changed; handlers get the
+        // whole context.
+        host.hostContext = Object.assign({}, host.hostContext, params);
+        applyHostContext(params);
+        emit("hostContext", host.hostContext);
+        break;
+      case "ui/resource-teardown":
+        emit("teardown", params);
+        if (message.id !== undefined) reply(message.id, {});
+        break;
+      case "ping":
+        if (message.id !== undefined) reply(message.id, {});
+        break;
+      default:
+        if (message.id !== undefined) {
+          post({
+            jsonrpc: "2.0",
+            id: message.id,
+            error: { code: -32601, message: "Method not found: " + message.method }
+          });
+        }
+    }
+  }
+
+  function applyHostContext(context) {
+    if (!context) return;
+    if (context.theme) {
+      document.documentElement.classList.toggle("dark", context.theme === "dark");
+    }
+    // The host's style variables are CSS custom properties; a variable the
+    // host leaves undefined falls back to the widget's own value.
+    var variables = context.styles && context.styles.variables;
+    if (variables) {
+      Object.keys(variables).forEach(function (name) {
+        if (name.indexOf("--") !== 0) return;
+        var value = variables[name];
+        if (typeof value === "string" && value) {
+          document.documentElement.style.setProperty(name, value);
+        } else {
+          document.documentElement.style.removeProperty(name);
+        }
+      });
+    }
+  }
+
+  // Shake hands with the host, then keep its iframe sized to the root
+  // element. Resolves with the host's answer (hostInfo, hostCapabilities,
+  // hostContext).
+  function connect(appInfo, root) {
+    document.body.classList.add("embedded");
+    var ready = request("ui/initialize", {
+      appInfo: appInfo,
+      clientInfo: appInfo,
+      appCapabilities: {},
+      capabilities: {},
+      protocolVersion: PROTOCOL_VERSION
+    }).then(function (result) {
+      host = result || {};
+      host.hostContext = host.hostContext || {};
+      applyHostContext(host.hostContext);
+      notify("ui/notifications/initialized");
+      emit("hostContext", host.hostContext);
+      return host;
+    });
+    // Measure the content itself: the document's scroll height never drops
+    // below the iframe height the host already set, so it can only grow.
+    if (window.ResizeObserver) {
+      new ResizeObserver(function () {
+        var rect = root.getBoundingClientRect();
+        notify("ui/notifications/size-changed", {
+          width: Math.ceil(rect.width),
+          height: Math.ceil(rect.height)
+        });
+      }).observe(root);
+    }
+    return ready;
+  }
+
+  // A page opened from a link has no host: it follows the device's theme.
+  function startPage() {
+    page = true;
+    document.body.classList.add("standalone");
+    var scheme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
+    var applyScheme = function () {
+      document.documentElement.classList.toggle("dark", !!(scheme && scheme.matches));
+    };
+    applyScheme();
+    if (scheme && scheme.addEventListener) scheme.addEventListener("change", applyScheme);
+  }
+
+  // Fill a <dl class="details"> with label and value pairs, leaving out empty
+  // values, and hide it when nothing is left.
+  function renderDetails(list, pairs) {
+    list.textContent = "";
+    pairs.forEach(function (pair) {
+      if (!pair[1]) return;
+      var term = document.createElement("dt");
+      term.textContent = pair[0];
+      var value = document.createElement("dd");
+      value.textContent = pair[1];
+      list.appendChild(term);
+      list.appendChild(value);
+    });
+    list.hidden = !list.firstChild;
+  }
+
+  // The text of a tool result, for a widget that falls back to it.
+  function textOf(result) {
+    var blocks = (result && result.content) || [];
+    for (var i = 0; i < blocks.length; i++) {
+      if (blocks[i].type === "text") return blocks[i].text;
+    }
+    return "";
+  }
+
+  // A value from a tool result's _meta, which only the widget sees. Some
+  // ChatGPT versions drop custom _meta from the notification and keep it on
+  // window.openai instead.
+  function metaOf(result, key) {
+    var meta = result && result._meta;
+    if (meta && meta[key] !== undefined) return meta[key];
+    var fallback = window.openai && window.openai.toolResponseMetadata;
+    return fallback ? fallback[key] : undefined;
+  }
+
+  // --- Host actions ---------------------------------------------------------
+  // Each takes the options of request(): timeout and onLate.
+
+  // Resolves with the tool's result. Rejects with code "tool_error" (and the
+  // result on error.result) when the tool failed, or with the host's or the
+  // bridge's code when the call did not get through.
+  function callTool(name, args, options) {
+    return request("tools/call", { name: name, arguments: args || {} }, options)
+      .then(function (result) {
+        if (result && result.isError) {
+          throw bridgeError("tool_error", textOf(result) || "The tool returned an error.",
+            { result: result });
+        }
+        return result;
+      });
+  }
+
+  function openLink(url, options) {
+    return request("ui/open-link", { url: url }, options);
+  }
+
+  // Hosts either send the message at once or ask the user first.
+  function sendMessage(text, options) {
+    return request("ui/message",
+      { role: "user", content: [{ type: "text", text: text }] }, options);
+  }
+
+  function updateModelContext(text, structured, options) {
+    var params = { content: [{ type: "text", text: text }] };
+    if (structured) params.structuredContent = structured;
+    return request("ui/update-model-context", params, options);
+  }
+
+  // --- Events ---------------------------------------------------------------
+
+  // The server names the events endpoint and a short-lived token in the
+  // result's _meta. Events tracked before that wait for it.
+  function useEvents(config) {
+    if (!config || !config.url || !config.token) return;
+    events = config;
+    var waiting = queued;
+    queued = [];
+    waiting.forEach(function (event) { send(event.name, event.code); });
+  }
+
+  // Report one stable event code, once per widget instance.
+  function track(name, code) {
+    if (EVENT_NAMES.indexOf(name) === -1) return;
+    if (code !== undefined && !EVENT_CODE.test(code)) return;
+    var key = name + ":" + (code || "");
+    if (reported[key]) return;
+    reported[key] = true;
+    if (events) send(name, code);
+    else if (queued.length < MAX_QUEUED_EVENTS) queued.push({ name: name, code: code });
+  }
+
+  // Never throws: a lost event must not break the widget.
+  function send(name, code) {
+    var body = JSON.stringify({ token: events.token, event: name, code: code || null });
+    try {
+      if (navigator.sendBeacon && navigator.sendBeacon(events.url, body)) return;
+      fetch(events.url, { method: "POST", mode: "no-cors", keepalive: true, body: body });
+    } catch (error) { /* the event is lost, the widget goes on */ }
+  }
+
+  // "shown" is reported once the root has a height on a painted frame; a
+  // background tab paints no frames, so it waits until the user looks.
+  function trackShown(root) {
+    var check = function () {
+      if (root.getBoundingClientRect().height <= 0) return false;
+      track("shown");
+      return true;
+    };
+    var nextFrame = window.requestAnimationFrame ||
+      function (callback) { setTimeout(callback, 0); };
+    nextFrame(function () {
+      if (check() || !window.ResizeObserver) return;
+      var observer = new ResizeObserver(function () {
+        if (check()) observer.disconnect();
+      });
+      observer.observe(root);
+    });
+  }
+
+  return {
+    touch: touch,
+    on: on,
+    connect: connect,
+    startPage: startPage,
+    host: function () { return host; },
+    renderDetails: renderDetails,
+    textOf: textOf,
+    metaOf: metaOf,
+    callTool: callTool,
+    openLink: openLink,
+    sendMessage: sendMessage,
+    updateModelContext: updateModelContext,
+    track: track,
+    trackShown: trackShown
+  };
+})();
+(function () {
+  "use strict";
+
+  // Opened from the upload link in a browser instead of inside a chat: the
+  // server put the upload details into the page, and there is no host.
+  var standaloneElement = document.getElementById("standalone-session");
+  var standalone = standaloneElement ? JSON.parse(standaloneElement.textContent) : null;
+
+  // --- Widget state and rendering -------------------------------------------
+  var session = null;      // structuredContent from the upload_files result
+  var entries = [];        // {file, thumb} in upload order
+  var noun = { one: "file", many: "files" };
+  var done = false;
+  var uploading = false;
+  var closed = false;      // the link expired or was used while the page was open
+  var copyTimer = null;
+
+  var el = {
+    topbar: document.getElementById("topbar"),
+    pageNote: document.getElementById("page-note"),
+    title: document.getElementById("title"),
+    subtitle: document.getElementById("subtitle"),
+    details: document.getElementById("details"),
+    dropzone: document.getElementById("dropzone"),
+    browse: document.getElementById("browse"),
+    picker: document.getElementById("picker"),
+    limits: document.getElementById("limits"),
+    handoff: document.getElementById("handoff"),
+    handoffText: document.getElementById("handoff-text"),
+    copy: document.getElementById("copy"),
+    files: document.getElementById("files"),
+    alert: document.getElementById("alert"),
+    alertTitle: document.getElementById("alert-title"),
+    alertText: document.getElementById("alert-text"),
+    actions: document.getElementById("actions"),
+    upload: document.getElementById("upload"),
+    progress: document.getElementById("progress"),
+    progressBar: document.getElementById("progress-bar"),
+    status: document.getElementById("status")
+  };
+
+  // Material icons, as in the Windsor.ai app.
+  var IMAGE_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 5v14H5V5zm0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m-4.86 8.86-3 3.87L9 13.14 6 17h12z"/></svg>';
+  var CLOSE_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>';
+  var DONE_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg>';
+
+  function plural(count) {
+    return count + "\u00a0" + (count === 1 ? noun.one : noun.many);
+  }
+
+  function formatSize(bytes) {
+    var units = ["B", "KB", "MB", "GB"];
+    var value = bytes;
+    var unit = 0;
+    while (value >= 1024 && unit < units.length - 1) {
+      value /= 1024;
+      unit++;
+    }
+    var rounded = Math.round(value * 10) / 10;
+    var text = unit === 0 || rounded >= 10 || rounded % 1 === 0
+      ? String(Math.round(rounded))
+      : rounded.toFixed(1);
+    return text + "\u00a0" + units[unit];
+  }
+
+  function acceptedTypes() {
+    return (session.accept || "").split(",").map(function (type) {
+      return type.trim();
+    }).filter(Boolean);
+  }
+
+  function formatTypes() {
+    var names = acceptedTypes().map(function (type) {
+      return type.split("/").pop().toUpperCase();
+    });
+    if (names.length < 2) return names.join("");
+    return names.slice(0, -1).join(", ") + " or " + names[names.length - 1];
+  }
+
+  function limitsText() {
+    var size = formatSize(session.max_bytes);
+    var sentence = session.max_files === 1
+      ? "One " + noun.one + ", up to " + size + "."
+      : "Up to " + plural(session.max_files) + ", " + size + " each" +
+        (session.max_total_bytes ? ", " + formatSize(session.max_total_bytes) + " in total" : "") + ".";
+    return (acceptedTypes().length ? formatTypes() + ". " : "") + sentence;
+  }
+
+  function announce(text) {
+    el.status.textContent = text;
+  }
+
+  function showError(text, title) {
+    el.alertTitle.textContent = title || "";
+    el.alertTitle.hidden = !title;
+    el.alertText.textContent = text || "";
+    el.alert.hidden = !text;
+  }
+
+  // create_ad_image reads as "Create ad image".
+  function actionName(action) {
+    var words = String(action || "").replace(/_/g, " ").trim();
+    return words.charAt(0).toUpperCase() + words.slice(1);
+  }
+
+  function renderDetails() {
+    WindsorWidget.renderDetails(el.details, [
+      ["Data source", session.connector],
+      ["Account", session.account],
+      ["Action", actionName(session.action)]
+    ]);
+  }
+
+  function onToolResult(result) {
+    if (done) return;
+    if (result.isError || !result.structuredContent || !result.structuredContent.upload_url) {
+      el.subtitle.textContent = WindsorWidget.textOf(result) || "The upload could not be prepared.";
+      return;
+    }
+    session = result.structuredContent;
+    var types = acceptedTypes();
+    var imagesOnly = types.length > 0 && types.every(function (type) {
+      return type.indexOf("image/") === 0;
+    });
+    noun = imagesOnly ? { one: "image", many: "images" } : { one: "file", many: "files" };
+    el.title.textContent = "Upload " + noun.many;
+    document.title = el.title.textContent + " · Windsor.ai";
+    el.subtitle.textContent = "Choose the " + noun.many +
+      " to upload. They go straight to Windsor.ai, not through the chat.";
+    renderDetails();
+    el.browse.textContent = "Choose " + noun.many;
+    el.limits.textContent = limitsText();
+    el.picker.accept = session.accept || "";
+    el.picker.multiple = session.max_files !== 1;
+    el.files.setAttribute("aria-label", "Chosen " + noun.many);
+    el.dropzone.hidden = false;
+    el.actions.hidden = false;
+    renderFiles();
+  }
+
+  function acceptedType(file) {
+    var types = acceptedTypes();
+    if (!types.length) return true;
+    if (file.type) return types.indexOf(file.type) !== -1;
+    // The browser gave no type (a folder, or an unknown extension).
+    var extension = file.name.indexOf(".") === -1 ? "" : file.name.split(".").pop().toLowerCase();
+    return types.some(function (type) {
+      var subtype = type.split("/").pop();
+      return extension === subtype || (subtype === "jpeg" && extension === "jpg");
+    });
+  }
+
+  function totalSize() {
+    return entries.reduce(function (sum, entry) { return sum + entry.file.size; }, 0);
+  }
+
+  function canTakeFiles() {
+    return !!session && !done && !uploading && !closed;
+  }
+
+  function addFiles(list, folders) {
+    if (!canTakeFiles()) return;
+    var problems = [];
+    if (folders) {
+      problems.push((folders === 1 ? "A folder can't be uploaded. Add the " + noun.many + " inside it instead."
+        : "Folders can't be uploaded. Add the " + noun.many + " inside them instead."));
+    }
+    var overCount = false;
+    Array.prototype.forEach.call(list, function (file) {
+      if (entries.length >= session.max_files) {
+        overCount = true;
+      } else if (entries.some(function (entry) {
+        return entry.file.name === file.name && entry.file.size === file.size &&
+          entry.file.lastModified === file.lastModified;
+      })) {
+        problems.push(file.name + " is already added.");
+      } else if (!acceptedType(file)) {
+        problems.push(file.name + " is not a " + formatTypes() + " " + noun.one + ".");
+      } else if (file.size > session.max_bytes) {
+        problems.push(file.name + " is larger than " + formatSize(session.max_bytes) + ".");
+      } else if (session.max_total_bytes && totalSize() + file.size > session.max_total_bytes) {
+        problems.push("Adding " + file.name + " would go over the " +
+          formatSize(session.max_total_bytes) + " total.");
+      } else {
+        entries.push({ file: file, thumb: null });
+      }
+    });
+    if (overCount) problems.push("You can upload up to " + plural(session.max_files) + " at once.");
+    showError(problems.join(" "));
+    renderFiles();
+  }
+
+  function removeFile(index) {
+    entries.splice(index, 1);
+    showError("");
+    renderFiles();
+    var buttons = el.files.querySelectorAll(".remove");
+    var next = buttons[Math.min(index, buttons.length - 1)] || el.browse;
+    next.focus({ preventScroll: true });
+  }
+
+  // One thumbnail per file, reused across renders so it never flickers. It is
+  // drawn on a canvas because chat hosts may block blob: images (ChatGPT
+  // does) but not drawing. Files are decoded one at a time, so twenty large
+  // photos never sit in memory together. Without createImageBitmap, or for a
+  // file the browser cannot decode, the icon stays.
+  var THUMB_SIZE = 44;
+  var thumbQueue = Promise.resolve();
+
+  function drawThumbnail(box, bitmap, size) {
+    var canvas = document.createElement("canvas");
+    // Decorative: the file name next to it says what it is.
+    canvas.setAttribute("aria-hidden", "true");
+    canvas.width = size;
+    canvas.height = size;
+    var context = canvas.getContext("2d");
+    if (context) {
+      // Fill the square like object-fit: cover.
+      var scale = Math.max(size / bitmap.width, size / bitmap.height);
+      var width = bitmap.width * scale;
+      var height = bitmap.height * scale;
+      context.imageSmoothingQuality = "high";
+      context.drawImage(bitmap, (size - width) / 2, (size - height) / 2, width, height);
+      box.textContent = "";
+      box.appendChild(canvas);
+    }
+    if (bitmap.close) bitmap.close();
+  }
+
+  function thumbnail(entry) {
+    if (entry && entry.thumb) return entry.thumb;
+    var box = document.createElement("span");
+    box.className = "thumb";
+    box.innerHTML = IMAGE_ICON;
+    if (!entry) return box;
+    entry.thumb = box;
+    if (!/^image\//.test(entry.file.type) || !window.createImageBitmap) return box;
+    var size = THUMB_SIZE * Math.min(window.devicePixelRatio || 1, 3);
+    thumbQueue = thumbQueue.then(function () {
+      // Decoded at four times the thumbnail's width, which fills the square
+      // for any usual aspect ratio, instead of as a full-size photo.
+      return window.createImageBitmap(entry.file, { resizeWidth: size * 4 })
+        .catch(function () { return window.createImageBitmap(entry.file); })
+        .then(function (bitmap) { drawThumbnail(box, bitmap, size); });
+    }).catch(function () { /* keep the icon */ });
+    return box;
+  }
+
+  function fileRow(name, meta, entry, trailing) {
+    var item = document.createElement("li");
+    var text = document.createElement("span");
+    text.className = "file-text";
+    var title = document.createElement("span");
+    title.className = "file-name";
+    title.textContent = name;
+    title.title = name;
+    var detail = document.createElement("span");
+    detail.className = "file-meta";
+    detail.textContent = meta;
+    text.appendChild(title);
+    text.appendChild(detail);
+    item.appendChild(thumbnail(entry));
+    item.appendChild(text);
+    item.appendChild(trailing);
+    return item;
+  }
+
+  function renderFiles() {
+    el.files.textContent = "";
+    entries.forEach(function (entry, index) {
+      var remove = document.createElement("button");
+      remove.type = "button";
+      remove.className = "remove";
+      remove.innerHTML = CLOSE_ICON;
+      remove.setAttribute("aria-label", "Remove " + entry.file.name);
+      remove.disabled = done || uploading || closed;
+      remove.addEventListener("click", function () { removeFile(index); });
+      el.files.appendChild(fileRow(entry.file.name, formatSize(entry.file.size), entry, remove));
+    });
+    el.upload.disabled = done || uploading || closed || entries.length === 0;
+    if (!uploading) {
+      el.upload.textContent = entries.length ? "Upload " + plural(entries.length) : "Upload";
+    }
+  }
+
+  function setBusyLabel(text) {
+    el.upload.innerHTML = '<span class="spinner" aria-hidden="true"></span>';
+    var label = document.createElement("span");
+    label.textContent = text;
+    el.upload.appendChild(label);
+  }
+
+  function setUploading(active) {
+    uploading = active;
+    el.dropzone.classList.toggle("disabled", active);
+    el.browse.disabled = active;
+    el.upload.classList.toggle("busy", active);
+    el.progress.hidden = !active;
+    // In a chat there is no byte progress (see send), only activity.
+    el.progress.classList.toggle("indeterminate", active && !standalone);
+    if (active) {
+      setBusyLabel("Uploading…");
+      setProgress(0);
+      announce("Uploading " + plural(entries.length) + ".");
+    }
+    renderFiles();
+  }
+
+  // The files have reached our server, which now hands them to Windsor.ai.
+  function setProcessing() {
+    if (!uploading) return;
+    setProgress(1);
+    el.progress.classList.add("indeterminate");
+    setBusyLabel("Processing…");
+    announce("Processing the upload.");
+  }
+
+  function setProgress(fraction) {
+    el.progressBar.style.width = Math.round(fraction * 100) + "%";
+  }
+
+  function imagesOf(body) {
+    var images = body.data && body.data.images;
+    return Array.isArray(images) ? images : [];
+  }
+
+  var IMAGE_IDS = [["image_hash", "Image hash"], ["asset_id", "Asset ID"], ["uri", "URI"]];
+
+  function imageId(image) {
+    for (var i = 0; i < IMAGE_IDS.length; i++) {
+      var value = image[IMAGE_IDS[i][0]];
+      if (value) return { label: IMAGE_IDS[i][1], value: String(value) };
+    }
+    return null;
+  }
+
+  // The uploaded files, with each image's id in place of the size when the
+  // action returns one. Result rows find their thumbnails by file name.
+  function renderUploaded(body) {
+    var images = imagesOf(body);
+    var rows = images.length ? images : entries.map(function (entry) {
+      return { filename: entry.file.name };
+    });
+    var used = [];
+    el.files.textContent = "";
+    el.files.setAttribute("aria-label", "Uploaded " + noun.many);
+    rows.forEach(function (row) {
+      var entry = null;
+      for (var i = 0; i < entries.length; i++) {
+        if (used.indexOf(i) === -1 && entries[i].file.name === row.filename) {
+          entry = entries[i];
+          used.push(i);
+          break;
+        }
+      }
+      var id = imageId(row);
+      var meta = id
+        ? id.label + ": " + id.value
+        : (entry ? formatSize(entry.file.size) : "");
+      var mark = document.createElement("span");
+      mark.className = "done-mark";
+      mark.innerHTML = DONE_ICON;
+      el.files.appendChild(fileRow(row.filename, meta, entry, mark));
+    });
+  }
+
+  function renderDone(body, fileCount) {
+    done = true;
+    el.dropzone.hidden = true;
+    el.actions.hidden = true;
+    el.title.textContent = "Upload complete";
+    document.title = "Upload complete · Windsor.ai";
+    var count = imagesOf(body).length || fileCount;
+    var text = "Windsor.ai has your " + (count === 1 ? noun.one : plural(count)) + ".";
+    if (!imagesOf(body).length && body.result) text += " " + body.result;
+    el.subtitle.textContent = text;
+    renderUploaded(body);
+    announce("Upload complete. " + text);
+  }
+
+  // What the user and the assistant read after the upload: a heading and one
+  // "name => id" line per image, or the action's own result when it returns
+  // no images.
+  function summaryFor(body) {
+    var images = imagesOf(body);
+    var heading = "Upload completed successfully.\n\n";
+    if (!images.length) return heading + (body.result || "");
+    return heading + images.map(function (image) {
+      var id = imageId(image);
+      return id ? image.filename + " => " + id.value : image.filename;
+    }).join("\n");
+  }
+
+  // The result box grows with its text, so nothing hides behind a scrollbar.
+  function sizeHandoff() {
+    if (el.handoff.hidden) return;
+    var box = el.handoffText;
+    box.style.height = "auto";
+    var height = box.scrollHeight + 2;
+    box.style.height = Math.min(height, 240) + "px";
+    box.style.overflowY = height > 240 ? "auto" : "hidden";
+  }
+
+  // XMLHttpRequest instead of fetch, for upload progress on slow connections.
+  function send(form) {
+    return new Promise(function (resolve, reject) {
+      var xhr = new XMLHttpRequest();
+      xhr.open("POST", session.upload_url);
+      // Upload listeners make a cross-origin request preflighted, so only
+      // the page served from our own origin reports byte progress; in a
+      // chat the request stays the plain POST the widget always sent.
+      if (standalone) {
+        xhr.upload.onprogress = function (event) {
+          if (event.lengthComputable) setProgress(event.loaded / event.total);
+        };
+        xhr.upload.onload = setProcessing;
+      }
+      // Longer than any upload a ten-minute link allows.
+      xhr.timeout = 10 * 60 * 1000;
+      xhr.ontimeout = function () {
+        reject(new Error("The upload took too long. Check your connection and try again."));
+      };
+      xhr.onabort = function () {
+        reject(new Error("The upload was interrupted. Try again."));
+      };
+      xhr.onload = function () {
+        var body = {};
+        try { body = JSON.parse(xhr.responseText || "{}"); } catch (error) { body = {}; }
+        if (xhr.status >= 200 && xhr.status < 300) {
+          resolve(body);
+          return;
+        }
+        var error = new Error(body.error ||
+          ("The upload failed (error " + xhr.status + "). Try again in a moment."));
+        error.status = xhr.status;
+        reject(error);
+      };
+      xhr.onerror = function () {
+        reject(new Error("The upload did not reach Windsor.ai. Check your connection and try again."));
+      };
+      xhr.send(form);
+    });
+  }
+
+  function upload() {
+    if (!session || !entries.length || done || uploading) return;
+    var form = new FormData();
+    entries.forEach(function (entry) { form.append("file", entry.file, entry.file.name); });
+    showError("");
+    setUploading(true);
+    // Only a failed upload offers a retry: after a success the link is spent.
+    send(form).then(function (body) {
+      setUploading(false);
+      finish(body, entries.length, false);
+    }, function (error) {
+      setUploading(false);
+      showError(error.message || String(error), "Upload failed");
+      announce("");
+      // 404: the link expired or was used meanwhile, so a retry cannot work.
+      if (error.status === 404) {
+        closed = true;
+        el.dropzone.hidden = true;
+        el.actions.hidden = true;
+        renderFiles();
+        return;
+      }
+      el.upload.focus({ preventScroll: true });
+    });
+  }
+
+  function finish(body, fileCount, restored) {
+    renderDone(body, fileCount);
+    var summary = summaryFor(body);
+    if (standalone) {
+      // No chat to hand the result to: the user copies it there.
+      showHandoff(summary);
+      if (restored) return;
+      saveResult(body, fileCount);
+      // After a long list of files the next step is above the fold.
+      window.scrollTo(0, 0);
+      el.copy.focus({ preventScroll: true });
+      return;
+    }
+    // The card says the assistant has the result only once the host took
+    // it; a host that refuses both requests, or does not answer, leaves the
+    // user the result to copy.
+    var doneText = el.subtitle.textContent;
+    var answers = 0;
+    var accepted = false;
+    var fallbackTimer = setTimeout(function () { showHandoff(summary); }, 10000);
+    var settle = function (ok) {
+      answers++;
+      if (ok && !accepted) {
+        accepted = true;
+        clearTimeout(fallbackTimer);
+        el.subtitle.textContent = doneText + " The assistant has the result and can continue.";
+      } else if (answers === 2 && !accepted) {
+        clearTimeout(fallbackTimer);
+        showHandoff(summary);
+      }
+    };
+    // Give the assistant the result silently, so it has the hashes even
+    // if the user discards the drafted message that follows.
+    WindsorWidget.updateModelContext(
+      summary + (body.result ? "\n\n" + body.result : ""),
+      { images: imagesOf(body) }
+    ).then(function () { settle(true); }, function () { settle(false); });
+    // Then offer it as a message so the assistant can continue, e.g. with
+    // create_ad; hosts draft it for the user to send.
+    WindsorWidget.sendMessage(summary)
+      .then(function () { settle(true); }, function () { settle(false); });
+  }
+
+  function showHandoff(summary) {
+    if (!el.handoff.hidden) return;
+    el.handoffText.value = summary;
+    el.handoff.hidden = false;
+    sizeHandoff();
+  }
+
+  // The result stays in this tab, so a reload (or a phone reloading the tab
+  // when the user comes back from the chat app) shows it again instead of
+  // the spent link.
+  var resultKey = "windsor-upload:" + location.pathname;
+
+  function saveResult(body, fileCount) {
+    try {
+      sessionStorage.setItem(resultKey, JSON.stringify({ session: session, body: body, fileCount: fileCount }));
+    } catch (error) { /* storage may be off; the result is on screen */ }
+  }
+
+  function savedResult() {
+    try {
+      var saved = JSON.parse(sessionStorage.getItem(resultKey) || "null");
+      return saved && saved.session && saved.body ? saved : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function copyHandoff() {
+    var box = el.handoffText;
+    var copied = function () {
+      el.copy.textContent = "Copied";
+      announce("Copied.");
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () { el.copy.textContent = "Copy result"; }, 2500);
+    };
+    // Without clipboard access the text is copied or at least selected, so
+    // the user can copy it by hand.
+    var fallback = function () {
+      box.focus();
+      box.setSelectionRange(0, box.value.length);
+      var copiedByCommand = false;
+      try {
+        copiedByCommand = document.execCommand("copy");
+      } catch (error) { /* handled below */ }
+      if (copiedByCommand) {
+        copied();
+        return;
+      }
+      el.copy.textContent = WindsorWidget.touch
+        ? "Press and hold the text to copy it"
+        : "Press Ctrl+C or Cmd+C to copy";
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(box.value).then(copied, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function startStandalone() {
+    WindsorWidget.startPage();
+    el.topbar.hidden = false;
+    if (standalone.error) {
+      var saved = savedResult();
+      if (saved) {
+        el.pageNote.hidden = false;
+        onToolResult({ structuredContent: saved.session });
+        finish(saved.body, saved.fileCount || 0, true);
+        return;
+      }
+      document.title = "Upload link not available · Windsor.ai";
+      el.title.textContent = "Upload link not available";
+      el.subtitle.textContent = standalone.error;
+      return;
+    }
+    el.pageNote.hidden = false;
+    onToolResult({ structuredContent: standalone });
+  }
+
+  // --- Events ----------------------------------------------------------------
+  el.browse.addEventListener("click", function () {
+    if (canTakeFiles()) el.picker.click();
+  });
+  el.dropzone.addEventListener("click", function (event) {
+    if (event.target === el.browse) return;
+    if (canTakeFiles()) el.picker.click();
+  });
+  el.picker.addEventListener("change", function () {
+    addFiles(el.picker.files);
+    el.picker.value = "";
+  });
+
+  // Files dropped anywhere on the page count, and never open in the tab.
+  // Browsers repeat dragover while a drag is over the page, so the highlight
+  // ends shortly after the drag leaves, wherever it goes.
+  var overTimer = null;
+  function endDragHighlight() {
+    clearTimeout(overTimer);
+    el.dropzone.classList.remove("over");
+  }
+  window.addEventListener("dragover", function (event) {
+    event.preventDefault();
+    var types = event.dataTransfer ? event.dataTransfer.types : [];
+    var take = canTakeFiles() && Array.prototype.indexOf.call(types, "Files") !== -1;
+    if (event.dataTransfer) event.dataTransfer.dropEffect = take ? "copy" : "none";
+    if (!take) return;
+    el.dropzone.classList.add("over");
+    clearTimeout(overTimer);
+    overTimer = setTimeout(endDragHighlight, 200);
+  });
+  window.addEventListener("drop", function (event) {
+    event.preventDefault();
+    endDragHighlight();
+    if (event.dataTransfer) addDropped(event.dataTransfer);
+  });
+
+  // A dropped folder arrives as a file without a type that cannot be read,
+  // so entries are checked while the drop event still allows it.
+  function addDropped(transfer) {
+    var items = transfer.items;
+    if (!items || !items.length || typeof items[0].webkitGetAsEntry !== "function") {
+      if (transfer.files.length) addFiles(transfer.files);
+      return;
+    }
+    var files = [];
+    var folders = 0;
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].kind !== "file") continue;
+      var entry = items[i].webkitGetAsEntry();
+      if (entry && entry.isDirectory) {
+        folders++;
+        continue;
+      }
+      var file = items[i].getAsFile();
+      if (file) files.push(file);
+    }
+    if (files.length || folders) addFiles(files, folders);
+  }
+  // A screenshot on the clipboard can be pasted straight in. Some browsers
+  // list a pasted image only among the clipboard items.
+  window.addEventListener("paste", function (event) {
+    var data = event.clipboardData;
+    if (!data || !canTakeFiles()) return;
+    var pasted = Array.prototype.slice.call(data.files || []);
+    if (!pasted.length) {
+      Array.prototype.forEach.call(data.items || [], function (item) {
+        var file = item.kind === "file" ? item.getAsFile() : null;
+        if (file) pasted.push(file);
+      });
+    }
+    if (pasted.length) {
+      event.preventDefault();
+      addFiles(pasted);
+    }
+  });
+  window.addEventListener("resize", sizeHandoff);
+  el.upload.addEventListener("click", upload);
+  el.copy.addEventListener("click", copyHandoff);
+
+  if (standalone) {
+    startStandalone();
+    return;
+  }
+
+  // --- Startup: handshake, then keep the host's iframe sized to the content --
+  WindsorWidget.on("toolResult", onToolResult);
+  WindsorWidget.connect(
+    { name: "Windsor.ai file upload", version: "1.2.0" },
+    document.getElementById("app")
+  ).catch(function (error) {
+    el.subtitle.textContent = "Could not connect to the chat host: " +
+      ((error && error.message) || String(error));
+  });
+})();
+</script>
+</body>
+</html>

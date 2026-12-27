@@ -1,0 +1,772 @@
+[
+ {
+  "id": "gid://shopify/Product/12725828452670",
+  "name": "Carillon",
+  "old": "Boîte à musique carrousel boule à neige lumineuse | Maison Douce",
+  "new": "Boîte à musique boule à neige, carrousel – Carillon",
+  "desc": "Boîte à musique à remontoir : carrousel sous une boule à neige en verre, lumières de couleur. Idée cadeau de Noël. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12725828518206",
+  "name": "Sapinette",
+  "old": "Sapin de Noël manège musical et lumineux, 34 cm | Maison Douce",
+  "new": "Sapin de Noël lumineux, manège musical – Sapinette",
+  "desc": "Sapin de Noël lumineux monté sur un manège : balancelles qui tournent, Père Noël sur l’échelle, musique de Noël. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12725828649278",
+  "name": "Valsine",
+  "old": "Manège de Noël musical et lumineux, 23 cm – Valsine",
+  "new": "Manège de Noël musical, village de Noël – Valsine",
+  "desc": "Manège de Noël animé : 5 personnages tournent en musique sous des lumières LED, 8 mélodies. Décor de village de Noël. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12725828747582",
+  "name": "Chalet",
+  "old": "Lanterne de Noël musicale à neige flottante – Chalet",
+  "new": "Lanterne de Noël musicale à neige – Chalet",
+  "desc": "Lanterne de Noël musicale avec village illuminé et neige flottante, en noir et doré, rouge ou vert. Livrée en boîte cadeau. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12725828780350",
+  "name": "Sapin Nordique",
+  "old": "Sapin de Noël artificiel réaliste 150 à 210 cm | Maison Douce",
+  "new": "Sapin de Noël artificiel réaliste, 150 à 210 cm",
+  "desc": "Sapin de Noël artificiel réaliste et bien fourni en 150, 180 ou 210 cm. Branches articulées, pied métal pliable. Expédié depuis la France, livraison offerte."
+ },
+ {
+  "id": "gid://shopify/Product/12725845590334",
+  "name": "Sapin Givré",
+  "old": "Sapin de Noël artificiel enneigé, 150 cm à 2,70 m – Sapin Givré",
+  "new": "Sapin de Noël artificiel enneigé, 150 à 270 cm",
+  "desc": "Sapin de Noël artificiel enneigé avec vraies pommes de pin et pied en bois, de 150 cm à 2,70 m. Expédié d’Europe, livraison rapide et offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12734725914942",
+  "name": "Galerie",
+  "old": "Applique tableau LED sans fil rechargeable – Galerie",
+  "new": "Éclairage tableau sans fil, applique LED – Galerie",
+  "desc": "Applique tableau LED sans fil 40 cm, batterie USB-C, télécommande, blanc chaud à froid. Dorée ou noire. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12734725947710",
+  "name": "Lotus",
+  "old": "Suspension en rotin tressé, 30 à 60 cm – Lotus",
+  "new": "Suspension rotin, lustre rotin tressé – Lotus",
+  "desc": "Suspension en rotin tressé main, Pétales ou Corolle, 30 à 60 cm. Ampoule LED fournie, câble réglable. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12734725980478",
+  "name": "Féerie",
+  "old": "Rideau lumineux LED connecté par appli – Féerie",
+  "new": "Rideau lumineux Noël LED, guirlande connectée – Féerie",
+  "desc": "Féerie : rideau lumineux LED piloté par appli et télécommande. Motifs, texte et mode musique, en 2 × 2 m ou 3 × 3 m. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12734726013246",
+  "name": "Cascade",
+  "old": "Rideau lumineux LED 3 m, 8 modes et télécommande – Cascade",
+  "new": "Guirlande lumineuse rideau LED 3 m – Cascade",
+  "desc": "Rideau lumineux LED 3 m sur fil de cuivre, 100 à 300 LED, 8 modes, télécommande, USB. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12734726046014",
+  "name": "Aurore",
+  "old": "Aurore – Lampadaire d’angle LED RGB connecté 145 ou 180 cm",
+  "new": "Lampadaire LED d’angle RGB connecté – Aurore",
+  "desc": "Lampadaire d’angle LED RGB : dégradés de couleurs, mode musique, blanc à intensité réglable. Télécommande et appli Smart Life. 145 ou 180 cm. Livraison offerte."
+ },
+ {
+  "id": "gid://shopify/Product/12734741709118",
+  "name": "Sentier",
+  "old": "Kit de spots LED de jardin à piquer, 24 V – Sentier",
+  "new": "Spot LED extérieur à piquer pour jardin – Sentier",
+  "desc": "Kit de 2 ou 4 spots LED à piquer pour arbre, haie ou allée : aluminium, IP65, basse tension 24 V. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12734741741886",
+  "name": "Seuil",
+  "old": "Lanterne murale extérieure en verre strié – Seuil",
+  "new": "Applique murale extérieure, lanterne en verre – Seuil",
+  "desc": "Lanterne murale extérieure brun bronze en verre strié, 35 cm, culot E27, pour entrée ou terrasse. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591092531518",
+  "name": "Néora",
+  "old": "Lampe de bureau LED rechargeable sans fil – Néora",
+  "new": "Lampe de bureau sans fil LED rechargeable – Néora",
+  "desc": "Néora, lampe LED rechargeable par USB tactile, en noir, blanc ou doré. Du bureau au chevet, sans câble pendant l’usage. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591093350718",
+  "name": "Vinea",
+  "old": "Lampe pour bouteille sans fil rechargeable – Vinea",
+  "new": "Lampe bouteille sans fil rechargeable – Vinea",
+  "desc": "Vinea, lampe sans fil à poser sur une bouteille : rechargeable USB, tactile, 3 teintes. Blanc, doré, vert ou noir. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591832760638",
+  "name": "Créomir",
+  "old": "Créomir : suspension Art déco à une ou trois têtes",
+  "new": "Suspension art déco, luminaire 1 ou 3 têtes – Créomir",
+  "desc": "Créomir : suspension Art déco beige, verte, rouge ou argent, à une ou trois têtes, câble 120 cm, ampoules G9 fournies. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591833219390",
+  "name": "Éranthia",
+  "old": "Suspension florale en verre nervuré, 30 cm – Éranthia",
+  "new": "Plafonnier verre en fleur, lustre fleur – Éranthia",
+  "desc": "Éranthia : luminaire floral à abat-jour nervuré et bord ondulé, en finition claire, violette ou verte. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591833415998",
+  "name": "GlowTree",
+  "old": "Anneau lumineux pour arbre, LED extérieur IP65 – GlowTree",
+  "new": "Anneau lumineux pour arbre, spot LED extérieur – GlowTree",
+  "desc": "GlowTree : couronne LED blanc chaud à poser au pied d’un arbre, en aluminium IP65, 31, 38 ou 44 cm. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591833710910",
+  "name": "Rétalis",
+  "old": "Lampe de table sans fil rechargeable et tactile – Rétalis",
+  "new": "Lampe de table sans fil rechargeable – Rétalis",
+  "desc": "Rétalis, lampe de table sans fil rechargeable en USB-C, tactile et à intensité variable. Or, argent ou noir, 28,5 cm. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591834497342",
+  "name": "Mirax",
+  "old": "Mirax – Applique murale liseuse orientable à LED intégrée",
+  "new": "Liseuse murale LED, lampe de lecture orientable – Mirax",
+  "desc": "Mirax : liseuse murale LED orientable 3 W, 3 000 K, noire ou blanche, avec interrupteur intégré. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591834628414",
+  "name": "Épurea",
+  "old": "Épurea – Applique murale minimaliste",
+  "new": "Applique murale design GU10, intérieur – Épurea",
+  "desc": "Épurea : applique en aluminium pour l’intérieur, une ou deux ampoules GU10 non fournies. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591835054398",
+  "name": "Evoa",
+  "old": "Applique murale ronde décorative aux reflets ambrés – Evoa",
+  "new": "Applique murale design ronde en verre ambré – Evoa",
+  "desc": "Evoa, applique murale ronde aux reflets ambrés, crée un point de lumière décoratif sur votre mur. Comparez ses finitions. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591835152702",
+  "name": "Rubi",
+  "old": "Applique murale ronde à globe en verre dépoli – Rubi",
+  "new": "Applique murale ronde à globe en verre – Rubi",
+  "desc": "Rubi, applique murale ronde : globe en verre dépoli sur disque décoratif, en plusieurs finitions. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591835578686",
+  "name": "Orélia",
+  "old": "Lampe à poser en verre Bauhaus, intensité réglable – Orélia",
+  "new": "Lampe design Bauhaus en verre, lampe de table – Orélia",
+  "desc": "Lampe de table en verre, lumière chaude et intensité réglable. USB 5 V, fonctionnement branché sans batterie. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591835709758",
+  "name": "Améthis",
+  "old": "Applique murale décorative en céramique et laiton – Améthis",
+  "new": "Applique murale design céramique et laiton – Améthis",
+  "desc": "Améthis, appliques murales en céramique et laiton aux silhouettes variées : comparez les modèles A à K pour votre décor. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591837479230",
+  "name": "AeroLight E27",
+  "old": "Ventilateur plafonnier LED E27 avec télécommande – AeroLight",
+  "new": "Ampoule ventilateur E27, ventilateur plafonnier – AeroLight",
+  "desc": "AeroLight E27 : ventilateur plafonnier LED avec télécommande, à visser sur une douille E27. 42 ou 52 cm. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591837577534",
+  "name": "Élan",
+  "old": "Applique murale LED minimaliste, 60 ou 80 cm – Élan",
+  "new": "Applique murale LED chambre, 60 ou 80 cm – Élan",
+  "desc": "Élan : applique murale LED minimaliste blanc chaud, 60 ou 80 cm, pour tête de lit, console ou couloir. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591837741374",
+  "name": "Contour",
+  "old": "Contour – Plafonnier d’intérieur design",
+  "new": "Plafonnier LED rond design, 23 à 60 cm – Contour",
+  "desc": "Contour : plafonnier d’intérieur blanc chaud, cinq couleurs et cinq diamètres de 23 à 60 cm. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591839412542",
+  "name": "Rosée",
+  "old": "Lampe solaire de jardin en arrosoir lumineux – Rosée",
+  "new": "Lampe solaire jardin, arrosoir lumineux – Rosée",
+  "desc": "Rosée, arrosoir lumineux solaire pour le jardin, avec ou sans canne de 80 cm, et fils lumineux de 55 cm près d’un massif. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591839445310",
+  "name": "Passage",
+  "old": "Passage – Plafonnier LED à détecteur de mouvement pour couloir",
+  "new": "Plafonnier LED couloir à détecteur de mouvement – Passage",
+  "desc": "Passage : plafonnier LED à détecteur de mouvement pour entrée ou couloir. Rond, carré, double carré ou ellipse. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591839772990",
+  "name": "Sillage",
+  "old": "Applique murale extérieure LED IP65 haut et bas – Sillage",
+  "new": "Applique murale extérieure LED haut et bas – Sillage",
+  "desc": "Sillage : applique LED extérieure blanc chaud, éclairage haut et bas. Trois formats de 20,5, 41 ou 61 cm de hauteur. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591839969598",
+  "name": "Aimantine",
+  "old": "Applique LED magnétique sans fil, rechargeable – Aimantine",
+  "new": "Applique murale sans fil rechargeable LED – Aimantine",
+  "desc": "Aimantine : applique LED à support magnétique, rechargeable USB, aspect bois clair. Modes ON, OFF et AUTO avec capteurs. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591840035134",
+  "name": "Tesselle",
+  "old": "Tesselle – Applique LED extérieure IP65, 30 à 240 cm",
+  "new": "Applique murale extérieure LED longue IP65 – Tesselle",
+  "desc": "Tesselle : applique LED extérieure IP65 à motif mosaïque, noire, blanc chaud 3 000 K, de 30 à 240 cm de long. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591840133438",
+  "name": "Sixties",
+  "old": "Suspension rétro années 60 en verre – Sixties",
+  "new": "Suspension vintage rétro années 60 en verre – Sixties",
+  "desc": "Suspension rétro en verre de 25 cm, en six associations de couleurs. Douille E27, ampoule non fournie. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591860810046",
+  "name": "Rivage",
+  "old": "Rivage – Lampes solaires pour terrasse et escalier",
+  "new": "Lampe solaire jardin pour terrasse et escalier – Rivage",
+  "desc": "Rivage : lampes solaires LED blanc chaud pour terrasse et marches, marron ou noir, lots de 4 à 32. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591860842814",
+  "name": "Jalons",
+  "old": "Lampes solaires LED pour marches et bordures – Jalons",
+  "new": "Lampe solaire jardin LED pour marches – Jalons",
+  "desc": "Jalons : lampes solaires LED blanc chaud pour marches et bordures. Noir ou marron, à l’unité ou en lots de 4, 8 ou 12. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591860973886",
+  "name": "AeroVent",
+  "old": "Ventilateur plafonnier LED E27 à 6 pales – AeroVent",
+  "new": "Ventilateur plafonnier E27 LED, 6 pales – AeroVent",
+  "desc": "AeroVent : ventilateur plafonnier LED à 6 pales, à visser sur une douille E27. 40 ou 52 cm, télécommande. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591861006654",
+  "name": "Halo",
+  "old": "Halo – Applique murale à double faisceau",
+  "new": "Applique murale LED design double faisceau – Halo",
+  "desc": "Halo : applique en aluminium à double faisceau, LED COB 6 W. Diamètre 10 cm, hauteur 6 cm, blanc chaud et intensité fixe. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591861039422",
+  "name": "Solenne",
+  "old": "Solenne : applique murale colorée, blanc chaud",
+  "new": "Applique murale chambre, scandinave colorée – Solenne",
+  "desc": "Solenne : applique murale nordique bleue, dorée, noire ou rouge, lumière blanc chaud 3 000 K. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591861072190",
+  "name": "Nacra",
+  "old": "Nacra – Applique murale boule en verre",
+  "new": "Applique murale verre, boule ou demi-globe – Nacra",
+  "desc": "Nacra : applique en verre, globe ou demi-globe, brillante ou dépolie, de 12 à 20 cm selon la variante. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591861104958",
+  "name": "Duo Globe",
+  "old": "Lot de 2 globes en verre pour suspension – Duo Globe",
+  "new": "Globe verre pour lampe et suspension, lot de 2 – Duo Globe",
+  "desc": "Duo Globe, lot de deux globes en verre pour renouveler une suspension compatible. Vérifiez les dimensions et la fixation. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591861924158",
+  "name": "Pixelia Mini",
+  "old": "Mini lanterne LED décorative 16 couleurs – Pixelia Mini",
+  "new": "Lanterne LED déco 16 couleurs – Pixelia Mini",
+  "desc": "Pixelia Mini : petite lanterne LED décorative 16 couleurs, pour une console ou une étagère. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591861956926",
+  "name": "LumaDesk",
+  "old": "Lampe de bureau LED sans fil compacte – LumaDesk",
+  "new": "Petite lampe de bureau LED sans fil – LumaDesk",
+  "desc": "LumaDesk : lampe de bureau LED compacte, sans fil et rechargeable par USB, commande tactile et 3 modes de lumière. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591862022462",
+  "name": "Pixelia",
+  "old": "Lanterne LED 16 couleurs rechargeable, télécommande – Pixelia",
+  "new": "Lanterne LED rechargeable 16 couleurs – Pixelia",
+  "desc": "Pixelia : lanterne LED 16 couleurs avec télécommande, rechargeable en USB-C, à poser ou à suspendre par sa chaîne. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12591862055230",
+  "name": "Clipéa",
+  "old": "Lampe de bureau LED à pince, 36 cm – Clipéa",
+  "new": "Lampe à pince LED, lampe de bureau 36 cm – Clipéa",
+  "desc": "Clipéa : lampe LED à pince de 36 cm, blanc chaud, 3 modes et 5 niveaux pour libérer le bureau. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12591862120766",
+  "name": "LumiSous",
+  "old": "Réglette LED sous meuble à détecteur – LumiSous",
+  "new": "Réglette LED sans fil à détecteur, sous meuble – LumiSous",
+  "desc": "LumiSous, réglette LED fine à détecteur de mouvement pour étagère, penderie ou niche. Blanc ou noir, de 20 à 50 cm. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12596452655422",
+  "name": "Luméra",
+  "old": "Lampadaire LED arqué nordique noir ou blanc – Luméra",
+  "new": "Lampadaire LED arc design, noir ou blanc – Luméra",
+  "desc": "Luméra : lampadaire LED arqué nordique, noir ou blanc, pour composer un coin salon ou lecture. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12596456259902",
+  "name": "Zeno",
+  "old": "Plafonnier LED géométrique blanc, 40 ou 50 cm – Zeno",
+  "new": "Plafonnier LED design géométrique, 40 ou 50 cm – Zeno",
+  "desc": "Zeno : plafonnier LED géométrique blanc en métal et acrylique, 40 ou 50 cm, blanc chaud fixe. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12596772897086",
+  "name": "Eva",
+  "old": "Suspension en métal coloré 33 cm – Eva",
+  "new": "Luminaire cuisine, suspension métal coloré 33 cm – Eva",
+  "desc": "Suspension Eva en métal coloré, Ø 33 cm, câble réglable. Choisissez orange, rouge ou vert. Douille E27 (ampoule non fournie). Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12596773388606",
+  "name": "Nolune",
+  "old": "Nolune – Suspension en tissu et bois",
+  "new": "Suspension tissu et bois scandinave, 40 ou 50 cm – Nolune",
+  "desc": "Nolune : suspension en bois et tissu blanc, détails ton noyer, 40 ou 50 cm, câble réglable. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599813177662",
+  "name": "Alizé",
+  "old": "Ventilateur de plafond bois clair avec lumière 132 cm – Alizé",
+  "new": "Ventilateur plafond silencieux avec lumière, bois – Alizé",
+  "desc": "Alizé, ventilateur de plafond 132 cm, pales en bois massif hêtre, lumière LED réglable, moteur DC silencieux. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599813964094",
+  "name": "Envol",
+  "old": "Lampe oiseau sans fil rechargeable, tactile – Envol",
+  "new": "Lampe oiseau sans fil rechargeable – Envol",
+  "desc": "Envol : lampe oiseau rechargeable USB à commande tactile, 3 teintes et intensité réglable. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599814193470",
+  "name": "Mistral",
+  "old": "Ventilateur de plafond bois foncé avec lumière 132 cm – Mistral",
+  "new": "Ventilateur plafond silencieux avec lumière, noir – Mistral",
+  "desc": "Mistral, ventilateur de plafond 132 cm, bois café et noir, lumière LED réglable, moteur DC silencieux, télécommande. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599814717758",
+  "name": "Sirocco",
+  "old": "Ventilateur de plafond sans lumière, bois foncé – Sirocco",
+  "new": "Ventilateur plafond silencieux sans lumière, bois – Sirocco",
+  "desc": "Sirocco, ventilateur de plafond silencieux bois foncé, 114 ou 132 cm, 6 vitesses, télécommande, sans éclairage. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599814881598",
+  "name": "Girolle",
+  "old": "Lampe de table champignon Girolle | Maison Douce",
+  "new": "Lampe champignon vintage, orange ou blanche – Girolle",
+  "desc": "Girolle : lampe de table champignon à large dôme orange ou blanc et structure ton chromé. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599815995710",
+  "name": "Bulle",
+  "old": "Applique murale globe, bois ou noyer – Bulle",
+  "new": "Applique murale bois à globe, applique chevet – Bulle",
+  "desc": "Bulle, applique murale globe en finition bois ou noyer, à placer près du chevet pour libérer la table de nuit. Culot G9. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599816323390",
+  "name": "Rubane",
+  "old": "Rubane – Suspension en tissu plissé ivoire, 80 cm",
+  "new": "Suspension tissu plissé ivoire, 80 cm – Rubane",
+  "desc": "Rubane : suspension en tissu plissé ivoire, 80 cm de large, câble réglable, ampoule LED E27 fournie. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599823073598",
+  "name": "Disco",
+  "old": "Disco – Lampe de table rétro à dôme",
+  "new": "Lampe champignon vintage chromée, rétro – Disco",
+  "desc": "Disco : lampe de table rétro, dôme orange ou blanc, pied chromé, LED blanc chaud, 40 cm de haut. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599827038526",
+  "name": "Écrin",
+  "old": "Écrin – Applique en verre noire ou dorée",
+  "new": "Applique murale verre, noire ou dorée – Écrin",
+  "desc": "Écrin associe une enveloppe transparente, un élément central allongé et un support mural aux lignes géométriques. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599827333438",
+  "name": "Cumulus",
+  "old": "Suspension nuage en coton blanc, 30 cm – Cumulus",
+  "new": "Lampe nuage, suspension nuage en coton – Cumulus",
+  "desc": "Cumulus : suspension nuage en coton blanc de 30 cm de diamètre, lumière chaude tamisée, câble réglable de 120 cm. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599827923262",
+  "name": "Marielle",
+  "old": "Lampe de table nomade en marbre, rechargeable – Marielle",
+  "new": "Lampe de table sans fil en marbre – Marielle",
+  "desc": "Marielle, lampe nomade en marbre et verre, 21 cm, tactile et rechargeable. Noir, blanc ou rouge violet. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12599829365054",
+  "name": "Dentelle",
+  "old": "Suspension en céramique ajourée blanche – Dentelle",
+  "new": "Suspension céramique blanche ajourée – Dentelle",
+  "desc": "Dentelle : suspension en céramique blanche ajourée, finition laiton ancien, diamètre 22 cm. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599830151486",
+  "name": "Totem",
+  "old": "Applique murale colorée à deux cylindres, LED – Totem",
+  "new": "Applique murale colorée design, deux cylindres – Totem",
+  "desc": "Totem : applique murale LED à deux cylindres colorés en fer, blanc chaud, 4 associations de couleurs. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599830413630",
+  "name": "Astérie",
+  "old": "Plafonnier 6 globes à bras croisés, noir, blanc, doré – Astérie",
+  "new": "Lustre moderne 6 globes, plafonnier boules – Astérie",
+  "desc": "Astérie : plafonnier à bras croisés et globes, noir, blanc ou doré, 6 douilles E27. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599830544702",
+  "name": "Hublot",
+  "old": "Applique murale ronde en verre – Hublot",
+  "new": "Applique murale ronde en verre, applique hublot – Hublot",
+  "desc": "Hublot : applique ronde en métal et verre, 4 diamètres de 12 à 20 cm, douille G9. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599830643006",
+  "name": "Plissé",
+  "old": "Lampe de table bois et abat-jour plissé – Plissé",
+  "new": "Lampe de chevet bois et abat-jour plissé – Plissé",
+  "desc": "Plissé : lampe de table à pied en bois et abat-jour en tissu plissé, de 48 cm de haut. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599831068990",
+  "name": "Veine",
+  "old": "Applique murale verticale effet marbre, 40 ou 50 cm – Veine",
+  "new": "Applique murale design verticale effet marbre – Veine",
+  "desc": "Veine étire sa silhouette à la verticale avec un diffuseur cylindrique clair et un support contrastant. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12599984292158",
+  "name": "Zylo",
+  "old": "Plafonnier LED extra-plat connecté 37 cm – Zylo",
+  "new": "Plafonnier LED extra plat à télécommande, 37 cm – Zylo",
+  "desc": "Plafonnier LED blanc de 37 cm : intensité, blanc chaud à froid et couleurs se règlent à la télécommande ou sur smartphone. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12600027021630",
+  "name": "Gémelle",
+  "old": "Lampadaire doré à deux globes blancs, 166 cm – Gémelle",
+  "new": "Lampadaire doré design à deux globes – Gémelle",
+  "desc": "Gémelle, lampadaire doré de 166 cm à deux globes blancs étagés, interrupteur à pédale, ampoules E27 non incluses. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12600036524350",
+  "name": "Aparté",
+  "old": "Applique murale de chevet avec liseuse – Aparté",
+  "new": "Applique murale chambre avec liseuse – Aparté",
+  "desc": "Aparté, applique de chevet à abat-jour carré en tissu et liseuse flexible. Cinq coloris, avec ou sans port USB. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12600055562558",
+  "name": "Feuille",
+  "old": "Suspension LED Feuille 118 cm noire ou dorée | Maison Douce",
+  "new": "Suspension LED design longue 118 cm – Feuille",
+  "desc": "Feuille : suspension LED de 118 cm, noire ou dorée, câbles réglables, intensité variable à distance. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12600056021310",
+  "name": "Treille",
+  "old": "Treille – Suspension noire à quatre lumières",
+  "new": "Suspension industrielle noire 4 lampes – Treille",
+  "desc": "Treille : suspension rectangulaire en métal noir, 63 cm de large, 4 douilles E27. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12600056676670",
+  "name": "Rotin",
+  "old": "Lampe en rotin et tissu écru, 47 cm | Maison Douce",
+  "new": "Lampe rotin, lampe de table abat-jour tissu – Rotin",
+  "desc": "Lampe à poser de 47 cm, pied en rotin tressé et abat-jour en tissu écru, culot E27. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12614519456062",
+  "name": "Arche",
+  "old": "Lampe à arc dôme noir et blanc | Maison Douce",
+  "new": "Lampadaire arc noir, lampe arc à dôme – Arche",
+  "desc": "Arche : lampe à arc noire, abat-jour dôme à intérieur blanc, socle rond, pour salon ou lecture. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12627542606142",
+  "name": "Cadeau",
+  "old": "Mini lampe champignon rechargeable coucher de soleil | Maison Douce",
+  "new": "Mini lampe champignon coucher de soleil, offerte",
+  "desc": "Mini lampe champignon sans fil, lumière orangée façon coucher de soleil, allumage tactile, recharge USB. Offerte avec votre commande selon conditions du panier."
+ },
+ {
+  "id": "gid://shopify/Product/12628823834942",
+  "name": "Coupole",
+  "old": "Suspension rétro en dôme, noir ou orange | Maison Douce",
+  "new": "Suspension vintage dôme orange ou noir – Coupole",
+  "desc": "Suspension rétro à abat-jour en dôme, noir ou orange brillant, pour une table ou un séjour. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12628825571646",
+  "name": "Plume",
+  "old": "Suspension blanche effet plumes, 23 ou 45 cm",
+  "new": "Lustre plume, suspension plume blanche – Plume",
+  "desc": "Suspension blanche à l’aspect plumeux, en 23 ou 45 cm, au volume décoratif léger. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12628851327294",
+  "name": "Nid",
+  "old": "Suspension oiseau à anneau lumineux, rond ou ovale | Maison Douce",
+  "new": "Suspension oiseau, luminaire anneau lumineux – Nid",
+  "desc": "Suspension décorative : un oiseau encadré d’un contour lumineux rond ou ovale. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12628883865918",
+  "name": "Duetto",
+  "old": "Suspension bicolore en verre, abat-jour cylindrique | Maison Douce",
+  "new": "Suspension verre coloré, petite suspension – Duetto",
+  "desc": "Suspension bicolore en verre et métal, 15 cm de diamètre, douze associations de couleurs. Douille E27, ampoule non fournie. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12628897956158",
+  "name": "Orbite",
+  "old": "Plafonnier LED 4 anneaux lumineux, 4 800 lumens",
+  "new": "Plafonnier LED salon 4 anneaux, 4 800 lm – Orbite",
+  "desc": "Plafonnier LED à quatre anneaux lumineux, 41 W et 4 800 lumens : de quoi éclairer toute une pièce de vie. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12631938597182",
+  "name": "Amande",
+  "old": "Suspension LED anneau en travertin et sphère en bois – Amande",
+  "new": "Suspension travertin et bois, LED – Amande",
+  "desc": "Amande : suspension anneau en travertin clair et boule en bois sombre, 30 cm de diamètre, LED 28 W blanc chaud. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12631938662718",
+  "name": "Bleuet",
+  "old": "Suspension en céramique à fleurs bleues – Bleuet",
+  "new": "Suspension céramique à fleurs, lampe fleur – Bleuet",
+  "desc": "Bleuet : suspension en céramique à fleurs bleues, 18 cm de diamètre, cordon torsadé, douille E27 (ampoule non fournie). Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12631938695486",
+  "name": "Volute",
+  "old": "Applique florale verte à globe Volute | Maison Douce",
+  "new": "Applique murale fleur verte à globe – Volute",
+  "desc": "Volute : applique florale vert foncé à globe en verre dépoli, ampoule LED G9 incluse. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12631938728254",
+  "name": "Pastille",
+  "old": "Suspension en céramique rétro bicolore – Pastille",
+  "new": "Suspension céramique rétro rouge – Pastille",
+  "desc": "Pastille : suspension en céramique rouge à col vert pâle, cordon torsadé, douille E27. Livraison offerte en France et en Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12631938761022",
+  "name": "Calice",
+  "old": "Applique murale tulipe en verre blanc – Calice",
+  "new": "Applique tulipe en verre blanc, applique murale – Calice",
+  "desc": "Calice : applique tulipe en verre blanc au bord ondulé, 28 cm de large, culot E14 (ampoule non fournie). Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12642287386942",
+  "name": "Naléa",
+  "old": "Petite suspension en bambou tressé – Naléa",
+  "new": "Suspension bambou tressé, lustre bambou – Naléa",
+  "desc": "Naléa : petite suspension en bambou tressé clair, 20 cm de diamètre, pour un décor naturel. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12642287419710",
+  "name": "Viséo",
+  "old": "Lampe pour écran d’ordinateur USB, 50 cm – Viséo",
+  "new": "Lampe écran PC, barre lumineuse USB 50 cm – Viséo",
+  "desc": "Viséo, barre lumineuse de 50 cm à poser sur l’écran : USB, commandes tactiles, intensité réglable et 3 teintes de blanc. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12642287452478",
+  "name": "Aveline",
+  "old": "Aveline : suspension en métal 25 ou 30 cm | Maison Douce",
+  "new": "Luminaire cuisine, suspension métal 25 ou 30 cm – Aveline",
+  "desc": "Aveline : suspension en métal à dôme, six coloris, 25 ou 30 cm, ampoule LED E27 incluse. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12642287616318",
+  "name": "Ormeo",
+  "old": "Plafonnier en bambou tressé, 20 ou 30 cm – Ormeo",
+  "new": "Plafonnier bambou tressé, plafonnier osier – Ormeo",
+  "desc": "Ormeo : plafonnier en bambou tressé, 20 ou 30 cm de diamètre, douille E27. Livraison offerte en France et Belgique, retours sous 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12644039328062",
+  "name": "Perlina",
+  "old": "Lampe de table rechargeable à pied perlé – Perlina",
+  "new": "Lampe de table sans fil rechargeable perlée – Perlina",
+  "desc": "Perlina, lampe d’ambiance rechargeable à pied perlé : commande tactile, intensité réglable, 3 teintes et 2 coloris. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12644198089022",
+  "name": "Sculpta",
+  "old": "Lampe sculpturale à globe, 82 cm | Maison Douce",
+  "new": "Lampe design à globe, lampe sculpture 82 cm – Sculpta",
+  "desc": "Lampe sculpturale à globe de 82 cm en cinq coloris, prise européenne, ampoule à prévoir. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12644223484222",
+  "name": "Mandarine",
+  "old": "Lampadaire rétro à dôme orange, 150 cm",
+  "new": "Lampadaire vintage orange à dôme, 150 cm – Mandarine",
+  "desc": "Lampadaire rétro de 150 cm à dôme orange de 35 cm, pied brun et détails dorés, près d’un fauteuil ou du canapé. Livraison offerte en France et en Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12644281975102",
+  "name": "Vitrail",
+  "old": "Suspension en verre coloré 28 cm | Maison Douce",
+  "new": "Suspension verre coloré, 28 cm – Vitrail",
+  "desc": "Vitrail : suspension en verre coloré de 28 cm, câble réglable de 100 cm, douille E27, ampoule non incluse. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12665128517950",
+  "name": "Tavélia",
+  "old": "Suspension en travertin et bois – Tavélia",
+  "new": "Suspension travertin et bois, lustre travertin – Tavélia",
+  "desc": "Tavélia : suspension en travertin beige et bois foncé, à une ou plusieurs têtes, dès 17 cm de diamètre. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12665129566526",
+  "name": "Orvane",
+  "old": "Applique murale LED articulée 40 à 100 cm – Orvane",
+  "new": "Applique murale LED articulée, 40 à 100 cm – Orvane",
+  "desc": "Orvane : applique murale LED articulée, barre fine de 40 à 100 cm, noire ou blanche, 3 niveaux de lumière. Livraison offerte France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12665164202302",
+  "name": "Nocélia",
+  "old": "Plafonnier en bois et tissu ondulé, LED – Nocélia",
+  "new": "Plafonnier bois et tissu, style japonais – Nocélia",
+  "desc": "Nocélia : plafonnier en bois et tissu beige ondulé, 35, 45 ou 55 cm de diamètre, LED blanc chaud. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12665173147966",
+  "name": "Élodane",
+  "old": "Plafonnier ondulé effet bois Élodane | Maison Douce",
+  "new": "Plafonnier bois vintage à globe – Élodane",
+  "desc": "Élodane : plafonnier ondulé à globe blanc, décor bois clair ou effet noyer, douille G9. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12665180979518",
+  "name": "Caléria",
+  "old": "Suspension colorée à abat-jour évasé et globe – Caléria",
+  "new": "Suspension colorée rétro à abat-jour évasé – Caléria",
+  "desc": "Caléria, suspension colorée : un col arrondi, un abat-jour évasé et un globe blanc qui dépasse sous le bord du métal. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12665254773054",
+  "name": "Bosquet",
+  "old": "Plafonnier en bois teinte noyer à diffuseur veiné – Bosquet",
+  "new": "Plafonnier bois design teinte noyer – Bosquet",
+  "desc": "Bosquet, plafonnier à large disque teinte noyer, tige à trois volumes arrondis et diffuseur clair veiné sous le bord. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12665354486078",
+  "name": "Fjord",
+  "old": "Suspension nordique pour table et îlot de cuisine | Maison Douce",
+  "new": "Luminaire cuisine, suspension LED linéaire – Fjord",
+  "desc": "Suspension nordique en aluminium à ligne ondulée, LED blanc chaud, 100 à 150 cm, câbles réglables. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12665363562814",
+  "name": "Aviateur",
+  "old": "Plafonnier en forme d’avion pour chambre d’enfant – Aviateur",
+  "new": "Plafonnier avion, luminaire chambre d’enfant – Aviateur",
+  "desc": "Aviateur, plafonnier en forme de petit avion aux ailes ajourées et hélice teinte bois, pour la chambre d’enfant. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12679634944318",
+  "name": "Linéva",
+  "old": "Linéva : suspension linéaire noire ou dorée | Maison Douce",
+  "new": "Suspension linéaire LED, table à manger – Linéva",
+  "desc": "Linéva : suspension linéaire en métal, en blanc chaud fixe ou en version à intensité variable. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12679635108158",
+  "name": "Stratéa",
+  "old": "Suspension en verre à niveaux Stratéa | Maison Douce",
+  "new": "Suspension verre ambre à étages, LED – Stratéa",
+  "desc": "Stratéa : suspension en verre ambre, vert ou gris fumé, de 1 à 3 niveaux, LED, câbles réglables. Livraison offerte en France et Belgique, retours 90 jours."
+ },
+ {
+  "id": "gid://shopify/Product/12679635173694",
+  "name": "Artéline",
+  "old": "Suspension LED à bras réglables Artéline | Maison Douce",
+  "new": "Suspension design à bras articulés – Artéline",
+  "desc": "Artéline compose une silhouette à bras, avec une coupelle évasée suspendue sous un ensemble de lignes droites. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12690422563134",
+  "name": "Florélia",
+  "old": "Florélia : suspension fleur en verre vert | Maison Douce",
+  "new": "Suspension fleur en verre vert, lustre fleur – Florélia",
+  "desc": "Le verre vert et les courbes de fleur apportent une touche rétro au-dessus d’une table ou dans une chambre. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12690422595902",
+  "name": "Solinette",
+  "old": "Solinette — Lampe champignon rechargeable | Maison Douce",
+  "new": "Lampe champignon sans fil rechargeable jaune – Solinette",
+  "desc": "Solinette : lampe champignon jaune de 30 cm, LED blanc chaud, 3 intensités et batterie rechargeable USB-C. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12690422628670",
+  "name": "Boréal",
+  "old": "Ventilateur de plafond LED noir et bois, 132 cm – Boréal",
+  "new": "Ventilateur plafond silencieux avec lumière – Boréal",
+  "desc": "Boréal, ventilateur de plafond noir et bois de 132 cm : 6 vitesses, télécommande et lumière LED réglable pour le salon. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12690422825278",
+  "name": "Iriséa",
+  "old": "Plafonnier fleur en verre violet et doré, 28 cm – Iriséa",
+  "new": "Plafonnier fleur en verre violet, 28 cm – Iriséa",
+  "desc": "Iriséa, plafonnier fleur en verre violet et structure dorée, 28 cm de diamètre, pour une ampoule E27 vendue séparément. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12719055372606",
+  "name": "Solenna",
+  "old": "Lampe coucher de soleil USB à projection | Maison Douce",
+  "new": "Lampe coucher de soleil, lampe sunset USB – Solenna",
+  "desc": "Lampe coucher de soleil à projection USB : un halo orangé sur le mur pour une ambiance douce. Livraison offerte en France et Belgique."
+ },
+ {
+  "id": "gid://shopify/Product/12725828354366",
+  "name": "Comète",
+  "old": "Rennes et traîneau lumineux de Noël, 2,60 m – Comète",
+  "new": "Renne lumineux extérieur et traîneau, 2,60 m – Comète",
+  "desc": "Rennes et traîneau lumineux en acrylique, 72 LED, 8 effets, intérieur et extérieur. Une décoration de Noël pour le jardin. Livraison offerte en France et en Belgique."
+ }
+]

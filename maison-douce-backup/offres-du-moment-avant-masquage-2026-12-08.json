@@ -1,0 +1,21 @@
+{
+  "id": "gid://shopify/Collection/508330410302",
+  "title": "Offres du moment",
+  "handle": "offres-du-moment",
+  "productsCount": 10,
+  "descriptionHtml": "<p>Profitez de <strong>15 % de réduction sur toute la commande avec le code MAISON15</strong>, à saisir au paiement, jusqu’au <strong>7 décembre 2026 à 05 h 59 (heure de Paris)</strong>.</p><p>Les prix affichés sont les prix avant application du code. Une utilisation par client. Non cumulable avec une autre réduction sur la commande, notamment BIENVENUE10 ou MERCI10. Pour recevoir votre commande avant Noël, commandez avant le 8 décembre.</p>",
+  "seo": {
+    "title": "Offres luminaires : −15 % avec le code MAISON15 | Maison Douce",
+    "description": "−15 % sur toute la commande avec le code MAISON15 jusqu’au 7 décembre. Une utilisation par client. Livraison offerte en France, retours sous 90 jours."
+  },
+  "publications": 1,
+  "menus_contenant_la_collection": [],
+  "redirections_existantes": [],
+  "modifs_2026_12_08": {
+    "nouveau_handle": "selection-archivee-offres",
+    "ancien_handle": "offres-du-moment",
+    "seo_hidden": "1 (metafield seo.hidden, ajouté)",
+    "redirection": "gid://shopify/UrlRedirect/602634944830 /collections/offres-du-moment -> /collections/luminaires",
+    "annulation": "remettre le handle offres-du-moment, supprimer la redirection, supprimer le metafield seo.hidden, recoller descriptionHtml et seo ci-dessus"
+  }
+}

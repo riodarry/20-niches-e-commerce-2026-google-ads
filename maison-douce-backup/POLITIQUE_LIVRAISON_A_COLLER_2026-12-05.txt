@@ -1,0 +1,10 @@
+À coller dans Shopify : Paramètres → Politiques → Politique d'expédition.
+Remplacer UNIQUEMENT ces deux paragraphes (le reste de la politique ne change pas) :
+
+ANCIEN :
+Une préparation rapide. Expédiée sous 24 h ouvrées, livraison en 5 à 8 jours ouvrés, sauf délai spécifique indiqué sur la fiche produit.
+Nous comptons les jours du lundi au vendredi : les samedis et dimanches ne sont pas inclus. Ces délais sont estimatifs et peuvent varier en cas d’aléa de transport.
+
+NOUVEAU :
+Une préparation rapide. Expédiée sous 24 h, 7 jours sur 7 (hors jours fériés), livraison en 5 à 8 jours ouvrés au total, sauf délai spécifique indiqué sur la fiche produit.
+L’expédition a lieu aussi le week-end ; le transport, lui, se compte du lundi au vendredi, hors jours fériés. Ces délais sont estimatifs et peuvent varier en cas d’aléa de transport.

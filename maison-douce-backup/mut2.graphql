@@ -1,0 +1,22 @@
+mutation{
+p21: productUpdate(product:{id:"gid://shopify/Product/12631938662718", seo:{title:"Suspension en céramique à fleurs bleues – Bleuet"}}){ product{id seo{title}} userErrors{field message} }
+p22: productUpdate(product:{id:"gid://shopify/Product/12631938728254", seo:{title:"Suspension en céramique rétro bicolore – Pastille"}}){ product{id seo{title}} userErrors{field message} }
+p23: productUpdate(product:{id:"gid://shopify/Product/12631938761022", seo:{title:"Applique murale tulipe en verre blanc – Calice"}}){ product{id seo{title}} userErrors{field message} }
+p24: productUpdate(product:{id:"gid://shopify/Product/12642287386942", seo:{title:"Petite suspension en bambou tressé – Naléa"}}){ product{id seo{title}} userErrors{field message} }
+p25: productUpdate(product:{id:"gid://shopify/Product/12642287419710", seo:{title:"Lampe pour écran d’ordinateur USB, 50 cm – Viséo"}}){ product{id seo{title}} userErrors{field message} }
+p26: productUpdate(product:{id:"gid://shopify/Product/12642287616318", seo:{title:"Plafonnier en bambou tressé, 20 ou 30 cm – Ormeo"}}){ product{id seo{title}} userErrors{field message} }
+p27: productUpdate(product:{id:"gid://shopify/Product/12644223484222", seo:{title:"Lampadaire rétro à dôme orange, 150 cm"}}){ product{id seo{title}} userErrors{field message} }
+p28: productUpdate(product:{id:"gid://shopify/Product/12665128517950", seo:{title:"Suspension en travertin et bois – Tavélia"}}){ product{id seo{title}} userErrors{field message} }
+p29: productUpdate(product:{id:"gid://shopify/Product/12665129566526", seo:{title:"Applique murale LED articulée 40 à 100 cm – Orvane"}}){ product{id seo{title}} userErrors{field message} }
+p30: productUpdate(product:{id:"gid://shopify/Product/12665164202302", seo:{title:"Plafonnier en bois et tissu ondulé, LED – Nocélia"}}){ product{id seo{title}} userErrors{field message} }
+p31: productUpdate(product:{id:"gid://shopify/Product/12725828354366", seo:{title:"Rennes et traîneau lumineux de Noël, 2,60 m – Comète"}}){ product{id seo{title}} userErrors{field message} }
+p32: productUpdate(product:{id:"gid://shopify/Product/12725828387134", seo:{title:"Village de Noël animé et musical – Traîneau Étoilé"}}){ product{id seo{title}} userErrors{field message} }
+p33: productUpdate(product:{id:"gid://shopify/Product/12725828419902", seo:{title:"Grande roue de Noël musicale et lumineuse – Joyeuse"}}){ product{id seo{title}} userErrors{field message} }
+p34: productUpdate(product:{id:"gid://shopify/Product/12725828649278", seo:{title:"Manège de Noël musical et lumineux, 23 cm – Valsine"}}){ product{id seo{title}} userErrors{field message} }
+p35: productUpdate(product:{id:"gid://shopify/Product/12725828747582", seo:{title:"Lanterne de Noël musicale à neige flottante – Chalet"}}){ product{id seo{title}} userErrors{field message} }
+p36: productUpdate(product:{id:"gid://shopify/Product/12725828813118", seo:{title:"Lanterne de Noël LED à neige tourbillonnante – Veillée"}}){ product{id seo{title}} userErrors{field message} }
+p37: productUpdate(product:{id:"gid://shopify/Product/12734725914942", seo:{title:"Applique tableau LED sans fil rechargeable – Galerie"}}){ product{id seo{title}} userErrors{field message} }
+p38: productUpdate(product:{id:"gid://shopify/Product/12734725947710", seo:{title:"Suspension en rotin tressé, 30 à 60 cm – Lotus"}}){ product{id seo{title}} userErrors{field message} }
+p39: productUpdate(product:{id:"gid://shopify/Product/12734725980478", seo:{title:"Rideau lumineux LED connecté par appli – Féerie"}}){ product{id seo{title}} userErrors{field message} }
+p40: productUpdate(product:{id:"gid://shopify/Product/12734741741886", seo:{title:"Lanterne murale extérieure en verre strié – Seuil"}}){ product{id seo{title}} userErrors{field message} }
+}

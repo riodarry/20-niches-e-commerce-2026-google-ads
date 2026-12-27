@@ -1,0 +1,23 @@
+mutation{
+p0: productUpdate(product:{id:"gid://shopify/Product/12591092531518", seo:{title:"Lampe de bureau LED rechargeable sans fil – Néora"}}){ product{id seo{title}} userErrors{field message} }
+p1: productUpdate(product:{id:"gid://shopify/Product/12591093350718", seo:{title:"Lampe pour bouteille sans fil rechargeable – Vinea"}}){ product{id seo{title}} userErrors{field message} }
+p2: productUpdate(product:{id:"gid://shopify/Product/12591837479230", seo:{title:"Ventilateur plafonnier LED E27 avec télécommande – AeroLight"}}){ product{id seo{title}} userErrors{field message} }
+p3: productUpdate(product:{id:"gid://shopify/Product/12591839478078", seo:{title:"Lampe de chevet murale LED avec liseuse – Veillée"}}){ product{id seo{title}} userErrors{field message} }
+p4: productUpdate(product:{id:"gid://shopify/Product/12591839772990", seo:{title:"Applique murale extérieure LED IP65 haut et bas – Sillage"}}){ product{id seo{title}} userErrors{field message} }
+p5: productUpdate(product:{id:"gid://shopify/Product/12591840133438", seo:{title:"Suspension rétro années 60 en verre – Sixties"}}){ product{id seo{title}} userErrors{field message} }
+p6: productUpdate(product:{id:"gid://shopify/Product/12591860973886", seo:{title:"Ventilateur plafonnier LED E27 à 6 pales – AeroVent"}}){ product{id seo{title}} userErrors{field message} }
+p7: productUpdate(product:{id:"gid://shopify/Product/12591861924158", seo:{title:"Mini lanterne LED décorative 16 couleurs – Pixelia Mini"}}){ product{id seo{title}} userErrors{field message} }
+p8: productUpdate(product:{id:"gid://shopify/Product/12591861956926", seo:{title:"Lampe de bureau LED sans fil compacte – LumaDesk"}}){ product{id seo{title}} userErrors{field message} }
+p9: productUpdate(product:{id:"gid://shopify/Product/12591862055230", seo:{title:"Lampe de bureau LED à pince, 36 cm – Clipéa"}}){ product{id seo{title}} userErrors{field message} }
+p10: productUpdate(product:{id:"gid://shopify/Product/12591862087998", seo:{title:"Lampe de lecture à pince LED, USB ou piles – Liseo Mini"}}){ product{id seo{title}} userErrors{field message} }
+p11: productUpdate(product:{id:"gid://shopify/Product/12591862120766", seo:{title:"Réglette LED sous meuble à détecteur – LumiSous"}}){ product{id seo{title}} userErrors{field message} }
+p12: productUpdate(product:{id:"gid://shopify/Product/12596452655422", seo:{title:"Lampadaire LED arqué nordique noir ou blanc – Luméra"}}){ product{id seo{title}} userErrors{field message} }
+p13: productUpdate(product:{id:"gid://shopify/Product/12596772897086", seo:{title:"Suspension en métal coloré 33 cm – Eva"}}){ product{id seo{title}} userErrors{field message} }
+p14: productUpdate(product:{id:"gid://shopify/Product/12599829365054", seo:{title:"Suspension en céramique ajourée blanche – Dentelle"}}){ product{id seo{title}} userErrors{field message} }
+p15: productUpdate(product:{id:"gid://shopify/Product/12599830544702", seo:{title:"Applique murale ronde en verre – Hublot"}}){ product{id seo{title}} userErrors{field message} }
+p16: productUpdate(product:{id:"gid://shopify/Product/12599830643006", seo:{title:"Lampe de table bois et abat-jour plissé – Plissé"}}){ product{id seo{title}} userErrors{field message} }
+p17: productUpdate(product:{id:"gid://shopify/Product/12599984292158", seo:{title:"Plafonnier LED extra-plat connecté 37 cm – Zylo"}}){ product{id seo{title}} userErrors{field message} }
+p18: productUpdate(product:{id:"gid://shopify/Product/12600036524350", seo:{title:"Applique murale de chevet avec liseuse – Aparté"}}){ product{id seo{title}} userErrors{field message} }
+p19: productUpdate(product:{id:"gid://shopify/Product/12628825571646", seo:{title:"Suspension blanche effet plumes, 23 ou 45 cm"}}){ product{id seo{title}} userErrors{field message} }
+p20: productUpdate(product:{id:"gid://shopify/Product/12628897956158", seo:{title:"Plafonnier LED 4 anneaux lumineux, 4 800 lumens"}}){ product{id seo{title}} userErrors{field message} }
+}

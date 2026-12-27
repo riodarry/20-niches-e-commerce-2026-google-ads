@@ -1,0 +1,18 @@
+{
+ "note": "Valeurs AVANT modification du 2026-12-01. Pour annuler : remettre ces valeurs.",
+ "products_seo_title_before": "null (vide) pour les 41 produits modifiés — voir plan_modifs.json",
+ "collections_before": {
+  "appliques-murales": {"seo_title": "Appliques murales intérieures design | Maison Douce"},
+  "suspensions": {"seo_title": "Suspensions design pour salon et cuisine | Maison Douce"},
+  "plafonniers-spots": {"seo_title": "Plafonniers LED et spots de plafond design | Maison Douce"},
+  "lampadaires": {"seo_title": "Lampadaires de salon et lampes sur pied | Maison Douce"},
+  "ventilateurs-de-plafond": {"seo_title": "Ventilateurs de plafond avec lumière | Maison Douce", "seo_description": "Ventilateurs de plafond avec ou sans lumière, en bois ou en noir, avec télécommande et plusieurs diamètres pour chaque pièce. Livraison offerte en France."},
+  "eclairage-exterieur": {"seo_title": "Éclairage extérieur pour terrasse et jardin | Maison Douce"},
+  "lampes-sans-fil-rechargeables": {"seo_title": "Lampes sans fil rechargeables design | Maison Douce"},
+  "appliques-murales-sans-fil": {"seo_title": "Appliques murales sans fil rechargeables | Maison Douce", "published_online_store": false},
+  "plafonniers-led-extra-plats": {"seo_title": "Plafonniers LED extra-plats | Maison Douce & Compagnie", "published_online_store": false},
+  "promotions-archive": {"seo_title": "Promotions sur les luminaires | Maison Douce", "seo_description": "Découvrez les luminaires en promotion de Maison Douce. Consultez les variantes, leurs prix et les caractéristiques sur chaque fiche."},
+  "black-friday": {"seo_title": "Offres luminaires : −15 % avec le code MAISON15 | Maison Douce", "seo_description": "−15 % sur nos luminaires avec le code MAISON15 au paiement. Une utilisation par client, non cumulable avec un autre code. Livraison offerte en France.", "descriptionHtml": "<p>Profitez de <strong>15 % de réduction avec le code NOVEMBRE15</strong>, à saisir au paiement, jusqu’au <strong>29 novembre 2026 à 05 h 59 min 59 s (heure de Paris)</strong>.</p><p>Les prix affichés sont les prix avant application du code. La réduction est appliquée au paiement. Une utilisation par client sur les achats ponctuels. Non cumulable avec une autre réduction sur la commande, notamment BIENVENUE10 ou MERCI10.</p>"}
+ },
+ "main_menu_before": "Accueil | Lampes sans fil | Nos luminaires (Tous, Lampes sans fil rechargeables, Lampes de chevet, Lampes de table, Suspensions, Plafonniers et spots, Appliques murales, Lampadaires, Ventilateurs de plafond, Éclairage extérieur) | Par pièce (Chambre, Salon, Salle à manger, Bureau et lecture, Chambre d’enfant) | Conseils | À propos | FAQ | Contact | Suivre ma commande"
+}

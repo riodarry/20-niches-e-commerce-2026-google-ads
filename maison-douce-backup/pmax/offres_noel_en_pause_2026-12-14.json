@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-14",
+ "boutique": "Maison Douce",
+ "action": "Pause publicitaire (pause=ADS) de 30 offres de Noël dans Google Merchant Center via Windsor",
+ "annulation": {
+  "description": "Pour annuler : refaire le même appel pour chaque offre et chaque flux avec \"pause\": \"NONE\".",
+  "outil": "mcp__Windsor_ai__execute_action",
+  "connector": "google_merchant",
+  "action": "update_product",
+  "account": "5818514798",
+  "params": {
+   "data_source": "10802951221",
+   "product_id": "<offre>",
+   "content_language": "fr",
+   "feed_label": "<EUR_98979578174 ou EUR_100935237950>",
+   "pause": "NONE"
+  }
+ },
+ "source_de_donnees": "accounts/5818514798/dataSources/10802951221 (Maison Douce — Titres SEO (API))",
+ "flux": {
+  "France": "EUR_98979578174",
+  "Belgique": "EUR_100935237950"
+ },
+ "resume": {
+  "France": {
+   "en pause": 30,
+   "absente": 0,
+   "échec": 0
+  },
+  "Belgique": {
+   "en pause": 30,
+   "absente": 0,
+   "échec": 0
+  }
+ },
+ "note": "Les 60 appels ont renvoyé « Updated pause of product … ». Statut d'après la réponse de l'outil, non relu dans Merchant Center (délai d'affichage de quelques minutes).",
+ "offres": [
+  {
+   "offre": "shopify_ZZ_12725845590334_54910519509310",
+   "produit": "Sapin Givré | Sapin de Noël enneigé avec pomm",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725845590334_54910519476542",
+   "produit": "Sapin Givré | Sapin de Noël enneigé avec pomm",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725845590334_54910519574846",
+   "produit": "Sapin Givré | Sapin de Noël enneigé avec pomm",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725845590334_54910519542078",
+   "produit": "Sapin Givré | Sapin de Noël enneigé avec pomm",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725845590334_54910519443774",
+   "produit": "Sapin Givré | Sapin de Noël enneigé avec pomm",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828354366_54910481629502",
+   "produit": "Comète | Rennes et traîneau lumineux en acryl",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828387134_54910481793342",
+   "produit": "Traîneau Étoilé | Village de Noël animé, musi",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828419902_54910481727806",
+   "produit": "Joyeuse | Grande roue du Père Noël animée, mu",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828452670_54910481858878",
+   "produit": "Carillon | Boîte à musique carrousel en boule",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828518206_54910481957182",
+   "produit": "Sapinette | Sapin manège musical et lumineux,",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828518206_54997159903550",
+   "produit": "Sapinette | Sapin manège musical et lumineux,",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828649278_54910484807998",
+   "produit": "Valsine | Manège de Noël musical et lumineux,",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828747582_54910484939070",
+   "produit": "Chalet | Lanterne de Noël musicale à neige fl",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828747582_54910484971838",
+   "produit": "Chalet | Lanterne de Noël musicale à neige fl",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828747582_54910485037374",
+   "produit": "Chalet | Lanterne de Noël musicale à neige fl",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828780350_54910485528894",
+   "produit": "Sapin Nordique | Sapin de Noël artificiel réa",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828780350_54910485496126",
+   "produit": "Sapin Nordique | Sapin de Noël artificiel réa",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828813118_54910485594430",
+   "produit": "Flocon | Lanterne de Noël musicale à neige to",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12725828813118_54910485627198",
+   "produit": "Flocon | Lanterne de Noël musicale à neige to",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516618046",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516650814",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516585278",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516454206",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516388670",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516421438",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516519742",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516552510",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734726013246_54945516486974",
+   "produit": "Cascade | Rideau lumineux LED 3 m, 8 modes et",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734725980478_54945516257598",
+   "produit": "Féerie | Rideau lumineux LED connecté — motif",
+   "France": "en pause",
+   "Belgique": "en pause"
+  },
+  {
+   "offre": "shopify_ZZ_12734725980478_54945516323134",
+   "produit": "Féerie | Rideau lumineux LED connecté — motif",
+   "France": "en pause",
+   "Belgique": "en pause"
+  }
+ ]
+}

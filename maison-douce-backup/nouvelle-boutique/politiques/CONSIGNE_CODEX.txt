@@ -1,0 +1,15 @@
+Tâche : coller quatre politiques dans la boutique Shopify Nidopia (mfw0kf-zp.myshopify.com). Ne rien modifier d'autre.
+
+1. Ouvrir https://admin.shopify.com/store/mfw0kf-zp/settings/legal
+2. Pour chacune des quatre politiques ci-dessous : ouvrir la politique, cliquer sur le bouton « <> » (afficher le HTML) de l'éditeur, remplacer tout le contenu par celui du fichier indiqué, puis enregistrer.
+   - Politique de retour et de remboursement  <- 1_politique_de_retour.html
+   - Politique d'expédition                   <- 2_politique_de_livraison.html
+   - Conditions générales de vente            <- 3_conditions_generales_de_vente.html
+   - Mentions légales                         <- 4_mentions_legales.html
+3. Si Shopify propose des « règles de retour » automatiques, ne pas les activer : coller seulement le texte.
+4. Ne pas toucher à la politique de confidentialité ni aux conditions d'utilisation.
+5. Vérifier ensuite que ces quatre adresses s'affichent (la boutique est protégée par mot de passe, passer par l'aperçu de l'admin) :
+   /policies/refund-policy, /policies/shipping-policy, /policies/terms-of-sale, /policies/legal-notice
+6. Rendre compte : les quatre politiques enregistrées ou non, et tout message d'erreur exact.
+
+Interdits : ne pas publier de thème, ne pas activer de produit, ne pas retirer le mot de passe de la boutique, ne pas changer de prix.

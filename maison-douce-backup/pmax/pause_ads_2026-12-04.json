@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-04",
+ "action": "Merchant update_product pause=ADS, source 10802951221 ; annulation = pause NONE",
+ "feed_labels": [
+  "EUR_98979578174 (FR)",
+  "EUR_100935237950 (BE)"
+ ],
+ "offres": [
+  "shopify_ZZ_12591092531518_54336908034366",
+  "shopify_ZZ_12591092531518_54336908099902",
+  "shopify_ZZ_12591092531518_54336908067134",
+  "shopify_ZZ_12599813177662_54391482679614",
+  "shopify_ZZ_12690422628670_54784067371326",
+  "shopify_ZZ_12665128517950_54639564063038",
+  "shopify_ZZ_12665128517950_54639564194110",
+  "shopify_ZZ_12665128517950_54639564095806",
+  "shopify_ZZ_12665128517950_54639564161342",
+  "shopify_ZZ_12665128517950_54639564128574",
+  "shopify_ZZ_12631938728254_54539262525758",
+  "shopify_ZZ_12599814717758_54391503520062",
+  "shopify_ZZ_12599814717758_54391503552830"
+ ],
+ "produits": [
+  "Néora",
+  "Alizé 132 cm",
+  "Boréal",
+  "Tavélia",
+  "Pastille",
+  "Sirocco 114 et 132 cm"
+ ],
+ "non_trouve": "Alizé 107 cm (54391482646846) : offre absente de Merchant Center",
+ "campagne_pausee": {
+  "id": "24574244879",
+  "nom": "PMax Belgique",
+  "annulation": "enable_campaign",
+  "etat": "réactivée le 4 décembre à la demande de Rio (pause d'environ quelques heures)"
+ },
+ "remis_en_annonces": [
+  "Zeno 40 et 50 cm, le 4 décembre, à la demande de Rio"
+ ],
+ "groupes_belgique_en_pause": {
+  "date": "2026-12-04",
+  "campagne": "24574244879",
+  "annulation": "update_asset_group status enabled",
+  "ids": [
+   "6780509241",
+   "6780509280",
+   "6780426398",
+   "6780403672",
+   "6780426515",
+   "6780426200",
+   "6780509346",
+   "6780426368"
+  ],
+  "groupe_conserve": "6779248527 (Groupe de composants 1)",
+  "budget": "non modifié par Claude, réglé par Rio"
+ },
+ "objectif_retour": {
+  "date": "2026-12-04",
+  "campagne": "24193017269 (France)",
+  "avant": 2.2,
+  "apres": 3.0,
+  "raison": "budget passé à 100 $/jour par Rio ; seuil de rentabilité environ 2,5",
+  "belgique": "inchangé à 2,2"
+ }
+}
