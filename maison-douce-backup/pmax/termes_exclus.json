@@ -389,6 +389,36 @@
     "lampe champignon bordeaux (1 vente)",
     "lampe tino (1 vente)"
    ]
+  },
+  {
+   "date": "2026-12-28 (appliqué après le oui de Rio)",
+   "campagnes": [
+    "24193017269",
+    "24574244879"
+   ],
+   "termes": [
+    [
+     "sonneman",
+     "PHRASE",
+     "marque concurrente, terme lu : sonneman ola (0,90 C$, 1 clic, 0 vente, France)"
+    ],
+    [
+     "mantra flower",
+     "PHRASE",
+     "modèle d une marque concurrente (0,27 C$, 1 clic)"
+    ],
+    [
+     "4blanc",
+     "PHRASE",
+     "marque de lampes pour ongles, produit non vendu (0 C$)"
+    ]
+   ],
+   "note_technique": "Lecture France seulement, un seul tri par coût (quota Adspirer bas). 39,45 C$ sur 7 jours, 0 vente. 3 ajouts France, 3 ajouts Belgique.",
+   "signales_a_rio": [
+    "lampe loupe, lampe basse vision dmla, lampe d estheticienne, lampe prothésiste ongulaire (2,80 C$) : produits non vendus mais contiennent lampe, gardés",
+    "réveil simulateur d aube, reveil luminothérapie (0,52 C$) : vente par la boutique non vérifiée, gardés",
+    "suspension lita (0,47 C$) : modèle d une autre marque mais catégorie vendue, gardé"
+   ]
   }
  ],
  "consigne_rio": "N'exclure que ce qui n'a vraiment rien à voir avec le catalogue. Jamais une recherche correspondant à un produit ou une catégorie vendue (ventilateurs compris)."
